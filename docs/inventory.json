@@ -3165,6 +3165,262 @@
    "variants": 16
   }
  ],
+ "bridges": [
+  {
+   "id": "oak_bridge_deck",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "spruce_bridge_deck",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "birch_bridge_deck",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "jungle_bridge_deck",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "acacia_bridge_deck",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "dark_oak_bridge_deck",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "mangrove_bridge_deck",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "cherry_bridge_deck",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "bamboo_bridge_deck",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "crimson_bridge_deck",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "warped_bridge_deck",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "pale_oak_bridge_deck",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  }
+ ],
+ "roofs": [
+  {
+   "id": "oak_roof_eave",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "oak_roof_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "spruce_roof_eave",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "spruce_roof_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "birch_roof_eave",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "birch_roof_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "jungle_roof_eave",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "jungle_roof_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "acacia_roof_eave",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "acacia_roof_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "dark_oak_roof_eave",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "dark_oak_roof_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "mangrove_roof_eave",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "mangrove_roof_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "cherry_roof_eave",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "cherry_roof_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "bamboo_roof_eave",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "bamboo_roof_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "crimson_roof_eave",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "crimson_roof_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "warped_roof_eave",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "warped_roof_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "pale_oak_roof_eave",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "pale_oak_roof_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "brick_roof_eave",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "brick_roof_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "deepslate_tile_roof_eave",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "deepslate_tile_roof_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "prismarine_roof_eave",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "prismarine_roof_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  }
+ ],
  "paintings": [
   {
    "id": "arctic_sky",

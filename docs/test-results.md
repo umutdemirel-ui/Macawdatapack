@@ -144,3 +144,26 @@ Bu genişletme Macaw’s Doors/Fences modlarının tam varyant portu değildir:
 texture/model görünümü ekran görüntüsüyle doğrulanmadı. Kar **10/10** ve tablo
 **46/46** gerçek yerleştirme/variant sonuçları önceki 1.21.11 baseline testleridir;
 son genişletmede bunların görsel/oyuncu-paketi testlerinin tamamı tekrar edilmedi.
+
+## Özgün Bridges / Roofs eklemesi
+
+- **12 köprü döşemesi**: 12 ahşap, alt/üst/çift slab → 36 durum.
+- **30 çatı parçası**: 15 malzemede 40 durumlu çatı basamağı ve 3 durumlu saçak
+  → 645 durum. Çatı basamakları vanilla basamak model şablonlarını kullanır.
+- Son build/statik doğrulama: **568 blok, 566 tarif, 46 tablo, 1.555 fonksiyon**.
+  Build, validate, inventory üretimi ve her iki ZIP'in CRC/kaynak eşleşmesi geçti.
+- Java 1.21.11 üzerinde `tools/tests/generate_building_checks.py` ile üretilen
+  **681 durum** testinde taşıyıcı, model ve interaction denetimleri uygulandı.
+  İlk koşu ve son ZIP ile yeniden koşu `BUILDING_ALL_DONE 681` ile tamamlandı;
+  `FAIL_BUILDING_` yok.
+- Oyuncu `block_place` paketleriyle meşe köprü döşemesi, deepslate tile çatı
+  basamağı ve tuğla saçak yerleştirildi: `PLAYER_bridge_PASS`, `PLAYER_roof_PASS`,
+  `PLAYER_eave_PASS`. Bunlar tüm malzemelerin oyuncu-paketi testi değildir.
+- Üç parça türünde runtime kırma fonksiyonu çağrıldı; taşıyıcı/display/hitbox
+  temizliği ve özel eşya düşmesi denetlendi: `BUILDING_BREAK_DONE`, hata yok.
+- Önceki kapı/çit/duvar 544 durum testleri yeniden çalıştırıldı. Paths 2.580 ve
+  Trapdoors 2.704 durum regresyonları da yeniden çalıştırıldı; `FAIL_` yok.
+- Bu koşuda kapı açma/kapama, tüm kar ve tablo oyuncu testleri tekrar edilmedi;
+  önceki bölümdeki sonuçlar kendi build'lerine aittir. Grafik istemci ve ekran
+  görüntüsü testi yapılmadı. Özel eğimli collision veya otomatik köprü yapımı
+  sağlandığı iddia edilmez.

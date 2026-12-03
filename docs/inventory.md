@@ -7,6 +7,8 @@ Bu dosya `tools/make_inventory.py` ile üretilmiştir.
 - Doors: **14** blok (özgün, vanilla dokulu)
 - Fences: **12** blok (özgün, vanilla dokulu)
 - Walls: **15** blok (özgün, vanilla dokulu)
+- Bridges: **12** blok
+- Roofs: **30** blok
 - Paintings: **46** tablo
 
 ## Paths & Pavings türleri
@@ -547,6 +549,48 @@ Bu dosya `tools/make_inventory.py` ile üretilmiştir.
 | `blackstone_garden_wall` | wall | 16 | `minecraft:blackstone_wall` |
 | `end_stone_brick_garden_wall` | wall | 16 | `minecraft:end_stone_brick_wall` |
 | `purpur_garden_wall` | wall | 16 | `minecraft:cobblestone_wall` |
+| `oak_bridge_deck` | slab | 3 | `minecraft:petrified_oak_slab` |
+| `spruce_bridge_deck` | slab | 3 | `minecraft:petrified_oak_slab` |
+| `birch_bridge_deck` | slab | 3 | `minecraft:petrified_oak_slab` |
+| `jungle_bridge_deck` | slab | 3 | `minecraft:petrified_oak_slab` |
+| `acacia_bridge_deck` | slab | 3 | `minecraft:petrified_oak_slab` |
+| `dark_oak_bridge_deck` | slab | 3 | `minecraft:petrified_oak_slab` |
+| `mangrove_bridge_deck` | slab | 3 | `minecraft:petrified_oak_slab` |
+| `cherry_bridge_deck` | slab | 3 | `minecraft:petrified_oak_slab` |
+| `bamboo_bridge_deck` | slab | 3 | `minecraft:petrified_oak_slab` |
+| `crimson_bridge_deck` | slab | 3 | `minecraft:petrified_oak_slab` |
+| `warped_bridge_deck` | slab | 3 | `minecraft:petrified_oak_slab` |
+| `pale_oak_bridge_deck` | slab | 3 | `minecraft:petrified_oak_slab` |
+| `oak_roof_eave` | slab | 3 | `minecraft:petrified_oak_slab` |
+| `oak_roof_stairs` | stairs | 40 | `minecraft:oak_stairs` |
+| `spruce_roof_eave` | slab | 3 | `minecraft:petrified_oak_slab` |
+| `spruce_roof_stairs` | stairs | 40 | `minecraft:oak_stairs` |
+| `birch_roof_eave` | slab | 3 | `minecraft:petrified_oak_slab` |
+| `birch_roof_stairs` | stairs | 40 | `minecraft:oak_stairs` |
+| `jungle_roof_eave` | slab | 3 | `minecraft:petrified_oak_slab` |
+| `jungle_roof_stairs` | stairs | 40 | `minecraft:oak_stairs` |
+| `acacia_roof_eave` | slab | 3 | `minecraft:petrified_oak_slab` |
+| `acacia_roof_stairs` | stairs | 40 | `minecraft:oak_stairs` |
+| `dark_oak_roof_eave` | slab | 3 | `minecraft:petrified_oak_slab` |
+| `dark_oak_roof_stairs` | stairs | 40 | `minecraft:oak_stairs` |
+| `mangrove_roof_eave` | slab | 3 | `minecraft:petrified_oak_slab` |
+| `mangrove_roof_stairs` | stairs | 40 | `minecraft:oak_stairs` |
+| `cherry_roof_eave` | slab | 3 | `minecraft:petrified_oak_slab` |
+| `cherry_roof_stairs` | stairs | 40 | `minecraft:oak_stairs` |
+| `bamboo_roof_eave` | slab | 3 | `minecraft:petrified_oak_slab` |
+| `bamboo_roof_stairs` | stairs | 40 | `minecraft:oak_stairs` |
+| `crimson_roof_eave` | slab | 3 | `minecraft:petrified_oak_slab` |
+| `crimson_roof_stairs` | stairs | 40 | `minecraft:oak_stairs` |
+| `warped_roof_eave` | slab | 3 | `minecraft:petrified_oak_slab` |
+| `warped_roof_stairs` | stairs | 40 | `minecraft:oak_stairs` |
+| `pale_oak_roof_eave` | slab | 3 | `minecraft:petrified_oak_slab` |
+| `pale_oak_roof_stairs` | stairs | 40 | `minecraft:oak_stairs` |
+| `brick_roof_eave` | slab | 3 | `minecraft:petrified_oak_slab` |
+| `brick_roof_stairs` | stairs | 40 | `minecraft:oak_stairs` |
+| `deepslate_tile_roof_eave` | slab | 3 | `minecraft:petrified_oak_slab` |
+| `deepslate_tile_roof_stairs` | stairs | 40 | `minecraft:oak_stairs` |
+| `prismarine_roof_eave` | slab | 3 | `minecraft:petrified_oak_slab` |
+| `prismarine_roof_stairs` | stairs | 40 | `minecraft:oak_stairs` |
 
 ## Tablolar
 

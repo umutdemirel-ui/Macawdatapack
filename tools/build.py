@@ -282,9 +282,9 @@ def variant_model_name(variant):
 class Pack:
     def __init__(self):
         self.entries = {}
-        self.registry_lines = {"paths": [], "trapdoors": [], "doors": [], "fences": [], "walls": []}
+        self.registry_lines = {"paths": [], "trapdoors": [], "doors": [], "fences": [], "walls": [], "bridges": [], "roofs": []}
         self.lang = {}
-        self.give_ids = {"paths": [], "trapdoors": [], "paintings": [], "doors": [], "fences": [], "walls": []}
+        self.give_ids = {"paths": [], "trapdoors": [], "paintings": [], "doors": [], "fences": [], "walls": [], "bridges": [], "roofs": []}
         self.recipes = 0
         self.advancements = 0
 
@@ -1019,7 +1019,7 @@ WALL_MATERIALS = [
     ("prismarine", "minecraft:prismarine", "minecraft:block/prismarine", "minecraft:prismarine_wall"),
     ("blackstone", "minecraft:blackstone", "minecraft:block/blackstone", "minecraft:blackstone_wall"),
     ("end_stone_brick", "minecraft:end_stone_bricks", "minecraft:block/end_stone_bricks", "minecraft:end_stone_brick_wall"),
-    # Vanilla has no purpur wall; a cobblestone wall is used as the invisible
+    # Vanilla has no purpur wall; a cobblestone wall is used as the visible
     # functional carrier and the custom model supplies the purpur appearance.
     ("purpur", "minecraft:purpur_block", "minecraft:block/purpur_block", "minecraft:cobblestone_wall"),
 ]
@@ -1433,10 +1433,86 @@ def build_walls(pack: Pack):
         )
 
 
+
+def register_building_piece(pack, family, block_id, kind, carrier, variants, states, pattern, ingredients, count):
+    entry = {"id": block_id, "kind": kind, "placed_block": carrier,
+             "item": item_stack(block_id, kind, carrier, block_id, 1), "variants": variants}
+    pack.add_entry(family, block_id, entry)
+    pack.write_place_files(family, block_id, carrier)
+    pack.write_give_function(family, block_id, carrier, block_id)
+    pack.lang[f"item.macaws_unified.{block_id}"] = title_case(block_id)
+    write_blockstate(block_id, states)
+    write_shaped_recipe(pack, family, block_id, pattern, ingredients, count)
+
+
+def build_deck_or_eave(pack, family, block_id, texture, ingredient, bridge=False):
+    variants, states = {}, {}
+    for slab_type in ("bottom", "top", "double"):
+        model_id = block_id if slab_type == "bottom" else f"{block_id}_{slab_type}"
+        lo, hi = {"bottom": (0, 8), "top": (8, 16), "double": (0, 16)}[slab_type]
+        if bridge:
+            # Full walking surface above longitudinal support beams. All
+            # geometry stays inside the one-cell slab collision envelope.
+            elements = [cuboid(0, hi-3, 0, 16, hi, 16),
+                        cuboid(1, lo, 0, 4, hi-3, 16),
+                        cuboid(12, lo, 0, 15, hi-3, 16)]
+        else:
+            elements = [cuboid(0, lo, 0, 16, hi, 16)]
+        model_path = f"block/{model_id}"
+        write_element_model(RP / "assets/macaws_unified/models" / f"{model_path}.json",
+                            elements, {"all": texture, "particle": texture})
+        write_item_model(model_id, model_path)
+        key = f"type={slab_type}"
+        variants[key] = base_variant(f"macaws_unified:{model_id}", 0, 0,
+            f"minecraft:petrified_oak_slab[type={slab_type}]", 1.001,
+            (0, 0, 0), 0.5 if slab_type == "top" else 0,
+            1 if slab_type == "double" else 0.5)
+        states[key] = {"model": f"macaws_unified:{model_path}"}
+    pattern = ["PSP"] if bridge else ["PPP"]
+    ingredients = {"P": ingredient, "S": "minecraft:stick"} if bridge else {"P": ingredient}
+    register_building_piece(pack, family, block_id, "slab", "minecraft:petrified_oak_slab",
+                            variants, states, pattern, ingredients, 6)
+
+
+def build_bridges_and_roofs(pack):
+    for wood, planks, _ in WOODS:
+        build_deck_or_eave(pack, "bridges", f"{wood}_bridge_deck",
+                           f"minecraft:block/{wood}_planks", planks, bridge=True)
+    materials = [(wood, planks, f"minecraft:block/{wood}_planks") for wood, planks, _ in WOODS]
+    materials += [("brick", "minecraft:bricks", "minecraft:block/bricks"),
+                  ("deepslate_tile", "minecraft:deepslate_tiles", "minecraft:block/deepslate_tiles"),
+                  ("prismarine", "minecraft:prismarine", "minecraft:block/prismarine")]
+    vanilla_states = json.loads((VANILLA / "blockstates/oak_stairs.json").read_text())["variants"]
+    for material, ingredient, texture in materials:
+        build_deck_or_eave(pack, "roofs", f"{material}_roof_eave", texture, ingredient)
+        block_id = f"{material}_roof_stairs"
+        variants, states, state_lines = {}, {}, []
+        for shape, parent in (("straight", "stairs"), ("inner", "inner_stairs"), ("outer", "outer_stairs")):
+            model_id = block_id if shape == "straight" else f"{block_id}_{shape}"
+            write_json(RP / "assets/macaws_unified/models/block" / f"{model_id}.json",
+                       {"parent": f"minecraft:block/{parent}",
+                        "textures": {"bottom": texture, "top": texture, "side": texture}})
+            write_item_model(model_id, f"block/{model_id}")
+        for key, raw in vanilla_states.items():
+            shape = re.search(r"shape=([a-z_]+)", key).group(1)
+            model_family = "straight" if shape == "straight" else shape.split("_")[0]
+            model_id = block_id if model_family == "straight" else f"{block_id}_{model_family}"
+            x, y = raw.get("x", 0), raw.get("y", 0)
+            variants[key] = base_variant(f"macaws_unified:{model_id}", x, y,
+                f"minecraft:oak_stairs[{key},waterlogged=false]", 1.001)
+            states[key] = {"model": f"macaws_unified:block/{model_id}", "x": x, "y": y}
+            state_lines.append(f'execute if block ~ ~-0.5 ~ minecraft:oak_stairs[{key}] run data modify storage macaws_unified:ctx variant_key set value "{key}"')
+        register_building_piece(pack, "roofs", block_id, "stairs", "minecraft:oak_stairs",
+                                variants, states, ["P  ", "PP ", "PPP"], {"P": ingredient}, 4)
+        write_text(DP / "data/macaws_unified/function/blocks" / block_id / "state.mcfunction",
+                   "# Generated roof stair state detection\n" + "\n".join(state_lines) + "\n")
+
+
 def build_original_families(pack: Pack):
     build_doors(pack)
     build_fences(pack)
     build_walls(pack)
+    build_bridges_and_roofs(pack)
 
 
 def format_pair(value) -> list[int]:
@@ -1603,9 +1679,11 @@ def write_static(pack: Pack):
                 ("[Doors]", "doors", len(pack.give_ids["doors"]), "blocks"),
                 ("  [Fences]", "fences", len(pack.give_ids["fences"]), "blocks"),
                 ("  [Walls]", "walls", len(pack.give_ids["walls"]), "blocks"),
+                ("  [Bridges]", "bridges", len(pack.give_ids["bridges"]), "blocks"),
+                ("  [Roofs]", "roofs", len(pack.give_ids["roofs"]), "blocks"),
             ]
         ),
-        'tellraw @s [{"text":"Other families (requires mod or not included): Bridges, Stairs, Windows, Roofs, Furniture, Lights.","color":"gray"}]',
+        'tellraw @s [{"text":"Other families (requires mod or not included): Stairs/Balconies, Windows, Furniture, Lights.","color":"gray"}]',
         'tellraw @s [{"text":"=================================","color":"gold"}]',
     ]
     write_text(DP / "data" / "macaws_unified" / "function" / "give" / "all.mcfunction", "\n".join(hub) + "\n")
@@ -1708,6 +1786,8 @@ def main():
     pack.write_pages("doors", "Doors")
     pack.write_pages("fences", "Fences")
     pack.write_pages("walls", "Walls")
+    pack.write_pages("bridges", "Bridges")
+    pack.write_pages("roofs", "Roofs")
     write_static(pack)
     validate(pack)
     package()

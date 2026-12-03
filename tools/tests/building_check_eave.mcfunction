@@ -1,0 +1,2 @@
+execute positioned 301.5 2.5 300.5 if block 301 2 300 minecraft:petrified_oak_slab if data entity @e[type=minecraft:item_display,tag=macaws_unified.block,distance=..1,limit=1] data.macaws_unified{id:"brick_roof_eave"} if entity @e[type=minecraft:interaction,tag=macaws_unified.hitbox,distance=..2] run say PLAYER_eave_PASS
+execute positioned 301.5 2.5 300.5 unless data entity @e[type=minecraft:item_display,tag=macaws_unified.block,distance=..1,limit=1] data.macaws_unified{id:"brick_roof_eave"} run say FAIL_PLAYER_eave

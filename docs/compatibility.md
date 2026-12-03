@@ -32,10 +32,10 @@ Her-tick döngüsü kullanılmaz. Oyuncu etkileşimleri advancement tabanlıdır
 | Paintings | MIT, 1.19.3 kaynak ağacı | 46 tablo, 46 painting variant |
 | Doors | Üst kaynak kullanılmadı; özgün uygulama | 14 panel kapı, 14 tarif, 112 yön/açılma varyantı |
 | Fences and Walls | Üst kaynak kullanılmadı; özgün uygulama | 12 çit + 15 duvar, 27 tarif, 432 bağlantı varyantı |
-| Bridges | All Rights Reserved | Kod/asset kopyalanmadı |
+| Bridges | Özgün uygulama; ARR mod kaynağı kullanılmadı | 12 köprü döşemesi, 36 slab durumu |
 | Stairs and Balconies | Lisans yok / ARR | Kod/asset kopyalanmadı |
 | Windows | Lisans yok / ARR | Kod/asset kopyalanmadı |
-| Roofs | GitHub'da bulunamadı | İncelenmedi / dahil değil |
+| Roofs | Özgün uygulama; mod kaynağı kullanılmadı | 15 çatı basamağı + 15 saçak, 645 durum |
 | Furniture | GitHub'da bulunamadı | İncelenmedi / dahil değil |
 | Lights and Lamps | GitHub'da bulunamadı | İncelenmedi / dahil değil |
 
@@ -62,3 +62,20 @@ Geometri, blockstate referansları, envanter modelleri, tarifler ve fonksiyonlar
 - Kapılar iki blokluk boş alanı denetler, dört yön ve açık/kapalı durum içerir. Alt/üst taşıyıcı ve iki blok yüksekliğinde interaction birlikte yönetilir; kırma tek özel eşya düşürür. Kapalı collision tam küptür; açık panelde collision, çift kapı/menteşe seçimi, waterlogging ve redstone yoktur. Demir kapı da elle açılır.
 - Çit/duvarlar kendi malzemelerinin görünür vanilla taşıyıcısını kullanır; özgün geometri taşıyıcıya eklenir, global vanilla modeller değiştirilmez. Dört yatay yönde 16 model maskesi bulunur. Çitler `#minecraft:fences` ve `#minecraft:fence_gates`, duvarlar `#minecraft:walls` komşularını izler. Tam küplere vanilla taşıyıcı bağlantısı ile özel ek geometrinin bağlantısı farklı olabilir.
 - Tarifler vanilla girdiler kullanır ve aynı girdili vanilla tariflerle çakışabilir; tarif kitabından özel çıktıyı seçin.
+
+## Özgün Bridges / Roofs
+
+- Köprü döşemesi bir hücrelik modüler, kirişli ahşap slab’dır. 12 ahşap türü,
+  alt/üst/çift durumları ve vanilla slab collision kullanılır. Korkuluklar mevcut
+  Fences koleksiyonundan ayrıca yerleştirilir; otomatik yapı veya çok hücreli
+  kaplama/taşıyıcı oluşturulmaz.
+- Çatı basamakları 15 malzemede vanilla `stairs`, `inner_stairs`, `outer_stairs`
+  model şablonlarını vanilla texture referanslarıyla kullanır. Dört yön, iki yarı
+  ve beş köşe şekli (40 durum) desteklenir. Bunlar özel eğimli mesh değil,
+  basamaklı çatı parçalarıdır. Aynı malzemelerde slab saçaklar bulunur.
+- Slab taşıyıcısı `petrified_oak_slab`, basamak taşıyıcısı `oak_stairs` olduğundan
+  resource pack hem görünüm hem yerleştirme için gereklidir. Taşıyıcı kenarları
+  yer yer görülebilir. Su tutma desteklenmez; komşu değişiminden sonra basamak
+  modelinin otomatik güncellenmesi yoktur.
+- Geometri/registry/tarif/yerleştirme üretimi projeye aittir; Bridges/Roofs mod
+  kodu, modeli veya texture’ı alınmamıştır. Tam mod varyant portu değildir.

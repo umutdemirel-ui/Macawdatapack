@@ -55,3 +55,11 @@ Bu üç projeden kod veya asset kopyalanmamıştır.
 ## Özgün Doors / Fences / Walls koleksiyonları
 
 Bu koleksiyonların geometri, tarif ve davranış uygulaması bu proje için sıfırdan yazılmıştır; Macaw’s Doors veya Fences and Walls kaynaklarından kod/asset alınmamıştır. Texture’lar oyunun `minecraft:block/...` kaynaklarına referanstır; vanilla texture dosyaları bu koleksiyonlar için kopyalanmaz. Minecraft/Mojang/Microsoft ile bağlantılı veya resmi değildir.
+
+## Özgün Bridges / Roofs
+
+Köprü döşemesi geometrisi ve yapı koleksiyonunun tarif/registry/davranış
+entegrasyonu bu projeye aittir. Bridges/Roofs modlarından içerik kullanılmaz.
+Çatı basamakları oyunun vanilla stairs/inner_stairs/outer_stairs modellerine,
+tüm yeni parçalar vanilla texture yollarına referans verir; bu vanilla
+dosyalar koleksiyon için dağıtıma kopyalanmaz.

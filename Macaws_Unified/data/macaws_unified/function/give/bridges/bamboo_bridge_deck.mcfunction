@@ -1,0 +1,1 @@
+give @s minecraft:petrified_oak_slab[minecraft:item_model="macaws_unified:bamboo_bridge_deck",minecraft:custom_data={"macaws_unified":{"id":"bamboo_bridge_deck","kind":"slab"}},minecraft:item_name={"translate":"item.macaws_unified.bamboo_bridge_deck"},minecraft:lore=[{"text":"Macaw's Unified","color":"gray","italic":0b},{"text":"Slab","color":"dark_gray","italic":0b}]]

@@ -1,6 +1,6 @@
 # Macaw's Unified (Datapack + Resource Pack)
 
-**Macaw's Unified**, Macaw's Paths & Pavings, Macaw's Trapdoors ve Macaw's Paintings içeriklerini tek bir veri paketinde birleştiren, **Minecraft Java 1.21.11** için hazırlanmış bağımsız bir datapack/resource-pack projesidir. Ayrıca özgün, vanilla dokulu Doors ve Fences/Walls koleksiyonları içerir. Mod veya plugin gerekmez.
+**Macaw's Unified**, Macaw's Paths & Pavings, Macaw's Trapdoors ve Macaw's Paintings içeriklerini tek bir veri paketinde birleştiren, **Minecraft Java 1.21.11** için hazırlanmış bağımsız bir datapack/resource-pack projesidir. Ayrıca özgün, vanilla dokulu Doors, Fences/Walls, Bridges ve Roofs koleksiyonları içerir. Mod veya plugin gerekmez.
 
 > Bu proje Macaw's modlarının resmi bir parçası değildir. Yalnızca MIT lisanslı kaynaklardan türetilmiştir; üçüncü taraf bildirimleri için `THIRD_PARTY_NOTICES.md` dosyasına bakın.
 
@@ -13,10 +13,11 @@
 | Macaw's Paintings | Tablo | 46 | Uygulandı (yerleştirilebilir variant + özel envanter ikonları) |
 | Özgün Doors | Blok | 14 | 12 ahşap + demir + cam panel kapı |
 | Özgün Fences and Walls | Blok | 27 | 12 ahşap picket fence + 15 garden wall |
-| Macaw's Bridges | Blok | — | Bu datapack sürümünde yok (ARR) |
+| Özgün Bridges | Blok | 12 | Ahşap köprü döşemeleri (alt/üst/çift slab) |
+| Özgün Roofs | Blok | 30 | 15 malzemede çatı basamağı + saçak |
 | Macaw's Stairs and Balconies | Blok | — | Bu datapack sürümünde yok (ARR) |
 | Macaw's Windows | Blok | — | Bu datapack sürümünde yok (ARR) |
-| Roofs / Furniture / Lights and Lamps | — | — | GitHub kaynağı bulunamadı; incelenmedi |
+| Furniture / Lights and Lamps | — | — | GitHub kaynağı bulunamadı; incelenmedi |
 
 Ayrıntılı envanter için `docs/inventory.md`, uyumluluk notları için `docs/compatibility.md` dosyasına bakın.
 
@@ -40,17 +41,22 @@ Hazır ZIP dosyaları `dist/` klasöründedir: `Macaws_Unified.zip` (datapack) v
 - **Trapdoor:** Sağ tıklayarak açıp kapatın.
 - **Doors:** İki blok yüksekliğinde panel kapılar; sağ tıklayarak açıp kapatın. Üstte boş alan gerekir. Demir kapı da elle açılır; redstone desteği yoktur.
 - **Fences/Walls:** Vanilla taşıyıcı collision’ı ve özgün ek geometri kullanır. Çitler çit/çit kapılarına, duvarlar diğer duvarlara bağlanır; özel model bağlantıları saniyede bir yenilenir.
+- **Bridges:** 12 ahşap türünde destek kirişli döşeme. Slab gibi alt/üst yarıya yerleştirin; yan yana dizerek köprüyü kurun, korkuluk için çitleri ayrıca ekleyin. Hazır çok bloklu köprü üretmez.
+- **Roofs:** 12 ahşap + tuğla, deepslate tile ve prismarine çatı basamağı/saçak. Basamaklar vanilla merdiven yerleştirme yönü, alt/üst yarı ve iç/dış köşe durumlarını kullanır. Saçaklar slab gibi yerleşir.
 - **Kırma:** Bloğa sol tıklayın; özel eşya düşer.
 - **Paintings:** Tarayıcıdan tablo alın veya vanilla `painting` eşyasını kullanın. 46 tablo `placeable` etiketine eklenmiştir; tarayıcıdaki her tablo, kendi sanatını gösteren özel bir envanter ikonuna sahiptir.
-- **Tarifler:** 524 tarif datapack içinde yeniden üretilmiştir. Trapdoor tariflerindeki mod içi "print" ara eşyaları, ilgili vanilla malzemelerle değiştirilmiştir.
+- **Tarifler:** 566 tarif datapack içinde yeniden üretilmiştir. Trapdoor tariflerindeki mod içi "print" ara eşyaları, ilgili vanilla malzemelerle değiştirilmiştir.
 
 ### Özgün koleksiyon tarifleri
 
 - Panel kapı: 2×3 ilgili tahta / demir külçesi / cam → 3 kapı.
 - Picket fence: iki sıra `tahta–çubuk–tahta` → 3 çit.
+- Köprü döşemesi: tek sıra `tahta–çubuk–tahta` → 6 döşeme.
+- Çatı basamağı: ilgili malzemeyle vanilla basamak deseni → 4 parça.
+- Çatı saçağı: tek sıra 3 ilgili malzeme → 6 parça.
 - Garden wall: iki sıra üç ilgili taş malzemesi → 6 duvar.
 
-Tarif çıktıları özel eşyalardır; aynı girdili vanilla tarifleriyle tarif kitabında yan yana bulunabilir. Bunlar Macaw’s Doors/Fences modlarının birebir portu veya tüm mod varyantları değil, sıfırdan oluşturulmuş bağımsız bir koleksiyondur.
+Tarif çıktıları özel eşyalardır; aynı girdili vanilla tarifleriyle tarif kitabında yan yana bulunabilir. Bunlar Macaw’s Doors/Fences/Bridges/Roofs modlarının birebir portu veya tüm mod varyantları değil, sıfırdan oluşturulmuş bağımsız bir koleksiyondur.
 
 ## Kaldırma
 
@@ -71,8 +77,9 @@ Ardından datapack klasörünü silebilirsiniz. Bu komut oluşturulan display/hi
 - `structure_void` taşıyıcılarının yanlışlıkla değiştirilmesini önlemek için vanilla `minecraft:replaceable` etiketi, 1.21.11 listesinin `structure_void` hariç birebir kopyasıyla geçersiz kılınır. Başka datapack'lerle etiket çakışması olursa bu dosya gözden geçirilmelidir.
 - Kapılar kapalıyken iki `barrier`, açıkken iki `structure_void` kullanır; açık kapının yana açılan panelinde vanilla kapı collision’ı yoktur. Sabit menteşe kullanılır; su tutma ve redstone desteklenmez.
 - Çit/duvar taşıyıcıları görünür vanilla çit/duvardır; özel geometri bunların üzerine eklenir. Tam küplere vanilla bağlantıları görünebilir, ancak özel ek model yalnızca aynı aile etiketlerini izler.
-- Roofs, Furniture, Lights and Lamps kaynakları bulunamadığı için bu aileler pakete dahil değildir.
-- Bridges, Stairs and Balconies ve Windows için lisans/ARR kısıtı nedeniyle kod veya asset kopyalanmamıştır.
+- Bridges/Roofs özgün, sınırlı bir yapı koleksiyonudur; otomatik köprü oluşturma, eğimli özel collision, halatlı köprü ve özel çatı mahyası yoktur. Köprü kirişleri görseldir; taşıyıcı collision’ı slab hacmini kullanır. Çatı basamaklarının modeli komşular değişince yeniden hesaplanmaz; gerekirse yeniden yerleştirin.
+- Furniture, Lights and Lamps pakete dahil değildir.
+- Bridges, Stairs and Balconies ve Windows modlarından lisans/ARR kısıtı nedeniyle kod veya asset kopyalanmamıştır; yeni Bridges tamamen bağımsızdır.
 
 ## Geliştirici notları
 

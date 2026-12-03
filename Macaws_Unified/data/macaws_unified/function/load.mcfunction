@@ -11,6 +11,8 @@ function macaws_unified:registry/trapdoors
 function macaws_unified:registry/doors
 function macaws_unified:registry/fences
 function macaws_unified:registry/walls
+function macaws_unified:registry/bridges
+function macaws_unified:registry/roofs
 
 # Low-frequency maintenance: carrier cleanup and fence/wall neighbour updates.
 schedule clear macaws_unified:engine/maintenance/cleanup

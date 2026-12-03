@@ -116,7 +116,7 @@ check(wall_connectable.get("values") == ["#minecraft:walls"], "wall_connectable.
 
 # Registry consistency
 registry_ids = set()
-for family in ("paths", "trapdoors", "doors", "fences", "walls"):
+for family in ("paths", "trapdoors", "doors", "fences", "walls", "bridges", "roofs"):
     path = DP / "data" / "macaws_unified" / "function" / "registry" / f"{family}.mcfunction"
     check(path.exists(), f"missing registry {family}")
     if not path.exists():
@@ -146,7 +146,7 @@ for family in ("paths", "trapdoors", "doors", "fences", "walls"):
         )
 
 # Generated state functions must only reference registered variant keys.
-for family in ("paths", "trapdoors", "doors", "fences", "walls"):
+for family in ("paths", "trapdoors", "doors", "fences", "walls", "bridges", "roofs"):
     registry_file = DP / "data" / "macaws_unified" / "function" / "registry" / f"{family}.mcfunction"
     if not registry_file.exists():
         continue

@@ -1,0 +1,12 @@
+tellraw @s [{"text":"=== Roofs (1/3) ===","color":"gold","bold":true}]
+tellraw @s {"text": "Acacia Roof Eave", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/function macaws_unified:give/roofs/acacia_roof_eave"}, "hoverEvent": {"action": "show_text", "contents": "Click to give"}}
+tellraw @s {"text": "Acacia Roof Stairs", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/function macaws_unified:give/roofs/acacia_roof_stairs"}, "hoverEvent": {"action": "show_text", "contents": "Click to give"}}
+tellraw @s {"text": "Bamboo Roof Eave", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/function macaws_unified:give/roofs/bamboo_roof_eave"}, "hoverEvent": {"action": "show_text", "contents": "Click to give"}}
+tellraw @s {"text": "Bamboo Roof Stairs", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/function macaws_unified:give/roofs/bamboo_roof_stairs"}, "hoverEvent": {"action": "show_text", "contents": "Click to give"}}
+tellraw @s {"text": "Birch Roof Eave", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/function macaws_unified:give/roofs/birch_roof_eave"}, "hoverEvent": {"action": "show_text", "contents": "Click to give"}}
+tellraw @s {"text": "Birch Roof Stairs", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/function macaws_unified:give/roofs/birch_roof_stairs"}, "hoverEvent": {"action": "show_text", "contents": "Click to give"}}
+tellraw @s {"text": "Brick Roof Eave", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/function macaws_unified:give/roofs/brick_roof_eave"}, "hoverEvent": {"action": "show_text", "contents": "Click to give"}}
+tellraw @s {"text": "Brick Roof Stairs", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/function macaws_unified:give/roofs/brick_roof_stairs"}, "hoverEvent": {"action": "show_text", "contents": "Click to give"}}
+tellraw @s {"text": "Cherry Roof Eave", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/function macaws_unified:give/roofs/cherry_roof_eave"}, "hoverEvent": {"action": "show_text", "contents": "Click to give"}}
+tellraw @s {"text": "Cherry Roof Stairs", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/function macaws_unified:give/roofs/cherry_roof_stairs"}, "hoverEvent": {"action": "show_text", "contents": "Click to give"}}
+tellraw @s [{"text": " [Next]", "color": "aqua", "clickEvent": {"action": "run_command", "value": "/function macaws_unified:give/roofs/page2"}}]

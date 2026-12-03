@@ -1,0 +1,38 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "PPP"
+ ],
+ "key": {
+  "P": "minecraft:birch_planks"
+ },
+ "result": {
+  "id": "minecraft:petrified_oak_slab",
+  "count": 6,
+  "components": {
+   "minecraft:item_model": "macaws_unified:birch_roof_eave",
+   "minecraft:custom_data": {
+    "macaws_unified": {
+     "id": "birch_roof_eave",
+     "kind": "slab"
+    }
+   },
+   "minecraft:item_name": {
+    "translate": "item.macaws_unified.birch_roof_eave"
+   },
+   "minecraft:lore": [
+    {
+     "text": "Macaw's Unified",
+     "color": "gray",
+     "italic": false
+    },
+    {
+     "text": "Slab",
+     "color": "dark_gray",
+     "italic": false
+    }
+   ]
+  }
+ }
+}

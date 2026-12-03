@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "macaws_unified:block/bamboo_roof_eave"
+  },
+  "type=top": {
+   "model": "macaws_unified:block/bamboo_roof_eave_top"
+  },
+  "type=double": {
+   "model": "macaws_unified:block/bamboo_roof_eave_double"
+  }
+ }
+}

@@ -31,6 +31,8 @@ def main():
     doors = read_registry("doors")
     fences = read_registry("fences")
     walls = read_registry("walls")
+    bridges = read_registry("bridges")
+    roofs = read_registry("roofs")
     paintings = []
     for path in sorted((DP / "data" / "macaws_unified" / "painting_variant").glob("*.json")):
         data = json.loads(path.read_text())
@@ -48,6 +50,8 @@ def main():
         "doors": doors,
         "fences": fences,
         "walls": walls,
+        "bridges": bridges,
+        "roofs": roofs,
         "paintings": paintings,
     }
     (ROOT / "docs").mkdir(exist_ok=True)
@@ -65,6 +69,8 @@ def main():
         f"- Doors: **{len(doors)}** blok (özgün, vanilla dokulu)",
         f"- Fences: **{len(fences)}** blok (özgün, vanilla dokulu)",
         f"- Walls: **{len(walls)}** blok (özgün, vanilla dokulu)",
+        f"- Bridges: **{len(bridges)}** blok",
+        f"- Roofs: **{len(roofs)}** blok",
         f"- Paintings: **{len(paintings)}** tablo",
         "",
         "## Paths & Pavings türleri",
@@ -76,7 +82,7 @@ def main():
     for kind in sorted(counts):
         lines.append(f"- `{kind}`: {counts[kind]}")
     lines += ["", "## Blok listesi", "", "| ID | Tür | Varyant | Taşıyıcı |", "|---|---|---|"]
-    for row in paths + trapdoors + doors + fences + walls:
+    for row in paths + trapdoors + doors + fences + walls + bridges + roofs:
         lines.append(
             f"| `{row['id']}` | {row['kind']} | {row['variants']} | `{row['placed_block']}` |"
         )
@@ -88,6 +94,7 @@ def main():
     print(
         f"Inventory: {len(paths)} paths, {len(trapdoors)} trapdoors, "
         f"{len(doors)} doors, {len(fences)} fences, {len(walls)} walls, "
+        f"{len(bridges)} bridges, {len(roofs)} roofs, "
         f"{len(paintings)} paintings"
     )
 
