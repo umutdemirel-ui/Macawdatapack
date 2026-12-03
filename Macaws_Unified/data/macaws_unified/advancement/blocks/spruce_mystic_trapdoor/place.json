@@ -3,19 +3,21 @@
   "requirement": {
    "trigger": "minecraft:placed_block",
    "conditions": {
-    "location": {
-     "type": "minecraft:match_tool",
-     "predicate": {
-      "items": "minecraft:oak_trapdoor",
-      "predicates": {
-       "minecraft:custom_data": {
-        "macaws_unified": {
-         "id": "spruce_mystic_trapdoor"
+    "location": [
+     {
+      "condition": "minecraft:match_tool",
+      "predicate": {
+       "items": "minecraft:oak_trapdoor",
+       "predicates": {
+        "minecraft:custom_data": {
+         "macaws_unified": {
+          "id": "spruce_mystic_trapdoor"
+         }
         }
        }
       }
      }
-    }
+    ]
    }
   }
  },

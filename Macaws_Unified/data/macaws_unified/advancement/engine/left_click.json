@@ -3,18 +3,20 @@
   "requirement": {
    "trigger": "minecraft:player_hurt_entity",
    "conditions": {
-    "entity": {
-     "type": "minecraft:entity_properties",
-     "entity": "this",
-     "predicate": {
-      "minecraft:entity_type": "minecraft:interaction",
-      "minecraft:entity_tags": {
-       "all_of": [
-        "macaws_unified.hitbox"
-       ]
+    "entity": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "type": "minecraft:interaction",
+       "entity_tags": {
+        "all_of": [
+         "macaws_unified.hitbox"
+        ]
+       }
       }
      }
-    }
+    ]
    }
   }
  },

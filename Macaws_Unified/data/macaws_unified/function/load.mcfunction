@@ -13,7 +13,7 @@ function macaws_unified:registry/trapdoors
 schedule clear macaws_unified:engine/maintenance/cleanup
 schedule function macaws_unified:engine/maintenance/cleanup 10s
 
-execute unless data storage macaws_unified:state loaded run tellraw @a [{"text":"[Macaw's Unified] ","color":"gold"},{"text":"Loaded for Minecraft 26.3. ","color":"gray"},{"text":"Browse items","color":"yellow","underlined":true,"clickEvent":{"action":"run_command","value":"/function macaws_unified:give/all"},"hoverEvent":{"action":"show_text","contents":"/function macaws_unified:give/all"}}]
+execute unless data storage macaws_unified:state loaded run tellraw @a [{"text":"[Macaw's Unified] ","color":"gold"},{"text":"Loaded for Minecraft 1.21.11. ","color":"gray"},{"text":"Browse items","color":"yellow","underlined":true,"clickEvent":{"action":"run_command","value":"/function macaws_unified:give/all"},"hoverEvent":{"action":"show_text","contents":"/function macaws_unified:give/all"}}]
 execute unless data storage macaws_unified:state loaded run data modify storage macaws_unified:state loaded set value 1b
 execute unless data storage macaws_unified:state noticed_rp run tellraw @a [{"text":"[Macaw's Unified] ","color":"gold"},{"text":"The companion resource pack is required for custom models.","color":"gray"}]
 execute unless data storage macaws_unified:state noticed_rp run data modify storage macaws_unified:state noticed_rp set value 1b

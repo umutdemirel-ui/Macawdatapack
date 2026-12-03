@@ -3,19 +3,21 @@
   "requirement": {
    "trigger": "minecraft:placed_block",
    "conditions": {
-    "location": {
-     "type": "minecraft:match_tool",
-     "predicate": {
-      "items": "minecraft:mushroom_stem",
-      "predicates": {
-       "minecraft:custom_data": {
-        "macaws_unified": {
-         "id": "mud_brick_running_bond_path"
+    "location": [
+     {
+      "condition": "minecraft:match_tool",
+      "predicate": {
+       "items": "minecraft:mushroom_stem",
+       "predicates": {
+        "minecraft:custom_data": {
+         "macaws_unified": {
+          "id": "mud_brick_running_bond_path"
+         }
         }
        }
       }
      }
-    }
+    ]
    }
   }
  },

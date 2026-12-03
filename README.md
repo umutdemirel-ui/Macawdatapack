@@ -1,6 +1,6 @@
 # Macaw's Unified (Datapack + Resource Pack)
 
-**Macaw's Unified**, Macaw's Paths & Pavings, Macaw's Trapdoors ve Macaw's Paintings içeriklerini tek bir veri paketinde birleştiren, **Minecraft Java 26.3** için hazırlanmış bağımsız bir datapack/resource-pack projesidir. Mod veya plugin gerekmez.
+**Macaw's Unified**, Macaw's Paths & Pavings, Macaw's Trapdoors ve Macaw's Paintings içeriklerini tek bir veri paketinde birleştiren, **Minecraft Java 1.21.11** için hazırlanmış bağımsız bir datapack/resource-pack projesidir. Mod veya plugin gerekmez.
 
 > Bu proje Macaw's modlarının resmi bir parçası değildir. Yalnızca MIT lisanslı kaynaklardan türetilmiştir; üçüncü taraf bildirimleri için `THIRD_PARTY_NOTICES.md` dosyasına bakın.
 
@@ -58,7 +58,7 @@ Ardından datapack klasörünü silebilirsiniz. Bu komut oluşturulan display/hi
 - Bu nedenle bloklar vanilla blokların tüm davranışlarına sahip değildir; örneğin path'lerin ince collision'ı, trapdoor'ların menteşe/redstone davranışı ve stairs'in komşu durumuna göre şekil güncellemesi birebir aynı değildir.
 - Stairs/trapdoor model yönü yerleştirme anındaki duruma göre hesaplanır; sonradan komşu blok değişimi modeli güncellemez.
 - Yaratıcı modda taşıyıcı bloğun doğrudan kırılması veya `/setblock` ile silinmesi, 10 saniyelik temizlik döngüsünde eşya düşürür.
-- `structure_void` taşıyıcılarının yanlışlıkla değiştirilmesini önlemek için vanilla `minecraft:replaceable` etiketi, 26.3 listesinin `structure_void` hariç birebir kopyasıyla geçersiz kılınır. Başka datapack'lerle etiket çakışması olursa bu dosya gözden geçirilmelidir.
+- `structure_void` taşıyıcılarının yanlışlıkla değiştirilmesini önlemek için vanilla `minecraft:replaceable` etiketi, 1.21.11 listesinin `structure_void` hariç birebir kopyasıyla geçersiz kılınır. Başka datapack'lerle etiket çakışması olursa bu dosya gözden geçirilmelidir.
 - Roofs, Furniture, Lights and Lamps kaynakları bulunamadığı için bu aileler pakete dahil değildir.
 - Bridges, Stairs and Balconies ve Windows için lisans/ARR kısıtı nedeniyle kod veya asset kopyalanmamıştır.
 
@@ -67,10 +67,16 @@ Ardından datapack klasörünü silebilirsiniz. Bu komut oluşturulan display/hi
 Üretim scripti ve doğrulayıcı:
 
 ```
-MACAW_SOURCES=/path/to/macaw_sources python3 tools/build.py
+MACAW_SOURCES=/path/to/macaw_sources \
+MACAW_VANILLA=/path/to/1.21.11/assets/minecraft \
+MACAW_VANILLA_DATA=/path/to/1.21.11/data/minecraft \
+python3 tools/build.py
 python3 tools/validate.py
 ```
 
-`tools/build.py` resmi MIT kaynaklarındaki model/texture/blockstate/tarifleri hedef sürümün bileşen ve dizin formatına dönüştürür. `tools/validate.py` JSON, model parent/texture, item-model, registry, fonksiyon referansı, tarif ve painting bütünlüğünü kontrol eder.
+`MACAW_VANILLA` ve `MACAW_VANILLA_DATA` verilmezse build, kaynak dizini altındaki
+`mc-assets/minecraft-assets-1.21.11/assets/minecraft` ve
+`mc-assets/minecraft-data-1.21.11/data/minecraft` yollarını kullanır.
+`tools/build.py` resmi MIT kaynaklarındaki model/texture/blockstate/tarifleri hedef sürümün bileşen ve dizin formatına dönüştürür. `tools/validate.py` JSON, model parent/texture, item-model, registry, fonksiyon referansı, tarif, painting ve 1.21.11 advancement/predicate formatlarını kontrol eder.
 
-Hedef sürüm `version.json` içindedir: **26.3 / data pack 121.0 / resource pack 97.1** (Mojang sürüm metadata'sı ile doğrulanmıştır).
+Hedef sürüm `version.json` içindedir: **1.21.11 / data pack 94.1 / resource pack 75.0** (resmi `server-1.21.11.jar` sürüm metadata'sı ile doğrulanmıştır).

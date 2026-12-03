@@ -1,6 +1,6 @@
 {
-  "minecraft": "26.3",
-  "data_pack_format": 121.0,
-  "resource_pack_format": 97.1,
-  "notes": "Verified against the Minecraft Java 26.3 (Wilderness Bound) release, 15 September 2026. Use tools/detect_version.py to retarget another installed version."
+  "minecraft": "1.21.11",
+  "data_pack_format": 94.1,
+  "resource_pack_format": 75.0,
+  "notes": "Verified against the official Minecraft Java 1.21.11 server metadata (world_version 4671, protocol 774), released 9 December 2025."
 }

@@ -3,19 +3,21 @@
   "requirement": {
    "trigger": "minecraft:placed_block",
    "conditions": {
-    "location": {
-     "type": "minecraft:match_tool",
-     "predicate": {
-      "items": "minecraft:petrified_oak_slab",
-      "predicates": {
-       "minecraft:custom_data": {
-        "macaws_unified": {
-         "id": "andesite_crystal_floor_slab"
+    "location": [
+     {
+      "condition": "minecraft:match_tool",
+      "predicate": {
+       "items": "minecraft:petrified_oak_slab",
+       "predicates": {
+        "minecraft:custom_data": {
+         "macaws_unified": {
+          "id": "andesite_crystal_floor_slab"
+         }
         }
        }
       }
      }
-    }
+    ]
    }
   }
  },

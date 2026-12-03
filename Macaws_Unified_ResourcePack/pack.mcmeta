@@ -1,8 +1,14 @@
 {
-  "pack": {
-    "description": "Macaw's Unified - Resource pack for Minecraft Java 26.3",
-    "pack_format": 97,
-    "min_format": [97, 1],
-    "max_format": [97, 1]
-  }
+ "pack": {
+  "description": "Macaw's Unified - Resource pack for Minecraft Java 1.21.11",
+  "pack_format": 75,
+  "min_format": [
+   75,
+   0
+  ],
+  "max_format": [
+   75,
+   0
+  ]
+ }
 }

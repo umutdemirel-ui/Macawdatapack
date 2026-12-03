@@ -10,8 +10,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DP = ROOT / "Macaws_Unified"
 RP = ROOT / "Macaws_Unified_ResourcePack"
+VERSION = json.loads((ROOT / "version.json").read_text())
 
 errors = []
+
+
+def format_pair(value):
+    major_text, _, minor_text = f"{value:.1f}".partition(".")
+    return [int(major_text), int(minor_text)]
 
 
 def check(condition, message):
@@ -33,14 +39,20 @@ for base in (DP, RP):
         load(path)
 
 # pack.mcmeta format
-for path, major, minor in (
-    (DP / "pack.mcmeta", 121, 0),
-    (RP / "pack.mcmeta", 97, 1),
+data_format = format_pair(VERSION["data_pack_format"])
+resource_format = format_pair(VERSION["resource_pack_format"])
+for path, expected in (
+    (DP / "pack.mcmeta", data_format),
+    (RP / "pack.mcmeta", resource_format),
 ):
     data = load(path)
     pack = data.get("pack", {}) if data else {}
-    check(pack.get("min_format") == [major, minor], f"{path}: min_format must be [{major}, {minor}]")
-    check(pack.get("max_format") == [major, minor], f"{path}: max_format must be [{major}, {minor}]")
+    check(pack.get("min_format") == expected, f"{path}: min_format must be {expected}")
+    check(pack.get("max_format") == expected, f"{path}: max_format must be {expected}")
+    check(
+        pack.get("pack_format") == expected[0],
+        f"{path}: pack_format must be {expected[0]}",
+    )
 
 # Model files / parents / textures
 models_dir = RP / "assets" / "macaws_unified" / "models"
@@ -145,7 +157,7 @@ for name, path in function_files.items():
         if "$(id)" in line or "$(next" in line:
             pass  # macro body
 
-# Advancements reward functions
+# Advancements: reward functions and 1.21.11 condition-list format
 for path in (DP / "data" / "macaws_unified" / "advancement").rglob("*.json"):
     data = load(path)
     if not data:
@@ -153,6 +165,38 @@ for path in (DP / "data" / "macaws_unified" / "advancement").rglob("*.json"):
     func = data.get("rewards", {}).get("function")
     if func and func.startswith("macaws_unified:"):
         check(func in function_files, f"{path}: rewards missing function {func}")
+    for criterion in (data.get("criteria") or {}).values():
+        conditions = criterion.get("conditions") or {}
+        for key in ("location", "entity"):
+            value = conditions.get(key)
+            if value is None:
+                continue
+            check(isinstance(value, list), f"{path}: {key} condition must use the 1.21.11 list format")
+            if isinstance(value, list):
+                for entry in value:
+                    check(
+                        isinstance(entry, dict) and "condition" in entry and "type" not in entry,
+                        f"{path}: {key} entries must use 'condition', not the legacy 'type'",
+                    )
+
+# Predicate files use the 1.21.11 loot-condition format.
+for path in (DP / "data" / "macaws_unified" / "predicate").glob("*.json"):
+    data = load(path)
+    if not data:
+        continue
+    check("condition" in data, f"{path}: predicate must use the 'condition' field")
+    check("type" not in data, f"{path}: predicate uses the legacy 'type' field")
+
+# The replaceable override must remain stable for invisible carrier blocks.
+replaceable = load(DP / "data" / "minecraft" / "tags" / "block" / "replaceable.json") or {}
+check(
+    "minecraft:structure_void" not in replaceable.get("values", []),
+    "replaceable.json must exclude structure_void",
+)
+check(
+    "minecraft:red_shrub" not in replaceable.get("values", []),
+    "replaceable.json contains 26.x-only red_shrub and is not valid for 1.21.11",
+)
 
 # Recipes
 recipe_dir = DP / "data" / "macaws_unified" / "recipe"

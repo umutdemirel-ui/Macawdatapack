@@ -3,19 +3,21 @@
   "requirement": {
    "trigger": "minecraft:placed_block",
    "conditions": {
-    "location": {
-     "type": "minecraft:match_tool",
-     "predicate": {
-      "items": "minecraft:oak_stairs",
-      "predicates": {
-       "minecraft:custom_data": {
-        "macaws_unified": {
-         "id": "deepslate_flagstone_stairs"
+    "location": [
+     {
+      "condition": "minecraft:match_tool",
+      "predicate": {
+       "items": "minecraft:oak_stairs",
+       "predicates": {
+        "minecraft:custom_data": {
+         "macaws_unified": {
+          "id": "deepslate_flagstone_stairs"
+         }
         }
        }
       }
      }
-    }
+    ]
    }
   }
  },

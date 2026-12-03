@@ -10,8 +10,11 @@ Usage:
     python3 tools/build.py
 
 Environment:
-    MACAW_SOURCES  directory containing the cloned source repositories
-                   (default: /home/user/macaw_sources)
+    MACAW_SOURCES       directory containing the cloned source repositories
+                        (default: /home/user/macaw_sources)
+    MACAW_VANILLA       1.21.11 vanilla assets/minecraft directory
+    MACAW_VANILLA_DATA  1.21.11 vanilla data/minecraft directory (used for
+                        the replaceable block tag)
 """
 from __future__ import annotations
 
@@ -31,7 +34,18 @@ ROOT = Path(__file__).resolve().parents[1]
 SRC = Path(os.environ.get("MACAW_SOURCES", "/home/user/macaw_sources"))
 DP = ROOT / "Macaws_Unified"
 RP = ROOT / "Macaws_Unified_ResourcePack"
-VANILLA = SRC / "mc-assets" / "minecraft-assets-1.21.5" / "assets" / "minecraft"
+VANILLA = Path(
+    os.environ.get(
+        "MACAW_VANILLA",
+        SRC / "mc-assets" / "minecraft-assets-1.21.11" / "assets" / "minecraft",
+    )
+)
+VANILLA_DATA = Path(
+    os.environ.get(
+        "MACAW_VANILLA_DATA",
+        SRC / "mc-assets" / "minecraft-data-1.21.11" / "data" / "minecraft",
+    )
+)
 
 PATHS = SRC / "Paths-Pavings" / "forge" / "src" / "main" / "resources"
 TRAPDOORS = SRC / "Trapdoors" / "1.20.2" / "src" / "main" / "resources"
@@ -296,17 +310,19 @@ class Pack:
                 "requirement": {
                     "trigger": "minecraft:placed_block",
                     "conditions": {
-                        "location": {
-                            "type": "minecraft:match_tool",
-                            "predicate": {
-                                "items": base_item,
-                                "predicates": {
-                                    "minecraft:custom_data": {
-                                        "macaws_unified": {"id": block_id}
-                                    }
+                        "location": [
+                            {
+                                "condition": "minecraft:match_tool",
+                                "predicate": {
+                                    "items": base_item,
+                                    "predicates": {
+                                        "minecraft:custom_data": {
+                                            "macaws_unified": {"id": block_id}
+                                        }
+                                    },
                                 },
-                            },
-                        }
+                            }
+                        ]
                     },
                 }
             },
@@ -611,7 +627,7 @@ PRINT_BASE = {
 def custom_trapdoor_ingredient(block_id: str):
     """Vanilla stand-in for a custom trapdoor used as a recipe ingredient.
 
-    Minecraft 26.3 recipe ingredients no longer accept item-stack predicates
+    Minecraft 1.21.11 recipe ingredients do not accept item-stack predicates
     (the old ``{"items": ..., "predicates": {...}}`` form), so component-based
     custom items cannot be required by crafting recipes. Use the matching
     vanilla trapdoor instead of the custom glass/metal variants.
@@ -629,7 +645,7 @@ def trapdoor_ingredient(value):
     if isinstance(value, list):
         return [trapdoor_ingredient(v) for v in value]
     if isinstance(value, dict):
-        raise ValueError(f"Component ingredient is not supported by 26.3: {value}")
+        raise ValueError(f"Component ingredient is not supported by 1.21.11: {value}")
     if value.startswith("#"):
         return value
     if value.startswith("mcwtrpdoors:"):
@@ -964,7 +980,42 @@ def build_paintings(pack: Pack):
 # ---------------------------------------------------------------------------
 # Static data: hub, tags, advancements
 # ---------------------------------------------------------------------------
+def format_pair(value) -> list[int]:
+    """Turn a version.json pack format such as 94.1 into [94, 1]."""
+    major_text, _, minor_text = f"{value:.1f}".partition(".")
+    return [int(major_text), int(minor_text)]
+
+
+def write_pack_metadata():
+    data_format = format_pair(VERSION["data_pack_format"])
+    resource_format = format_pair(VERSION["resource_pack_format"])
+    write_json(
+        DP / "pack.mcmeta",
+        {
+            "pack": {
+                "description": f"Macaw's Unified - Building blocks datapack for Minecraft Java {VERSION['minecraft']}",
+                "pack_format": data_format[0],
+                "min_format": data_format,
+                "max_format": data_format,
+            }
+        },
+    )
+    write_json(
+        RP / "pack.mcmeta",
+        {
+            "pack": {
+                "description": f"Macaw's Unified - Resource pack for Minecraft Java {VERSION['minecraft']}",
+                "pack_format": resource_format[0],
+                "min_format": resource_format,
+                "max_format": resource_format,
+            }
+        },
+    )
+
+
 def write_static(pack: Pack):
+    write_pack_metadata()
+
     # Function tags
     write_json(DP / "data" / "minecraft" / "tags" / "function" / "load.json", {"values": ["macaws_unified:load"]})
 
@@ -991,47 +1042,24 @@ def write_static(pack: Pack):
     # Structure-void bases must not be replaceable. The vanilla
     # `minecraft:replaceable` tag contains structure_void, which would let
     # players overwrite a custom block's base and would make our ray pass
-    # through existing paths/open trapdoors. Override the tag with the full
-    # 26.3 vanilla list minus structure_void. Structure void is a technical
-    # block that is not obtainable in survival, so this has no normal-gameplay
-    # side effect beyond making our invisible bases stable.
-    replaceable = [
-        "minecraft:air",
-        "minecraft:water",
-        "minecraft:lava",
-        "minecraft:short_grass",
-        "minecraft:fern",
-        "minecraft:dead_bush",
-        "minecraft:bush",
-        "minecraft:red_shrub",
-        "minecraft:short_dry_grass",
-        "minecraft:tall_dry_grass",
-        "minecraft:seagrass",
-        "minecraft:tall_seagrass",
-        "minecraft:fire",
-        "minecraft:soul_fire",
-        "minecraft:snow",
-        "minecraft:vine",
-        "minecraft:glow_lichen",
-        "minecraft:resin_clump",
-        "minecraft:light",
-        "minecraft:tall_grass",
-        "minecraft:large_fern",
-        "minecraft:void_air",
-        "minecraft:cave_air",
-        "minecraft:bubble_column",
-        "minecraft:warped_roots",
-        "minecraft:nether_sprouts",
-        "minecraft:crimson_roots",
-        "minecraft:leaf_litter",
-        "minecraft:hanging_roots",
-    ]
+    # through existing paths/open trapdoors. Reproduce the target version's
+    # vanilla list without structure_void. Structure void is a technical block
+    # that is not obtainable in survival, so this has no normal-gameplay side
+    # effect beyond making our invisible bases stable.
+    replaceable_file = VANILLA_DATA / "tags" / "block" / "replaceable.json"
+    if not replaceable_file.exists():
+        raise SystemExit(
+            f"Missing vanilla tag data: {replaceable_file}. "
+            "Set MACAW_VANILLA_DATA to the 1.21.11 data/minecraft directory."
+        )
+    vanilla_replaceable = json.loads(replaceable_file.read_text(encoding="utf-8"))["values"]
+    replaceable = [value for value in vanilla_replaceable if value != "minecraft:structure_void"]
     write_json(
         DP / "data" / "minecraft" / "tags" / "block" / "replaceable.json",
         {"replace": True, "values": replaceable},
     )
 
-    # Entity interaction advancements (26.3 predicate format)
+    # Entity interaction advancements
     for name, trigger, function in (
         ("left_click", "minecraft:player_hurt_entity", "macaws_unified:engine/break/start"),
         ("right_click", "minecraft:player_interacted_with_entity", "macaws_unified:engine/interact/start"),
@@ -1043,14 +1071,18 @@ def write_static(pack: Pack):
                     "requirement": {
                         "trigger": trigger,
                         "conditions": {
-                            "entity": {
-                                "type": "minecraft:entity_properties",
-                                "entity": "this",
-                                "predicate": {
-                                    "minecraft:entity_type": "minecraft:interaction",
-                                    "minecraft:entity_tags": {"all_of": ["macaws_unified.hitbox"]},
-                                },
-                            }
+                            "entity": [
+                                {
+                                    "condition": "minecraft:entity_properties",
+                                    "entity": "this",
+                                    "predicate": {
+                                        "type": "minecraft:interaction",
+                                        "entity_tags": {
+                                            "all_of": ["macaws_unified.hitbox"]
+                                        },
+                                    },
+                                }
+                            ]
                         },
                     }
                 },

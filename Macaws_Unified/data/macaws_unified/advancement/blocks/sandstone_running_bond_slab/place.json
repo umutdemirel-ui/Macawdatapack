@@ -3,19 +3,21 @@
   "requirement": {
    "trigger": "minecraft:placed_block",
    "conditions": {
-    "location": {
-     "type": "minecraft:match_tool",
-     "predicate": {
-      "items": "minecraft:petrified_oak_slab",
-      "predicates": {
-       "minecraft:custom_data": {
-        "macaws_unified": {
-         "id": "sandstone_running_bond_slab"
+    "location": [
+     {
+      "condition": "minecraft:match_tool",
+      "predicate": {
+       "items": "minecraft:petrified_oak_slab",
+       "predicates": {
+        "minecraft:custom_data": {
+         "macaws_unified": {
+          "id": "sandstone_running_bond_slab"
+         }
         }
        }
       }
      }
-    }
+    ]
    }
   }
  },

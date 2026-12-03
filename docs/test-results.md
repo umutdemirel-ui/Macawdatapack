@@ -1,8 +1,11 @@
 # Oyun içi doğrulama sonuçları
 
-Test tarihi: **3 Aralık 2026**  
-Hedef: **Minecraft Java 26.3**, datapack **121.0**, resource pack **97.1**  
-Sunucu: resmi `server-26.3.jar` (`online-mode=false`, test oyuncusu `TestBot`)
+Test tarihi: **3 Aralık 2026**
+
+Hedef: **Minecraft Java 1.21.11**, datapack **94.1**, resource pack **75.0**
+
+Sunucu: resmi `server-1.21.11.jar` (`world_version` 4671, protocol 774,
+`online-mode=false`, test oyuncusu `TestBot`)
 
 ## Derleme ve statik doğrulama
 
@@ -17,6 +20,19 @@ $ python3 tools/validate.py
 VALIDATION OK: 1340 functions, 485 registered blocks, 483 recipes, 46 paintings
 ```
 
+Statik doğrulama ayrıca 1.21.11'in liste tabanlı `location`/`entity`
+advancement koşullarını, `condition` alanlı bağımsız predicate dosyalarını ve
+`structure_void` içermeyen `minecraft:replaceable` geçersiz kılmasını kontrol
+eder.
+
+## Sunucu yükleme testi
+
+`dist/Macaws_Unified.zip`, temiz bir 1.21.11 dünyasının `datapacks` klasörüne
+kopyalanarak etkinleştirildi. Sunucu **1953 tarif** ve **2071 advancement**
+yükledi; Macaw's paketine ait etiket, predicate, fonksiyon veya advancement
+parse hatası oluşmadı. `give/paths/all`, `give/trapdoors/all` ve
+`give/paintings/all` fonksiyonları da hatasız çalıştırıldı.
+
 ## Varyant yerleştirme testleri
 
 Test fonksiyonları kayıt defterindeki her varyant için `engine/place/load_variant`
@@ -28,19 +44,22 @@ kontrol edilir. Test alanı (100, 0, 100) `forceload` ile yüklü tutulmuştur.
 | Paths & Pavings | 2.580 | 0 hata |
 | Trapdoors | 2.704 | 0 hata |
 
-Aynı testler hem klasör hem de `dist/Macaws_Unified.zip` datapack'i etkinken
-çalıştırıldı. ZIP ile yapılan son turda `FAIL_` sayacı değişmedi (önce 5.375,
-sonra 5.375); sayaçtaki eski kayıtlar, test alanının yüklü olmadığı ilk denemeye
-aittir. Son tur tamamlama işaretleri:
+Testler `dist/Macaws_Unified.zip` etkinken çalıştırıldı. 26 Paths ve 28
+Trapdoors test fonksiyonunun tamamı bitti; sunucu günlüğünde `[Server] FAIL_`
+ile başlayan sıfır satır vardır. Tamamlama işaretleri:
 
 ```
-[10:16:40] CHUNK_PATHS_25_DONE
-[10:16:50] CHUNK_TRAPDOORS_27_DONE
+[11:16:05] CHUNK_PATHS_25_DONE
+[11:16:08] CHUNK_TRAPDOORS_27_DONE
 ```
+
+Son üretimdeki ZIP ile testte kullanılan ZIP'in bütün girdileri CRC düzeyinde
+karşılaştırıldı; içerik farkı yoktur.
 
 ## Kar ve taşıyıcı testleri
 
-Gerçek oyuncu `block_place` paketleriyle, doğru nişan alınarak yapılan testler:
+Gerçek oyuncu `block_place` paketleriyle, bakış açısı yerleştirilen taşıyıcıya
+doğrultularak yapılan testler:
 
 | Blok | Kar tabakası (`snow`) | Kar bloğu (`snow_block`) |
 |---|---|---|
@@ -50,8 +69,13 @@ Gerçek oyuncu `block_place` paketleriyle, doğru nişan alınarak yapılan test
 | `andesite_flagstone_stairs` | PASS | PASS |
 | `acacia_bamboo_trapdoor` | PASS | PASS |
 
-Her durumda taşıyıcı blok, display ve hitbox oluştu. Ayrıca `structure_void`
-artık `#minecraft:replaceable` ve `#macaws_unified:ray_pass` içinde değildir:
+**10/10 PASS.** Her durumda taşıyıcı blok, display ve hitbox oluştu. İlk
+denemelerdeki başarısızlıklar paket hatası değil, test botunun yatay bakıp
+ışının taşıyıcıya ulaşmamasıydı; nişan düzeltildiğinde aynı paketlerle bütün
+testler geçti.
+
+Ayrıca `structure_void` artık `#minecraft:replaceable` ve
+`#macaws_unified:ray_pass` içinde değildir:
 
 ```
 VOID_NOT_REPLACEABLE
@@ -62,20 +86,24 @@ VOID_NOT_RAYPASS
 
 - 46 painting variant'ının tamamı `summon minecraft:painting {variant:"..."}`
   ile oluşturulabildi: **46 × PAINTING_VARIANT_OK**.
-- `macaws_unified:give/paintings/bonsai` eşyası `minecraft:painting/variant` ve
+- `macaws_unified:give/paintings/bonsai` eşyası
+  `minecraft:painting/variant="macaws_unified:bonsai"` ve
   `minecraft:item_model="macaws_unified:painting/bonsai"` bileşenleriyle verildi.
-- Eşya duvara yerleştirildiğinde oluşan entity'nin variant'ı
+- Eşya duvara gerçekten yerleştirildi; oluşan entity'nin variant'ı
   `"macaws_unified:bonsai"` olarak doğrulandı.
 - Her tablo için `textures/item/painting/<id>.png`,
   `models/item/painting/<id>.json` ve `items/painting/<id>.json` üretildiği
   statik doğrulamayla kontrol edildi. Görsel istemci bu ortamda
-  çalıştırılamadığından ikonların ekran görüntüsü alınmamıştır.
+  çalıştırılamadığından ikonların ekran görüntüsü alınmamıştır; doğrulama
+  yapısal ve sunucu tarafıdır.
 
-## ZIP yükleme testi
+## ZIP paketleme testi
 
-```
-There are 3 data pack(s) enabled: [vanilla (built-in)],
-[file/testtrigger (world)], [file/Macaws_Unified.zip (world)]
-```
+İki arşiv de deflate ZIP olarak `dist/` altında üretildi:
 
-Resource pack ZIP'i de aynı `pack.mcmeta` kök yapısıyla üretildi.
+- `Macaws_Unified.zip` — datapack
+- `Macaws_Unified_ResourcePack.zip` — resource pack
+
+Datapack ZIP'i doğrudan dünya `datapacks` klasöründen yüklendi. Resource pack
+ZIP'i `pack.mcmeta` kök yapısıyla oluşturuldu; 46 tablo ikonu ve item-model
+tanımları arşiv içinde doğrulandı.

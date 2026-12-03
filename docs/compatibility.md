@@ -2,24 +2,24 @@
 
 ## Hedef sürüm
 
-- Minecraft Java **26.3** (15 Eylül 2026)
-- Data pack formatı: **121.0** (`min_format`/`max_format`: `[121, 0]`)
-- Resource pack formatı: **97.1** (`min_format`/`max_format`: `[97, 1]`)
+- Minecraft Java **1.21.11** (9 Aralık 2025)
+- Data pack formatı: **94.1** (`min_format`/`max_format`: `[94, 1]`)
+- Resource pack formatı: **75.0** (`min_format`/`max_format`: `[75, 0]`)
 - Dizin adları: `advancement`, `recipe`, `painting_variant`, `tags/function`, `tags/block`, `items` (tekil/yeni düzen)
 
-Bu değerler `misode/mcmeta` üzerindeki 26.3 `version.json` ve vanilla `pack.mcmeta` metadata'sı ile doğrulanmıştır.
+Bu değerler resmi `server-1.21.11.jar` içindeki `version.json` (`world_version` 4671, `protocol_version` 774) ve vanilla datapack `pack.mcmeta` metadata'sı ile doğrulanmıştır.
 
 ## Uygulanan teknik
 
 Datapack'ler gerçek blok ID'si kaydedemez. Bu nedenle bloklar şu yapıyla taklit edilir:
 
 1. Özel eşya, vanilla bir blok eşyasının (`mushroom_stem`, `petrified_oak_slab`, `oak_stairs`, `oak_trapdoor`) üzerine `minecraft:item_model` ve `minecraft:custom_data` bileşenleri eklenerek üretilir.
-2. Yerleştirme, `placed_block` advancement tetikleyicisi ve `match_tool` + `custom_data` predicate'i ile algılanır.
+2. Yerleştirme, `placed_block` advancement tetikleyicisi ve `match_tool` + `custom_data` predicate'i ile algılanır. 1.21.11'de `location` ve `entity` koşulları `condition` alanlı bir liste kullanır; bağımsız predicate dosyaları da `condition` alanlı loot-condition formatındadır.
 3. Oyuncunun bakış ışını, yerleştirilen vanilla bloğu bulur; blok durumuna göre model varyantı seçilir.
 4. Vanilla blok, taşıyıcı bir bloğa çevrilir; `item_display` modeli ve `interaction` hitbox'ı oluşturulur.
 5. Sol tıklama `player_hurt_entity`, sağ tıklama `player_interacted_with_entity` advancement'ları ile izlenir.
 6. Kırma, özel eşyayı düşürür ve entity'leri temizler. 10 saniyelik düşük frekanslı bakım görevi, taşıyıcı bloğu kaybolan display'leri temizler.
-7. İnce path/trapdoor taşıyıcıları `structure_void` kullanır. Vanilla 26.3 `minecraft:replaceable` etiketinde `structure_void` bulunduğundan, bu etiket 26.3 listesinin `structure_void` hariç birebir kopyasıyla geçersiz kılınır. Böylece oyuncular taşıyıcıyı başka bir blokla değiştiremez ve yerleştirme ışını mevcut taşıyıcıların içinden geçmez.
+7. İnce path/trapdoor taşıyıcıları `structure_void` kullanır. Vanilla 1.21.11 `minecraft:replaceable` etiketinde `structure_void` bulunduğundan, bu etiket 1.21.11 listesinin `structure_void` hariç birebir kopyasıyla geçersiz kılınır. Böylece oyuncular taşıyıcıyı başka bir blokla değiştiremez ve yerleştirme ışını mevcut taşıyıcıların içinden geçmez.
 
 Tick döngüsü kullanılmaz. Tüm event'ler advancement tabanlıdır.
 
