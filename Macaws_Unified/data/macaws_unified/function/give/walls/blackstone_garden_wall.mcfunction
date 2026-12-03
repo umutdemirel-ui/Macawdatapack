@@ -1,0 +1,1 @@
+give @s minecraft:blackstone_wall[minecraft:item_model="macaws_unified:blackstone_garden_wall",minecraft:custom_data={"macaws_unified":{"id":"blackstone_garden_wall","kind":"wall"}},minecraft:item_name={"translate":"item.macaws_unified.blackstone_garden_wall"},minecraft:lore=[{"text":"Macaw's Unified","color":"gray","italic":0b},{"text":"Wall","color":"dark_gray","italic":0b}]]

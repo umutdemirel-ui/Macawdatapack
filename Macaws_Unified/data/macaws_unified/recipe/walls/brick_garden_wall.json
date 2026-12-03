@@ -1,0 +1,39 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "PPP",
+  "PPP"
+ ],
+ "key": {
+  "P": "minecraft:bricks"
+ },
+ "result": {
+  "id": "minecraft:brick_wall",
+  "count": 6,
+  "components": {
+   "minecraft:item_model": "macaws_unified:brick_garden_wall",
+   "minecraft:custom_data": {
+    "macaws_unified": {
+     "id": "brick_garden_wall",
+     "kind": "wall"
+    }
+   },
+   "minecraft:item_name": {
+    "translate": "item.macaws_unified.brick_garden_wall"
+   },
+   "minecraft:lore": [
+    {
+     "text": "Macaw's Unified",
+     "color": "gray",
+     "italic": false
+    },
+    {
+     "text": "Wall",
+     "color": "dark_gray",
+     "italic": false
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "PSP",
+  "PSP"
+ ],
+ "key": {
+  "P": "minecraft:spruce_planks",
+  "S": "minecraft:stick"
+ },
+ "result": {
+  "id": "minecraft:spruce_fence",
+  "count": 3,
+  "components": {
+   "minecraft:item_model": "macaws_unified:spruce_picket_fence",
+   "minecraft:custom_data": {
+    "macaws_unified": {
+     "id": "spruce_picket_fence",
+     "kind": "fence"
+    }
+   },
+   "minecraft:item_name": {
+    "translate": "item.macaws_unified.spruce_picket_fence"
+   },
+   "minecraft:lore": [
+    {
+     "text": "Macaw's Unified",
+     "color": "gray",
+     "italic": false
+    },
+    {
+     "text": "Fence",
+     "color": "dark_gray",
+     "italic": false
+    }
+   ]
+  }
+ }
+}

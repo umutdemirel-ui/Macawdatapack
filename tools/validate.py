@@ -90,9 +90,33 @@ for path in items_dir.rglob("*.json"):
         rel = ref.split(":", 1)[1]
         check((models_dir / f"{rel}.json").exists(), f"{path}: missing model {ref}")
 
+# Custom blockstate files reference models that exist.
+blockstates_dir = RP / "assets" / "macaws_unified" / "blockstates"
+for path in blockstates_dir.glob("*.json"):
+    data = load(path)
+    if not data:
+        continue
+    variants = data.get("variants", {})
+    check(bool(variants), f"{path}: no blockstate variants")
+    for variant in variants.values():
+        ref = variant.get("model", "")
+        if ref.startswith("macaws_unified:"):
+            rel = ref.split(":", 1)[1]
+            check((models_dir / f"{rel}.json").exists(), f"{path}: missing model {ref}")
+
+# Fence/wall connection tags must follow their vanilla families.
+connectable = load(DP / "data" / "macaws_unified" / "tags" / "block" / "connectable.json") or {}
+for tag in ("#minecraft:fences", "#minecraft:walls"):
+    check(tag in connectable.get("values", []), f"connectable.json missing {tag}")
+fence_connectable = load(DP / "data" / "macaws_unified" / "tags" / "block" / "fence_connectable.json") or {}
+wall_connectable = load(DP / "data" / "macaws_unified" / "tags" / "block" / "wall_connectable.json") or {}
+check("#minecraft:fences" in fence_connectable.get("values", []), "fence_connectable.json missing #minecraft:fences")
+check("#minecraft:fence_gates" in fence_connectable.get("values", []), "fence_connectable.json missing #minecraft:fence_gates")
+check(wall_connectable.get("values") == ["#minecraft:walls"], "wall_connectable.json must contain only #minecraft:walls")
+
 # Registry consistency
 registry_ids = set()
-for family in ("paths", "trapdoors"):
+for family in ("paths", "trapdoors", "doors", "fences", "walls"):
     path = DP / "data" / "macaws_unified" / "function" / "registry" / f"{family}.mcfunction"
     check(path.exists(), f"missing registry {family}")
     if not path.exists():
@@ -122,7 +146,7 @@ for family in ("paths", "trapdoors"):
         )
 
 # Generated state functions must only reference registered variant keys.
-for family in ("paths", "trapdoors"):
+for family in ("paths", "trapdoors", "doors", "fences", "walls"):
     registry_file = DP / "data" / "macaws_unified" / "function" / "registry" / f"{family}.mcfunction"
     if not registry_file.exists():
         continue

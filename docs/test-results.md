@@ -107,3 +107,40 @@ VOID_NOT_RAYPASS
 Datapack ZIP'i doğrudan dünya `datapacks` klasöründen yüklendi. Resource pack
 ZIP'i `pack.mcmeta` kök yapısıyla oluşturuldu; 46 tablo ikonu ve item-model
 tanımları arşiv içinde doğrulandı.
+
+## Özgün Doors / Fences / Walls genişletmesi
+
+Son build: **526 blok, 524 tarif, 46 tablo, 1.447 fonksiyon**.
+`python3 tools/build.py`, `python3 tools/validate.py` ve
+`python3 tools/make_inventory.py` başarılı.
+
+- 14 panel kapı × 8 yön/açılma durumu = **112** varyant.
+- 12 picket fence × 16 bağlantı maskesi = **192** varyant.
+- 15 garden wall × 16 bağlantı maskesi = **240** varyant.
+- Son ZIP, Java 1.21.11 test sunucusuna kopyalanıp `/reload` ile yüklendi.
+  Üç ailenin tüm **544 varyantında** display, interaction, model ve taşıyıcı
+  denetimleri geçti; bu son koşuda `FAIL_` kaydı yok.
+- Gerçek oyuncu paketleriyle ahşap kapı, cam kapı, çit ve duvar yerleştirildi:
+  `EXP_DOOR_PLACE_PASS` (iki malzeme), `EXP_FENCE_PLACE_PASS`,
+  `EXP_WALL_PLACE_PASS`. İlk kapı denemesi yanlış nişan yüzünden başarısızdı;
+  düzeltilmiş bakışla geçti.
+- Sağ tıklama paketleriyle kapının alt/üst taşıyıcı ve kayıtlı model durumu
+  doğrulandı: `EXP_DOOR_OPEN_PASS`, `EXP_DOOR_CLOSE_PASS`. Ara geliştirme
+  koşularında görülen variant hataları son iki kontrolde tekrar etmedi.
+- Son ZIP üzerinde **2.580 Paths + 2.704 Trapdoors** varyant regresyonu yeniden
+  çalıştırıldı: `CHUNK_PATHS_25_DONE`, `CHUNK_TRAPDOORS_27_DONE`,
+  `REGRESSION_FINAL_DONE`; `FAIL_` yok.
+- Çit/duvar komşu ekleme ve kaldırma, özel drop, display/hitbox temizliği ve
+  kapının iki taşıyıcısının kırılma sırasında kaldırılması runtime fonksiyonları
+  üzerinden denetlendi: `PASS_CONNECT_fence`, `PASS_CONNECT_wall`,
+  `BEHAVIOR_TEST_DONE`; `FAIL_` yok. Tekrar kullanılabilir senaryo
+  `tools/tests/` içindedir (yalnızca atıl test dünyasında çalıştırın).
+- Son reload’da Macaw namespace parse/function/tag/advancement hatası yok.
+  Eski deneysel `test:*` advancement dosyaları son koşudan önce test dünyasından
+  kaldırıldı; önceki loglardaki bunlara ait parse hataları pakete ait değildir.
+
+Bu genişletme Macaw’s Doors/Fences modlarının tam varyant portu değildir:
+**41 özgün, vanilla dokulu blok** ekler. Grafik istemci çalıştırılmadığı için
+texture/model görünümü ekran görüntüsüyle doğrulanmadı. Kar **10/10** ve tablo
+**46/46** gerçek yerleştirme/variant sonuçları önceki 1.21.11 baseline testleridir;
+son genişletmede bunların görsel/oyuncu-paketi testlerinin tamamı tekrar edilmedi.

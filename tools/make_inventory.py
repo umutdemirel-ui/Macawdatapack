@@ -28,6 +28,9 @@ def read_registry(family):
 def main():
     paths = read_registry("paths")
     trapdoors = read_registry("trapdoors")
+    doors = read_registry("doors")
+    fences = read_registry("fences")
+    walls = read_registry("walls")
     paintings = []
     for path in sorted((DP / "data" / "macaws_unified" / "painting_variant").glob("*.json")):
         data = json.loads(path.read_text())
@@ -39,7 +42,14 @@ def main():
                 "height": data["height"],
             }
         )
-    inventory = {"paths": paths, "trapdoors": trapdoors, "paintings": paintings}
+    inventory = {
+        "paths": paths,
+        "trapdoors": trapdoors,
+        "doors": doors,
+        "fences": fences,
+        "walls": walls,
+        "paintings": paintings,
+    }
     (ROOT / "docs").mkdir(exist_ok=True)
     (ROOT / "docs" / "inventory.json").write_text(
         json.dumps(inventory, indent=1, ensure_ascii=False) + "\n", encoding="utf-8"
@@ -52,6 +62,9 @@ def main():
         "",
         f"- Paths & Pavings: **{len(paths)}** blok",
         f"- Trapdoors: **{len(trapdoors)}** blok",
+        f"- Doors: **{len(doors)}** blok (özgün, vanilla dokulu)",
+        f"- Fences: **{len(fences)}** blok (özgün, vanilla dokulu)",
+        f"- Walls: **{len(walls)}** blok (özgün, vanilla dokulu)",
         f"- Paintings: **{len(paintings)}** tablo",
         "",
         "## Paths & Pavings türleri",
@@ -63,7 +76,7 @@ def main():
     for kind in sorted(counts):
         lines.append(f"- `{kind}`: {counts[kind]}")
     lines += ["", "## Blok listesi", "", "| ID | Tür | Varyant | Taşıyıcı |", "|---|---|---|"]
-    for row in paths + trapdoors:
+    for row in paths + trapdoors + doors + fences + walls:
         lines.append(
             f"| `{row['id']}` | {row['kind']} | {row['variants']} | `{row['placed_block']}` |"
         )
@@ -72,7 +85,11 @@ def main():
         lines.append(f"| `{row['id']}` | `{row['asset_id']}` | {row['width']}×{row['height']} |")
     lines.append("")
     (ROOT / "docs" / "inventory.md").write_text("\n".join(lines), encoding="utf-8")
-    print(f"Inventory: {len(paths)} paths, {len(trapdoors)} trapdoors, {len(paintings)} paintings")
+    print(
+        f"Inventory: {len(paths)} paths, {len(trapdoors)} trapdoors, "
+        f"{len(doors)} doors, {len(fences)} fences, {len(walls)} walls, "
+        f"{len(paintings)} paintings"
+    )
 
 
 if __name__ == "__main__":

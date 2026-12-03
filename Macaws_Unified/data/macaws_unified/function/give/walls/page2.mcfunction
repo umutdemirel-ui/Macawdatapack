@@ -1,0 +1,7 @@
+tellraw @s [{"text":"=== Walls (2/2) ===","color":"gold","bold":true}]
+tellraw @s {"text": "Prismarine Garden Wall", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/function macaws_unified:give/walls/prismarine_garden_wall"}, "hoverEvent": {"action": "show_text", "contents": "Click to give"}}
+tellraw @s {"text": "Purpur Garden Wall", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/function macaws_unified:give/walls/purpur_garden_wall"}, "hoverEvent": {"action": "show_text", "contents": "Click to give"}}
+tellraw @s {"text": "Red Sandstone Garden Wall", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/function macaws_unified:give/walls/red_sandstone_garden_wall"}, "hoverEvent": {"action": "show_text", "contents": "Click to give"}}
+tellraw @s {"text": "Sandstone Garden Wall", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/function macaws_unified:give/walls/sandstone_garden_wall"}, "hoverEvent": {"action": "show_text", "contents": "Click to give"}}
+tellraw @s {"text": "Stone Brick Garden Wall", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/function macaws_unified:give/walls/stone_brick_garden_wall"}, "hoverEvent": {"action": "show_text", "contents": "Click to give"}}
+tellraw @s [{"text": "[Prev]", "color": "aqua", "clickEvent": {"action": "run_command", "value": "/function macaws_unified:give/walls/page1"}}]

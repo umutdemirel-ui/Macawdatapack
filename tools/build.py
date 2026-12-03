@@ -282,9 +282,9 @@ def variant_model_name(variant):
 class Pack:
     def __init__(self):
         self.entries = {}
-        self.registry_lines = {"paths": [], "trapdoors": []}
+        self.registry_lines = {"paths": [], "trapdoors": [], "doors": [], "fences": [], "walls": []}
         self.lang = {}
-        self.give_ids = {"paths": [], "trapdoors": [], "paintings": []}
+        self.give_ids = {"paths": [], "trapdoors": [], "paintings": [], "doors": [], "fences": [], "walls": []}
         self.recipes = 0
         self.advancements = 0
 
@@ -980,6 +980,465 @@ def build_paintings(pack: Pack):
 # ---------------------------------------------------------------------------
 # Static data: hub, tags, advancements
 # ---------------------------------------------------------------------------
+# ---------------------------------------------------------------------------
+# Original vanilla-textured Doors, Fences and Walls
+# ---------------------------------------------------------------------------
+#
+# These families are original implementations for the unified datapack.  They
+# do not use the upstream Doors or Fences/Walls archives (which do not ship
+# their assets).  Geometry, item models, recipes and placement data are built
+# here from scratch and only vanilla Minecraft textures are referenced.
+WOODS = [
+    ("oak", "minecraft:oak_planks", "minecraft:oak_fence"),
+    ("spruce", "minecraft:spruce_planks", "minecraft:spruce_fence"),
+    ("birch", "minecraft:birch_planks", "minecraft:birch_fence"),
+    ("jungle", "minecraft:jungle_planks", "minecraft:jungle_fence"),
+    ("acacia", "minecraft:acacia_planks", "minecraft:acacia_fence"),
+    ("dark_oak", "minecraft:dark_oak_planks", "minecraft:dark_oak_fence"),
+    ("mangrove", "minecraft:mangrove_planks", "minecraft:mangrove_fence"),
+    ("cherry", "minecraft:cherry_planks", "minecraft:cherry_fence"),
+    ("bamboo", "minecraft:bamboo_planks", "minecraft:bamboo_fence"),
+    ("crimson", "minecraft:crimson_planks", "minecraft:crimson_fence"),
+    ("warped", "minecraft:warped_planks", "minecraft:warped_fence"),
+    ("pale_oak", "minecraft:pale_oak_planks", "minecraft:pale_oak_fence"),
+]
+
+# material id, crafting ingredient, texture, matching vanilla wall carrier
+WALL_MATERIALS = [
+    ("cobblestone", "minecraft:cobblestone", "minecraft:block/cobblestone", "minecraft:cobblestone_wall"),
+    ("mossy_cobblestone", "minecraft:mossy_cobblestone", "minecraft:block/mossy_cobblestone", "minecraft:mossy_cobblestone_wall"),
+    ("stone_brick", "minecraft:stone_bricks", "minecraft:block/stone_bricks", "minecraft:stone_brick_wall"),
+    ("mossy_stone_brick", "minecraft:mossy_stone_bricks", "minecraft:block/mossy_stone_bricks", "minecraft:mossy_stone_brick_wall"),
+    ("brick", "minecraft:bricks", "minecraft:block/bricks", "minecraft:brick_wall"),
+    ("mud_brick", "minecraft:mud_bricks", "minecraft:block/mud_bricks", "minecraft:mud_brick_wall"),
+    ("sandstone", "minecraft:sandstone", "minecraft:block/sandstone_bottom", "minecraft:sandstone_wall"),
+    ("red_sandstone", "minecraft:red_sandstone", "minecraft:block/red_sandstone_bottom", "minecraft:red_sandstone_wall"),
+    ("granite", "minecraft:granite", "minecraft:block/granite", "minecraft:granite_wall"),
+    ("diorite", "minecraft:diorite", "minecraft:block/diorite", "minecraft:diorite_wall"),
+    ("andesite", "minecraft:andesite", "minecraft:block/andesite", "minecraft:andesite_wall"),
+    ("prismarine", "minecraft:prismarine", "minecraft:block/prismarine", "minecraft:prismarine_wall"),
+    ("blackstone", "minecraft:blackstone", "minecraft:block/blackstone", "minecraft:blackstone_wall"),
+    ("end_stone_brick", "minecraft:end_stone_bricks", "minecraft:block/end_stone_bricks", "minecraft:end_stone_brick_wall"),
+    # Vanilla has no purpur wall; a cobblestone wall is used as the invisible
+    # functional carrier and the custom model supplies the purpur appearance.
+    ("purpur", "minecraft:purpur_block", "minecraft:block/purpur_block", "minecraft:cobblestone_wall"),
+]
+
+DOOR_FACINGS = {"north": 0, "east": 90, "south": 180, "west": 270}
+
+
+def cuboid(x1, y1, z1, x2, y2, z2, texture="#all"):
+    return {
+        "from": [x1, y1, z1],
+        "to": [x2, y2, z2],
+        "faces": {
+            face: {"texture": texture}
+            for face in ("north", "east", "south", "west", "up", "down")
+        },
+    }
+
+
+def write_element_model(path: Path, elements, textures, gui=False, door=False, render_type=None):
+    data = {
+        "parent": "minecraft:block/block",
+        "textures": textures,
+        "elements": elements,
+    }
+    if render_type:
+        data["render_type"] = render_type
+    if gui:
+        scale = 0.40 if door else 0.62
+        data["display"] = {
+            "gui": {
+                "rotation": [30, 225, 0],
+                "translation": [0, -2 if door else 0, 0],
+                "scale": [scale, scale, scale],
+            },
+            "fixed": {
+                "rotation": [0, 180, 0],
+                "scale": [0.5, 0.5, 0.5],
+            },
+            "ground": {
+                "translation": [0, 3, 0],
+                "scale": [0.25, 0.25, 0.25],
+            },
+        }
+    write_json(path, data)
+
+
+def door_elements(open_state: bool, glass: bool):
+    """Two-block-high original door model; north is the closed front."""
+    if glass:
+        if not open_state:
+            return [
+                cuboid(1, 1, 1, 15, 31, 2),
+                cuboid(0, 0, 0, 16, 2, 3, "#frame"),
+                cuboid(0, 30, 0, 16, 32, 3, "#frame"),
+                cuboid(0, 2, 0, 2, 30, 3, "#frame"),
+                cuboid(14, 2, 0, 16, 30, 3, "#frame"),
+                cuboid(2, 15, 0, 14, 17, 3, "#frame"),
+                cuboid(12, 14, 3, 14, 18, 4, "#handle"),
+            ]
+        return [
+            cuboid(1, 1, 1, 2, 31, 15),
+            cuboid(0, 0, 0, 3, 2, 16, "#frame"),
+            cuboid(0, 30, 0, 3, 32, 16, "#frame"),
+            cuboid(0, 2, 0, 3, 30, 2, "#frame"),
+            cuboid(0, 2, 14, 3, 30, 16, "#frame"),
+            cuboid(0, 15, 2, 3, 17, 14, "#frame"),
+            cuboid(3, 14, 12, 4, 18, 14, "#handle"),
+        ]
+    if not open_state:
+        return [
+            cuboid(0, 0, 0, 16, 32, 3),
+            cuboid(0, 0, 3, 16, 2, 4),
+            cuboid(0, 30, 3, 16, 32, 4),
+            cuboid(0, 2, 3, 2, 30, 4),
+            cuboid(14, 2, 3, 16, 30, 4),
+            cuboid(2, 15, 3, 14, 17, 4),
+            cuboid(12, 14, 4, 14, 18, 5, "#handle"),
+        ]
+    return [
+        cuboid(0, 0, 0, 3, 32, 16),
+        cuboid(3, 0, 0, 4, 2, 16),
+        cuboid(3, 30, 0, 4, 32, 16),
+        cuboid(3, 2, 0, 4, 30, 2),
+        cuboid(3, 2, 14, 4, 30, 16),
+        cuboid(3, 15, 2, 4, 17, 14),
+        cuboid(4, 14, 12, 5, 18, 14, "#handle"),
+    ]
+
+
+def fence_elements(north: bool, south: bool, east: bool, west: bool):
+    """Picket-fence silhouette.
+
+    The lower structure matches the vanilla fence envelope so the functional
+    vanilla fence carrier is fully hidden by the custom display model.
+    """
+    elements = [
+        cuboid(6, 0, 6, 10, 16, 10),
+        cuboid(5, 16, 5, 11, 17, 11),
+    ]
+    if north:
+        elements += [
+            cuboid(7, 6, 0, 9, 9, 6),
+            cuboid(7, 12, 0, 9, 15, 6),
+            cuboid(6, 9, 0, 10, 16, 2),
+        ]
+    if south:
+        elements += [
+            cuboid(7, 6, 10, 9, 9, 16),
+            cuboid(7, 12, 10, 9, 15, 16),
+            cuboid(6, 9, 14, 10, 16, 16),
+        ]
+    if east:
+        elements += [
+            cuboid(10, 6, 7, 16, 9, 9),
+            cuboid(10, 12, 7, 16, 15, 9),
+            cuboid(14, 9, 6, 16, 16, 10),
+        ]
+    if west:
+        elements += [
+            cuboid(0, 6, 7, 6, 9, 9),
+            cuboid(0, 12, 7, 6, 15, 9),
+            cuboid(0, 9, 6, 2, 16, 10),
+        ]
+    return elements
+
+
+def wall_elements(north: bool, south: bool, east: bool, west: bool):
+    """Garden-wall silhouette covering both low and tall vanilla wall states."""
+    elements = [
+        cuboid(4, 0, 4, 12, 16, 12),
+        cuboid(3, 14, 3, 13, 17, 13),
+    ]
+    if north:
+        elements.append(cuboid(4, 0, 0, 12, 16, 8))
+    if south:
+        elements.append(cuboid(4, 0, 8, 12, 16, 16))
+    if east:
+        elements.append(cuboid(8, 0, 4, 16, 16, 12))
+    if west:
+        elements.append(cuboid(0, 0, 4, 8, 16, 12))
+    return elements
+
+
+def connection_key(mask: int) -> str:
+    return (
+        f"north={'true' if mask & 1 else 'false'},"
+        f"south={'true' if mask & 2 else 'false'},"
+        f"east={'true' if mask & 4 else 'false'},"
+        f"west={'true' if mask & 8 else 'false'}"
+    )
+
+
+def connection_suffix(mask: int) -> str:
+    return f"n{int(bool(mask & 1))}s{int(bool(mask & 2))}e{int(bool(mask & 4))}w{int(bool(mask & 8))}"
+
+
+def fence_base(base_item: str, mask: int) -> str:
+    return (
+        f"{base_item}[north={str(bool(mask & 1)).lower()},"
+        f"south={str(bool(mask & 2)).lower()},"
+        f"east={str(bool(mask & 4)).lower()},"
+        f"west={str(bool(mask & 8)).lower()},waterlogged=false]"
+    )
+
+
+def wall_base(base_item: str, mask: int) -> str:
+    return (
+        f"{base_item}[north={'low' if mask & 1 else 'none'},"
+        f"south={'low' if mask & 2 else 'none'},"
+        f"east={'low' if mask & 4 else 'none'},"
+        f"west={'low' if mask & 8 else 'none'},up=true,waterlogged=false]"
+    )
+
+
+def write_blockstate(block_id: str, variants: dict):
+    write_json(
+        RP / "assets" / "macaws_unified" / "blockstates" / f"{block_id}.json",
+        {"variants": variants},
+    )
+
+
+def write_shaped_recipe(pack: Pack, family: str, block_id: str, pattern, key, count):
+    entry = pack.entries[block_id]
+    out = {
+        "type": "minecraft:crafting_shaped",
+        "category": "building",
+        "pattern": pattern,
+        "key": key,
+        "result": result_stack(
+            block_id, entry["kind"], entry["placed_block"], block_id, count
+        ),
+    }
+    write_json(DP / "data" / "macaws_unified" / "recipe" / family / f"{block_id}.json", out)
+    pack.recipes += 1
+
+
+def build_doors(pack: Pack):
+    materials = [
+        (f"{wood}_panel_door", planks, "minecraft:block/" + wood + "_planks", False)
+        for wood, planks, _ in WOODS
+    ]
+    materials += [
+        ("iron_panel_door", "minecraft:iron_ingot", "minecraft:block/iron_block", False),
+        ("glass_panel_door", "minecraft:glass", "minecraft:block/glass", True),
+    ]
+    for block_id, ingredient, texture, glass in materials:
+        textures = {
+            "particle": texture,
+            "all": texture,
+            "frame": "minecraft:block/iron_block",
+            "handle": "minecraft:block/iron_block",
+        }
+        closed_path = f"block/{block_id}_closed"
+        open_path = f"block/{block_id}_open"
+        render_type = "minecraft:cutout" if glass else None
+        write_element_model(
+            RP / "assets" / "macaws_unified" / "models" / f"{closed_path}.json",
+            door_elements(False, glass),
+            textures,
+            render_type=render_type,
+        )
+        write_element_model(
+            RP / "assets" / "macaws_unified" / "models" / f"{open_path}.json",
+            door_elements(True, glass),
+            textures,
+            render_type=render_type,
+        )
+        write_element_model(
+            RP / "assets" / "macaws_unified" / "models" / "item" / f"{block_id}.json",
+            door_elements(False, glass),
+            textures,
+            gui=True,
+            door=True,
+            render_type=render_type,
+        )
+
+        variants = {}
+        blockstate_variants = {}
+        for facing, rotation in DOOR_FACINGS.items():
+            for opened in (False, True):
+                key = f"facing={facing},open={str(opened).lower()}"
+                model_path = open_path if opened else closed_path
+                model_id = block_id if (facing == "north" and not opened) else (
+                    f"{block_id}_{'open_' if opened else ''}{facing}"
+                )
+                write_item_model(model_id, model_path)
+                blockstate_variants[key] = {
+                    "model": f"macaws_unified:{model_path}",
+                    "y": rotation,
+                }
+                base = "minecraft:structure_void" if opened else "minecraft:barrier"
+                variant = base_variant(
+                    f"macaws_unified:{model_id}",
+                    0,
+                    rotation,
+                    base,
+                    1.0,
+                    (0, 0.5, 0),
+                    0.0,
+                    2.0,
+                    FULLBRIGHT,
+                )
+                variant["top_base"] = base
+                variant["next"] = f"facing={facing},open={str(not opened).lower()}"
+                variants[key] = variant
+        # The item uses a centred two-block-high render, not a state model.
+        write_item_model(block_id, f"item/{block_id}")
+        write_blockstate(block_id, blockstate_variants)
+
+        entry = {
+            "id": block_id,
+            "kind": "door",
+            "placed_block": "minecraft:mushroom_stem",
+            "item": item_stack(block_id, "door", "minecraft:mushroom_stem", block_id, 1),
+            "variants": variants,
+        }
+        pack.add_entry("doors", block_id, entry)
+        pack.write_place_files("doors", block_id, "minecraft:mushroom_stem")
+        pack.write_give_function("doors", block_id, "minecraft:mushroom_stem", block_id)
+        pack.lang[f"item.macaws_unified.{block_id}"] = title_case(block_id)
+        write_shaped_recipe(
+            pack,
+            "doors",
+            block_id,
+            ["PP", "PP", "PP"],
+            {"P": ingredient},
+            3,
+        )
+
+
+def build_fences(pack: Pack):
+    for wood, planks, fence_item in WOODS:
+        block_id = f"{wood}_picket_fence"
+        texture = "minecraft:block/" + wood + "_planks"
+        textures = {"particle": texture, "all": texture}
+        variants = {}
+        blockstate_variants = {}
+        for mask in range(16):
+            key = connection_key(mask)
+            model_id = f"{block_id}_{connection_suffix(mask)}"
+            model_path = f"block/{model_id}"
+            elements = fence_elements(
+                bool(mask & 1), bool(mask & 2), bool(mask & 4), bool(mask & 8)
+            )
+            write_element_model(
+                RP / "assets" / "macaws_unified" / "models" / f"{model_path}.json",
+                elements,
+                textures,
+            )
+            write_item_model(model_id, model_path)
+            blockstate_variants[key] = {"model": f"macaws_unified:{model_path}"}
+            variants[key] = base_variant(
+                f"macaws_unified:{model_id}",
+                0,
+                0,
+                fence_base(fence_item, mask),
+                1.001,
+                (0, 0, 0),
+                0.0,
+                1.5,
+                FULLBRIGHT,
+            )
+        write_element_model(
+            RP / "assets" / "macaws_unified" / "models" / "item" / f"{block_id}.json",
+            fence_elements(False, False, False, False),
+            textures,
+            gui=True,
+        )
+        write_item_model(block_id, f"item/{block_id}")
+        write_blockstate(block_id, blockstate_variants)
+
+        entry = {
+            "id": block_id,
+            "kind": "fence",
+            "placed_block": fence_item,
+            "item": item_stack(block_id, "fence", fence_item, block_id, 1),
+            "variants": variants,
+        }
+        pack.add_entry("fences", block_id, entry)
+        pack.write_place_files("fences", block_id, fence_item)
+        pack.write_give_function("fences", block_id, fence_item, block_id)
+        pack.lang[f"item.macaws_unified.{block_id}"] = title_case(block_id)
+        write_shaped_recipe(
+            pack,
+            "fences",
+            block_id,
+            ["PSP", "PSP"],
+            {"P": planks, "S": "minecraft:stick"},
+            3,
+        )
+
+
+def build_walls(pack: Pack):
+    for material, ingredient, texture, wall_item in WALL_MATERIALS:
+        block_id = f"{material}_garden_wall"
+        textures = {"particle": texture, "all": texture}
+        variants = {}
+        blockstate_variants = {}
+        for mask in range(16):
+            key = connection_key(mask)
+            model_id = f"{block_id}_{connection_suffix(mask)}"
+            model_path = f"block/{model_id}"
+            elements = wall_elements(
+                bool(mask & 1), bool(mask & 2), bool(mask & 4), bool(mask & 8)
+            )
+            write_element_model(
+                RP / "assets" / "macaws_unified" / "models" / f"{model_path}.json",
+                elements,
+                textures,
+            )
+            write_item_model(model_id, model_path)
+            blockstate_variants[key] = {"model": f"macaws_unified:{model_path}"}
+            variants[key] = base_variant(
+                f"macaws_unified:{model_id}",
+                0,
+                0,
+                wall_base(wall_item, mask),
+                1.001,
+                (0, 0, 0),
+                0.0,
+                1.5,
+                FULLBRIGHT,
+            )
+        write_element_model(
+            RP / "assets" / "macaws_unified" / "models" / "item" / f"{block_id}.json",
+            wall_elements(False, False, False, False),
+            textures,
+            gui=True,
+        )
+        write_item_model(block_id, f"item/{block_id}")
+        write_blockstate(block_id, blockstate_variants)
+
+        entry = {
+            "id": block_id,
+            "kind": "wall",
+            "placed_block": wall_item,
+            "item": item_stack(block_id, "wall", wall_item, block_id, 1),
+            "variants": variants,
+        }
+        pack.add_entry("walls", block_id, entry)
+        pack.write_place_files("walls", block_id, wall_item)
+        pack.write_give_function("walls", block_id, wall_item, block_id)
+        pack.lang[f"item.macaws_unified.{block_id}"] = title_case(block_id)
+        write_shaped_recipe(
+            pack,
+            "walls",
+            block_id,
+            ["PPP", "PPP"],
+            {"P": ingredient},
+            6,
+        )
+
+
+def build_original_families(pack: Pack):
+    build_doors(pack)
+    build_fences(pack)
+    build_walls(pack)
+
+
 def format_pair(value) -> list[int]:
     """Turn a version.json pack format such as 94.1 into [94, 1]."""
     major_text, _, minor_text = f"{value:.1f}".partition(".")
@@ -1090,16 +1549,63 @@ def write_static(pack: Pack):
             },
         )
 
+    # Fence/wall connection scan tags. Custom carriers are vanilla fences and
+    # walls, so these also connect to the equivalent vanilla blocks. Fences
+    # and walls intentionally use separate tags, matching vanilla connection
+    # rules instead of joining every fence to every wall.
+    write_json(
+        DP / "data" / "macaws_unified" / "tags" / "block" / "connectable.json",
+        {"values": ["#minecraft:fences", "#minecraft:walls"]},
+    )
+    write_json(
+        DP / "data" / "macaws_unified" / "tags" / "block" / "fence_connectable.json",
+        {"values": ["#minecraft:fences", "#minecraft:fence_gates"]},
+    )
+    write_json(
+        DP / "data" / "macaws_unified" / "tags" / "block" / "wall_connectable.json",
+        {"values": ["#minecraft:walls"]},
+    )
+
     # Give hub
-    paths_count = len(pack.give_ids["paths"])
-    trapdoors_count = len(pack.give_ids["trapdoors"])
-    paintings_count = len(pack.give_ids["paintings"])
+    def browser_line(entries):
+        components = []
+        for label, family, count, noun in entries:
+            components.append(
+                json.dumps(
+                    {
+                        "text": label,
+                        "color": "yellow",
+                        "clickEvent": {
+                            "action": "run_command",
+                            "value": f"/function macaws_unified:give/{family}/all",
+                        },
+                        "hoverEvent": {
+                            "action": "show_text",
+                            "contents": f"{count} {noun}",
+                        },
+                    },
+                    ensure_ascii=False,
+                )
+            )
+        return "tellraw @s [" + ",".join(components) + "]"
+
     hub = [
         'tellraw @s [{"text":"\\n=== Macaw\'s Unified - Item Browser ===","color":"gold","bold":true}]',
-        f'tellraw @s [{{"text":"[Paths & Pavings]","color":"yellow","clickEvent":{{"action":"run_command","value":"/function macaws_unified:give/paths/all"}},"hoverEvent":{{"action":"show_text","contents":"{paths_count} blocks"}}}},'
-        f'{{"text":"  [Trapdoors]","color":"yellow","clickEvent":{{"action":"run_command","value":"/function macaws_unified:give/trapdoors/all"}},"hoverEvent":{{"action":"show_text","contents":"{trapdoors_count} blocks"}}}},'
-        f'{{"text":"  [Paintings]","color":"yellow","clickEvent":{{"action":"run_command","value":"/function macaws_unified:give/paintings/all"}},"hoverEvent":{{"action":"show_text","contents":"{paintings_count} paintings"}}}}]',
-        'tellraw @s [{"text":"Category C (requires mod): Doors, Fences, Walls, Bridges, Stairs, Windows, Roofs, Furniture, Lights.","color":"gray"}]',
+        browser_line(
+            [
+                ("[Paths & Pavings]", "paths", len(pack.give_ids["paths"]), "blocks"),
+                ("  [Trapdoors]", "trapdoors", len(pack.give_ids["trapdoors"]), "blocks"),
+                ("  [Paintings]", "paintings", len(pack.give_ids["paintings"]), "paintings"),
+            ]
+        ),
+        browser_line(
+            [
+                ("[Doors]", "doors", len(pack.give_ids["doors"]), "blocks"),
+                ("  [Fences]", "fences", len(pack.give_ids["fences"]), "blocks"),
+                ("  [Walls]", "walls", len(pack.give_ids["walls"]), "blocks"),
+            ]
+        ),
+        'tellraw @s [{"text":"Other families (requires mod or not included): Bridges, Stairs, Windows, Roofs, Furniture, Lights.","color":"gray"}]',
         'tellraw @s [{"text":"=================================","color":"gold"}]',
     ]
     write_text(DP / "data" / "macaws_unified" / "function" / "give" / "all.mcfunction", "\n".join(hub) + "\n")
@@ -1182,6 +1688,7 @@ def main():
         DP / "data" / "macaws_unified" / "painting_variant",
         RP / "assets" / "macaws_unified" / "items",
         RP / "assets" / "macaws_unified" / "models",
+        RP / "assets" / "macaws_unified" / "blockstates",
         RP / "assets" / "macaws_unified" / "textures",
         RP / "assets" / "macaws_unified" / "lang",
         DP / "data" / "minecraft" / "tags" / "painting_variant",
@@ -1193,10 +1700,14 @@ def main():
     build_paths(pack)
     build_trapdoors(pack)
     build_paintings(pack)
+    build_original_families(pack)
     pack.write_registry()
     pack.write_pages("paths", "Paths & Pavings")
     pack.write_pages("trapdoors", "Trapdoors")
     pack.write_pages("paintings", "Paintings")
+    pack.write_pages("doors", "Doors")
+    pack.write_pages("fences", "Fences")
+    pack.write_pages("walls", "Walls")
     write_static(pack)
     validate(pack)
     package()

@@ -21,7 +21,7 @@ Datapack'ler gerçek blok ID'si kaydedemez. Bu nedenle bloklar şu yapıyla takl
 6. Kırma, özel eşyayı düşürür ve entity'leri temizler. 10 saniyelik düşük frekanslı bakım görevi, taşıyıcı bloğu kaybolan display'leri temizler.
 7. İnce path/trapdoor taşıyıcıları `structure_void` kullanır. Vanilla 1.21.11 `minecraft:replaceable` etiketinde `structure_void` bulunduğundan, bu etiket 1.21.11 listesinin `structure_void` hariç birebir kopyasıyla geçersiz kılınır. Böylece oyuncular taşıyıcıyı başka bir blokla değiştiremez ve yerleştirme ışını mevcut taşıyıcıların içinden geçmez.
 
-Tick döngüsü kullanılmaz. Tüm event'ler advancement tabanlıdır.
+Her-tick döngüsü kullanılmaz. Oyuncu etkileşimleri advancement tabanlıdır; çit/duvar bağlantıları 1 saniyelik, taşıyıcı temizliği 10 saniyelik scheduled function ile yenilenir.
 
 ## Aile bazında durum
 
@@ -30,8 +30,8 @@ Tick döngüsü kullanılmaz. Tüm event'ler advancement tabanlıdır.
 | Paths and Pavings | MIT, 1.21+ kaynak ağacı | 316 blok, 316 tarif, modeller/texture'lar |
 | Trapdoors | MIT, 1.20.2 kaynak ağacı | 169 blok, 167 tarif, modeller/texture'lar |
 | Paintings | MIT, 1.19.3 kaynak ağacı | 46 tablo, 46 painting variant |
-| Doors | MIT, Java-only (1.16.5–1.20.4) | Dahil değil |
-| Fences and Walls | MIT, Java-only (1.16.5–1.20.4) | Dahil değil |
+| Doors | Üst kaynak kullanılmadı; özgün uygulama | 14 panel kapı, 14 tarif, 112 yön/açılma varyantı |
+| Fences and Walls | Üst kaynak kullanılmadı; özgün uygulama | 12 çit + 15 duvar, 27 tarif, 432 bağlantı varyantı |
 | Bridges | All Rights Reserved | Kod/asset kopyalanmadı |
 | Stairs and Balconies | Lisans yok / ARR | Kod/asset kopyalanmadı |
 | Windows | Lisans yok / ARR | Kod/asset kopyalanmadı |
@@ -55,3 +55,10 @@ Tick döngüsü kullanılmaz. Tüm event'ler advancement tabanlıdır.
 - Trapdoors `bamboo_bamboo_trapdoor` modelindeki hatalı texture yolu, paketteki `block/bamboo/bamboo_trapdoor` texture'ına düzeltilir.
 - Vanilla painting eşyası tek bir genel ikon kullandığı için her tabloya 16×16 envanter ikonu, `item/generated` modeli ve `minecraft:item_model` bileşeni üretilir. İkonlar kaynak PNG'lerden en-boy oranı korunarak nearest-neighbor ile oluşturulur.
 - Mod içi `print_*` ara eşyaları pakete eklenmemiştir. Bu eşyaları kullanan tarifler, ilgili vanilla malzemelerle değiştirilmiştir. Cam ve metal trapdoor'lar ise kendi özel eşyalarıyla tarif girdisi olarak korunmuştur.
+## Özgün Doors / Fences / Walls
+
+Geometri, blockstate referansları, envanter modelleri, tarifler ve fonksiyonlar `tools/build.py` tarafından sıfırdan üretilir. Yalnızca vanilla texture yolları kullanılır; Doors/Fences mod asset’i veya kodu kopyalanmaz. Resource-pack blockstate dosyaları model eşlemelerini belgeler; gerçek custom blok kaydı oluşturmaz, çalışma anında modeller `item_display` ile seçilir.
+
+- Kapılar iki blokluk boş alanı denetler, dört yön ve açık/kapalı durum içerir. Alt/üst taşıyıcı ve iki blok yüksekliğinde interaction birlikte yönetilir; kırma tek özel eşya düşürür. Kapalı collision tam küptür; açık panelde collision, çift kapı/menteşe seçimi, waterlogging ve redstone yoktur. Demir kapı da elle açılır.
+- Çit/duvarlar kendi malzemelerinin görünür vanilla taşıyıcısını kullanır; özgün geometri taşıyıcıya eklenir, global vanilla modeller değiştirilmez. Dört yatay yönde 16 model maskesi bulunur. Çitler `#minecraft:fences` ve `#minecraft:fence_gates`, duvarlar `#minecraft:walls` komşularını izler. Tam küplere vanilla taşıyıcı bağlantısı ile özel ek geometrinin bağlantısı farklı olabilir.
+- Tarifler vanilla girdiler kullanır ve aynı girdili vanilla tariflerle çakışabilir; tarif kitabından özel çıktıyı seçin.

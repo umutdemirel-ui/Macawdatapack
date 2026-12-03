@@ -1,6 +1,6 @@
 # Macaw's Unified (Datapack + Resource Pack)
 
-**Macaw's Unified**, Macaw's Paths & Pavings, Macaw's Trapdoors ve Macaw's Paintings içeriklerini tek bir veri paketinde birleştiren, **Minecraft Java 1.21.11** için hazırlanmış bağımsız bir datapack/resource-pack projesidir. Mod veya plugin gerekmez.
+**Macaw's Unified**, Macaw's Paths & Pavings, Macaw's Trapdoors ve Macaw's Paintings içeriklerini tek bir veri paketinde birleştiren, **Minecraft Java 1.21.11** için hazırlanmış bağımsız bir datapack/resource-pack projesidir. Ayrıca özgün, vanilla dokulu Doors ve Fences/Walls koleksiyonları içerir. Mod veya plugin gerekmez.
 
 > Bu proje Macaw's modlarının resmi bir parçası değildir. Yalnızca MIT lisanslı kaynaklardan türetilmiştir; üçüncü taraf bildirimleri için `THIRD_PARTY_NOTICES.md` dosyasına bakın.
 
@@ -11,8 +11,8 @@
 | Macaw's Paths & Pavings | Blok | 316 | Uygulandı (155 path, 52 engraved, 52 slab, 52 stairs, 5 flattened) |
 | Macaw's Trapdoors | Blok | 169 | Uygulandı (167 tarif + 2 tarifsiz kaynak varyantı) |
 | Macaw's Paintings | Tablo | 46 | Uygulandı (yerleştirilebilir variant + özel envanter ikonları) |
-| Macaw's Doors | Blok | — | Bu datapack sürümünde yok |
-| Macaw's Fences and Walls | Blok | — | Bu datapack sürümünde yok |
+| Özgün Doors | Blok | 14 | 12 ahşap + demir + cam panel kapı |
+| Özgün Fences and Walls | Blok | 27 | 12 ahşap picket fence + 15 garden wall |
 | Macaw's Bridges | Blok | — | Bu datapack sürümünde yok (ARR) |
 | Macaw's Stairs and Balconies | Blok | — | Bu datapack sürümünde yok (ARR) |
 | Macaw's Windows | Blok | — | Bu datapack sürümünde yok (ARR) |
@@ -38,9 +38,19 @@ Hazır ZIP dosyaları `dist/` klasöründedir: `Macaws_Unified.zip` (datapack) v
 - **Engraved bloklar:** Elinizde kazma ile bloğa sağ tıklayın.
 - **Flattened bloklar:** Elinizde kürek ile bloğa sağ tıklayın.
 - **Trapdoor:** Sağ tıklayarak açıp kapatın.
+- **Doors:** İki blok yüksekliğinde panel kapılar; sağ tıklayarak açıp kapatın. Üstte boş alan gerekir. Demir kapı da elle açılır; redstone desteği yoktur.
+- **Fences/Walls:** Vanilla taşıyıcı collision’ı ve özgün ek geometri kullanır. Çitler çit/çit kapılarına, duvarlar diğer duvarlara bağlanır; özel model bağlantıları saniyede bir yenilenir.
 - **Kırma:** Bloğa sol tıklayın; özel eşya düşer.
 - **Paintings:** Tarayıcıdan tablo alın veya vanilla `painting` eşyasını kullanın. 46 tablo `placeable` etiketine eklenmiştir; tarayıcıdaki her tablo, kendi sanatını gösteren özel bir envanter ikonuna sahiptir.
-- **Tarifler:** 483 tarif datapack içinde yeniden üretilmiştir. Trapdoor tariflerindeki mod içi "print" ara eşyaları, ilgili vanilla malzemelerle değiştirilmiştir.
+- **Tarifler:** 524 tarif datapack içinde yeniden üretilmiştir. Trapdoor tariflerindeki mod içi "print" ara eşyaları, ilgili vanilla malzemelerle değiştirilmiştir.
+
+### Özgün koleksiyon tarifleri
+
+- Panel kapı: 2×3 ilgili tahta / demir külçesi / cam → 3 kapı.
+- Picket fence: iki sıra `tahta–çubuk–tahta` → 3 çit.
+- Garden wall: iki sıra üç ilgili taş malzemesi → 6 duvar.
+
+Tarif çıktıları özel eşyalardır; aynı girdili vanilla tarifleriyle tarif kitabında yan yana bulunabilir. Bunlar Macaw’s Doors/Fences modlarının birebir portu veya tüm mod varyantları değil, sıfırdan oluşturulmuş bağımsız bir koleksiyondur.
 
 ## Kaldırma
 
@@ -59,6 +69,8 @@ Ardından datapack klasörünü silebilirsiniz. Bu komut oluşturulan display/hi
 - Stairs/trapdoor model yönü yerleştirme anındaki duruma göre hesaplanır; sonradan komşu blok değişimi modeli güncellemez.
 - Yaratıcı modda taşıyıcı bloğun doğrudan kırılması veya `/setblock` ile silinmesi, 10 saniyelik temizlik döngüsünde eşya düşürür.
 - `structure_void` taşıyıcılarının yanlışlıkla değiştirilmesini önlemek için vanilla `minecraft:replaceable` etiketi, 1.21.11 listesinin `structure_void` hariç birebir kopyasıyla geçersiz kılınır. Başka datapack'lerle etiket çakışması olursa bu dosya gözden geçirilmelidir.
+- Kapılar kapalıyken iki `barrier`, açıkken iki `structure_void` kullanır; açık kapının yana açılan panelinde vanilla kapı collision’ı yoktur. Sabit menteşe kullanılır; su tutma ve redstone desteklenmez.
+- Çit/duvar taşıyıcıları görünür vanilla çit/duvardır; özel geometri bunların üzerine eklenir. Tam küplere vanilla bağlantıları görünebilir, ancak özel ek model yalnızca aynı aile etiketlerini izler.
 - Roofs, Furniture, Lights and Lamps kaynakları bulunamadığı için bu aileler pakete dahil değildir.
 - Bridges, Stairs and Balconies ve Windows için lisans/ARR kısıtı nedeniyle kod veya asset kopyalanmamıştır.
 

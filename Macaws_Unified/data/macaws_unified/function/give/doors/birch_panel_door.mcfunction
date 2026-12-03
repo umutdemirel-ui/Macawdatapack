@@ -1,0 +1,1 @@
+give @s minecraft:mushroom_stem[minecraft:item_model="macaws_unified:birch_panel_door",minecraft:custom_data={"macaws_unified":{"id":"birch_panel_door","kind":"door"}},minecraft:item_name={"translate":"item.macaws_unified.birch_panel_door"},minecraft:lore=[{"text":"Macaw's Unified","color":"gray","italic":0b},{"text":"Door","color":"dark_gray","italic":0b}]]

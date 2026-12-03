@@ -8,10 +8,15 @@ scoreboard objectives add macaws_unified.tmp dummy
 # Rebuild the block registry in storage (data only, no entities).
 function macaws_unified:registry/paths
 function macaws_unified:registry/trapdoors
+function macaws_unified:registry/doors
+function macaws_unified:registry/fences
+function macaws_unified:registry/walls
 
-# Low-frequency cleanup: removes displays whose base block disappeared.
+# Low-frequency maintenance: carrier cleanup and fence/wall neighbour updates.
 schedule clear macaws_unified:engine/maintenance/cleanup
 schedule function macaws_unified:engine/maintenance/cleanup 10s
+schedule clear macaws_unified:engine/maintenance/connections
+schedule function macaws_unified:engine/maintenance/connections 1s
 
 execute unless data storage macaws_unified:state loaded run tellraw @a [{"text":"[Macaw's Unified] ","color":"gold"},{"text":"Loaded for Minecraft 1.21.11. ","color":"gray"},{"text":"Browse items","color":"yellow","underlined":true,"clickEvent":{"action":"run_command","value":"/function macaws_unified:give/all"},"hoverEvent":{"action":"show_text","contents":"/function macaws_unified:give/all"}}]
 execute unless data storage macaws_unified:state loaded run data modify storage macaws_unified:state loaded set value 1b

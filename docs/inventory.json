@@ -2913,6 +2913,258 @@
    "variants": 16
   }
  ],
+ "doors": [
+  {
+   "id": "oak_panel_door",
+   "kind": "door",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 8
+  },
+  {
+   "id": "spruce_panel_door",
+   "kind": "door",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 8
+  },
+  {
+   "id": "birch_panel_door",
+   "kind": "door",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 8
+  },
+  {
+   "id": "jungle_panel_door",
+   "kind": "door",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 8
+  },
+  {
+   "id": "acacia_panel_door",
+   "kind": "door",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 8
+  },
+  {
+   "id": "dark_oak_panel_door",
+   "kind": "door",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 8
+  },
+  {
+   "id": "mangrove_panel_door",
+   "kind": "door",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 8
+  },
+  {
+   "id": "cherry_panel_door",
+   "kind": "door",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 8
+  },
+  {
+   "id": "bamboo_panel_door",
+   "kind": "door",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 8
+  },
+  {
+   "id": "crimson_panel_door",
+   "kind": "door",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 8
+  },
+  {
+   "id": "warped_panel_door",
+   "kind": "door",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 8
+  },
+  {
+   "id": "pale_oak_panel_door",
+   "kind": "door",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 8
+  },
+  {
+   "id": "iron_panel_door",
+   "kind": "door",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 8
+  },
+  {
+   "id": "glass_panel_door",
+   "kind": "door",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 8
+  }
+ ],
+ "fences": [
+  {
+   "id": "oak_picket_fence",
+   "kind": "fence",
+   "placed_block": "minecraft:oak_fence",
+   "variants": 16
+  },
+  {
+   "id": "spruce_picket_fence",
+   "kind": "fence",
+   "placed_block": "minecraft:spruce_fence",
+   "variants": 16
+  },
+  {
+   "id": "birch_picket_fence",
+   "kind": "fence",
+   "placed_block": "minecraft:birch_fence",
+   "variants": 16
+  },
+  {
+   "id": "jungle_picket_fence",
+   "kind": "fence",
+   "placed_block": "minecraft:jungle_fence",
+   "variants": 16
+  },
+  {
+   "id": "acacia_picket_fence",
+   "kind": "fence",
+   "placed_block": "minecraft:acacia_fence",
+   "variants": 16
+  },
+  {
+   "id": "dark_oak_picket_fence",
+   "kind": "fence",
+   "placed_block": "minecraft:dark_oak_fence",
+   "variants": 16
+  },
+  {
+   "id": "mangrove_picket_fence",
+   "kind": "fence",
+   "placed_block": "minecraft:mangrove_fence",
+   "variants": 16
+  },
+  {
+   "id": "cherry_picket_fence",
+   "kind": "fence",
+   "placed_block": "minecraft:cherry_fence",
+   "variants": 16
+  },
+  {
+   "id": "bamboo_picket_fence",
+   "kind": "fence",
+   "placed_block": "minecraft:bamboo_fence",
+   "variants": 16
+  },
+  {
+   "id": "crimson_picket_fence",
+   "kind": "fence",
+   "placed_block": "minecraft:crimson_fence",
+   "variants": 16
+  },
+  {
+   "id": "warped_picket_fence",
+   "kind": "fence",
+   "placed_block": "minecraft:warped_fence",
+   "variants": 16
+  },
+  {
+   "id": "pale_oak_picket_fence",
+   "kind": "fence",
+   "placed_block": "minecraft:pale_oak_fence",
+   "variants": 16
+  }
+ ],
+ "walls": [
+  {
+   "id": "cobblestone_garden_wall",
+   "kind": "wall",
+   "placed_block": "minecraft:cobblestone_wall",
+   "variants": 16
+  },
+  {
+   "id": "mossy_cobblestone_garden_wall",
+   "kind": "wall",
+   "placed_block": "minecraft:mossy_cobblestone_wall",
+   "variants": 16
+  },
+  {
+   "id": "stone_brick_garden_wall",
+   "kind": "wall",
+   "placed_block": "minecraft:stone_brick_wall",
+   "variants": 16
+  },
+  {
+   "id": "mossy_stone_brick_garden_wall",
+   "kind": "wall",
+   "placed_block": "minecraft:mossy_stone_brick_wall",
+   "variants": 16
+  },
+  {
+   "id": "brick_garden_wall",
+   "kind": "wall",
+   "placed_block": "minecraft:brick_wall",
+   "variants": 16
+  },
+  {
+   "id": "mud_brick_garden_wall",
+   "kind": "wall",
+   "placed_block": "minecraft:mud_brick_wall",
+   "variants": 16
+  },
+  {
+   "id": "sandstone_garden_wall",
+   "kind": "wall",
+   "placed_block": "minecraft:sandstone_wall",
+   "variants": 16
+  },
+  {
+   "id": "red_sandstone_garden_wall",
+   "kind": "wall",
+   "placed_block": "minecraft:red_sandstone_wall",
+   "variants": 16
+  },
+  {
+   "id": "granite_garden_wall",
+   "kind": "wall",
+   "placed_block": "minecraft:granite_wall",
+   "variants": 16
+  },
+  {
+   "id": "diorite_garden_wall",
+   "kind": "wall",
+   "placed_block": "minecraft:diorite_wall",
+   "variants": 16
+  },
+  {
+   "id": "andesite_garden_wall",
+   "kind": "wall",
+   "placed_block": "minecraft:andesite_wall",
+   "variants": 16
+  },
+  {
+   "id": "prismarine_garden_wall",
+   "kind": "wall",
+   "placed_block": "minecraft:prismarine_wall",
+   "variants": 16
+  },
+  {
+   "id": "blackstone_garden_wall",
+   "kind": "wall",
+   "placed_block": "minecraft:blackstone_wall",
+   "variants": 16
+  },
+  {
+   "id": "end_stone_brick_garden_wall",
+   "kind": "wall",
+   "placed_block": "minecraft:end_stone_brick_wall",
+   "variants": 16
+  },
+  {
+   "id": "purpur_garden_wall",
+   "kind": "wall",
+   "placed_block": "minecraft:cobblestone_wall",
+   "variants": 16
+  }
+ ],
  "paintings": [
   {
    "id": "arctic_sky",

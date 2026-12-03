@@ -4,6 +4,9 @@ Bu dosya `tools/make_inventory.py` ile üretilmiştir.
 
 - Paths & Pavings: **316** blok
 - Trapdoors: **169** blok
+- Doors: **14** blok (özgün, vanilla dokulu)
+- Fences: **12** blok (özgün, vanilla dokulu)
+- Walls: **15** blok (özgün, vanilla dokulu)
 - Paintings: **46** tablo
 
 ## Paths & Pavings türleri
@@ -503,6 +506,47 @@ Bu dosya `tools/make_inventory.py` ile üretilmiştir.
 | `warped_ranch_trapdoor` | trapdoor | 16 | `minecraft:oak_trapdoor` |
 | `warped_swamp_trapdoor` | trapdoor | 16 | `minecraft:oak_trapdoor` |
 | `warped_tropical_trapdoor` | trapdoor | 16 | `minecraft:oak_trapdoor` |
+| `oak_panel_door` | door | 8 | `minecraft:mushroom_stem` |
+| `spruce_panel_door` | door | 8 | `minecraft:mushroom_stem` |
+| `birch_panel_door` | door | 8 | `minecraft:mushroom_stem` |
+| `jungle_panel_door` | door | 8 | `minecraft:mushroom_stem` |
+| `acacia_panel_door` | door | 8 | `minecraft:mushroom_stem` |
+| `dark_oak_panel_door` | door | 8 | `minecraft:mushroom_stem` |
+| `mangrove_panel_door` | door | 8 | `minecraft:mushroom_stem` |
+| `cherry_panel_door` | door | 8 | `minecraft:mushroom_stem` |
+| `bamboo_panel_door` | door | 8 | `minecraft:mushroom_stem` |
+| `crimson_panel_door` | door | 8 | `minecraft:mushroom_stem` |
+| `warped_panel_door` | door | 8 | `minecraft:mushroom_stem` |
+| `pale_oak_panel_door` | door | 8 | `minecraft:mushroom_stem` |
+| `iron_panel_door` | door | 8 | `minecraft:mushroom_stem` |
+| `glass_panel_door` | door | 8 | `minecraft:mushroom_stem` |
+| `oak_picket_fence` | fence | 16 | `minecraft:oak_fence` |
+| `spruce_picket_fence` | fence | 16 | `minecraft:spruce_fence` |
+| `birch_picket_fence` | fence | 16 | `minecraft:birch_fence` |
+| `jungle_picket_fence` | fence | 16 | `minecraft:jungle_fence` |
+| `acacia_picket_fence` | fence | 16 | `minecraft:acacia_fence` |
+| `dark_oak_picket_fence` | fence | 16 | `minecraft:dark_oak_fence` |
+| `mangrove_picket_fence` | fence | 16 | `minecraft:mangrove_fence` |
+| `cherry_picket_fence` | fence | 16 | `minecraft:cherry_fence` |
+| `bamboo_picket_fence` | fence | 16 | `minecraft:bamboo_fence` |
+| `crimson_picket_fence` | fence | 16 | `minecraft:crimson_fence` |
+| `warped_picket_fence` | fence | 16 | `minecraft:warped_fence` |
+| `pale_oak_picket_fence` | fence | 16 | `minecraft:pale_oak_fence` |
+| `cobblestone_garden_wall` | wall | 16 | `minecraft:cobblestone_wall` |
+| `mossy_cobblestone_garden_wall` | wall | 16 | `minecraft:mossy_cobblestone_wall` |
+| `stone_brick_garden_wall` | wall | 16 | `minecraft:stone_brick_wall` |
+| `mossy_stone_brick_garden_wall` | wall | 16 | `minecraft:mossy_stone_brick_wall` |
+| `brick_garden_wall` | wall | 16 | `minecraft:brick_wall` |
+| `mud_brick_garden_wall` | wall | 16 | `minecraft:mud_brick_wall` |
+| `sandstone_garden_wall` | wall | 16 | `minecraft:sandstone_wall` |
+| `red_sandstone_garden_wall` | wall | 16 | `minecraft:red_sandstone_wall` |
+| `granite_garden_wall` | wall | 16 | `minecraft:granite_wall` |
+| `diorite_garden_wall` | wall | 16 | `minecraft:diorite_wall` |
+| `andesite_garden_wall` | wall | 16 | `minecraft:andesite_wall` |
+| `prismarine_garden_wall` | wall | 16 | `minecraft:prismarine_wall` |
+| `blackstone_garden_wall` | wall | 16 | `minecraft:blackstone_wall` |
+| `end_stone_brick_garden_wall` | wall | 16 | `minecraft:end_stone_brick_wall` |
+| `purpur_garden_wall` | wall | 16 | `minecraft:cobblestone_wall` |
 
 ## Tablolar
 

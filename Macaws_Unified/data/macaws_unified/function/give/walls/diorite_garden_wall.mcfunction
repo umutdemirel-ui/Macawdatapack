@@ -1,0 +1,1 @@
+give @s minecraft:diorite_wall[minecraft:item_model="macaws_unified:diorite_garden_wall",minecraft:custom_data={"macaws_unified":{"id":"diorite_garden_wall","kind":"wall"}},minecraft:item_name={"translate":"item.macaws_unified.diorite_garden_wall"},minecraft:lore=[{"text":"Macaw's Unified","color":"gray","italic":0b},{"text":"Wall","color":"dark_gray","italic":0b}]]
