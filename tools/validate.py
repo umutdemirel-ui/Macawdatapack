@@ -175,6 +175,8 @@ for base in function_dirs:
             function_files[f"{parts[0]}:{'/'.join(parts[2:])}"] = path
 for name, path in function_files.items():
     for line in path.read_text().splitlines():
+        check('"clickEvent"' not in line and '"hoverEvent"' not in line,
+              f"{path}: legacy text event keys; use 1.21.11 click_event/hover_event")
         for ref in re.findall(r"(?<!\S)\$?function\s+([a-z0-9_.-]+:[a-z0-9_/.-]+)", line):
             if ref.startswith("macaws_unified:") and not ref.endswith("/"):
                 check(ref in function_files, f"{path}: calls missing function {ref}")

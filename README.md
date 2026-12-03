@@ -58,6 +58,22 @@ Hazır ZIP dosyaları `dist/` klasöründedir: `Macaws_Unified.zip` (datapack) v
 
 Tarif çıktıları özel eşyalardır; aynı girdili vanilla tarifleriyle tarif kitabında yan yana bulunabilir. Bunlar Macaw’s Doors/Fences/Bridges/Roofs modlarının birebir portu veya tüm mod varyantları değil, sıfırdan oluşturulmuş bağımsız bir koleksiyondur.
 
+### Kapılar görünmüyorsa
+
+Doors (kapılar) ve Trapdoors (tuzak kapıları) ayrı kategorilerdir. Özel eşyalar
+vanilla yaratıcı envanterine ayrı blok ID’si olarak eklenmez. Kapıları doğrudan almak için:
+
+```
+/function macaws_unified:give/doors/give_set
+```
+
+14 boş envanter yuvası ayırın. Tek meşe kapı için
+`/function macaws_unified:give/doors/oak_panel_door` kullanabilirsiniz.
+Komut bulunamıyorsa eski datapack yüklenmiştir: dünyadaki eski kopyayı güncel
+`dist/Macaws_Unified.zip` ile değiştirip `/reload` çalıştırın. Resource pack’i de
+aynı sürümle değiştirin. Resource pack yoksa kapı eşyası mantar sapı gibi görünebilir.
+1.21.11 menü bağlantıları `click_event` formatını kullanır.
+
 ## Kaldırma
 
 Önce dünyadayken:

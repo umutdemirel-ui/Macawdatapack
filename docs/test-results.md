@@ -167,3 +167,23 @@ son genişletmede bunların görsel/oyuncu-paketi testlerinin tamamı tekrar edi
   önceki bölümdeki sonuçlar kendi build'lerine aittir. Grafik istemci ve ekran
   görüntüsü testi yapılmadı. Özel eğimli collision veya otomatik köprü yapımı
   sağlandığı iddia edilmez.
+
+## Kapılara erişim / 1.21.11 metin bağlantısı düzeltmesi
+
+Kullanıcı kapıların görünmediğini bildirdi. İncelemede menülerdeki eski
+`clickEvent`/`hoverEvent` biçiminin 1.21.11'de sessizce yok sayıldığı bulundu.
+Bu, kullanıcının kurulu kopyasının hangisi olduğunu kanıtlamaz; gerçek bir
+menü erişim hatasıdır ve tüm kategori/sayfa/yükleme bağlantılarında düzeltildi.
+
+- Eski alanla gönderilen `LEGACY_EVENT_PROBE`, test istemcisine yalnızca metin
+  olarak ulaştı (click event yok).
+- Düzeltilmiş kapı menüsü test istemcisinde `click_event.action=run_command`,
+  `command=/function macaws_unified:give/doors/...` ve
+  `hover_event.action=show_text,value=...` alanlarıyla alındı.
+- Yeni `give/doors/give_set` komutu boş envantere 14 ayrı `kind:"door"` eşya
+  verdi. `tools/tests/door_set_check.mcfunction`: `DOOR_SET_CHECK_DONE 14`,
+  son koşuda `FAIL_DOOR_SET` yok. İlk testte `inventory.*` hotbar yuvalarını
+  kapsamıyordu; test `container.*` ile düzeltildi (paket verme hatası değildi).
+- Statik doğrulama eski event anahtarlarını artık reddeder. Grafik istemcide
+  fareyle tıklama testi yapılmadı; doğrulama sunucu + istemci paket içeriğidir.
+- Bu güncelleme içerik eklemez: 568 blok, 566 tarif, 46 tablo; 1.556 fonksiyon.

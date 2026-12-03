@@ -367,11 +367,11 @@ class Pack:
                 text = {
                     "text": name,
                     "color": "yellow",
-                    "clickEvent": {
+                    "click_event": {
                         "action": "run_command",
-                        "value": f"/function macaws_unified:give/{family}/{block_id}",
+                        "command": f"/function macaws_unified:give/{family}/{block_id}",
                     },
-                    "hoverEvent": {"action": "show_text", "contents": "Click to give"},
+                    "hover_event": {"action": "show_text", "value": "Click to give"},
                 }
                 lines.append(f"tellraw @s {json.dumps(text, ensure_ascii=False)}")
             nav = []
@@ -380,9 +380,9 @@ class Pack:
                     {
                         "text": "[Prev]",
                         "color": "aqua",
-                        "clickEvent": {
+                        "click_event": {
                             "action": "run_command",
-                            "value": f"/function macaws_unified:give/{family}/page{index - 1}",
+                            "command": f"/function macaws_unified:give/{family}/page{index - 1}",
                         },
                     }
                 )
@@ -391,9 +391,9 @@ class Pack:
                     {
                         "text": " [Next]",
                         "color": "aqua",
-                        "clickEvent": {
+                        "click_event": {
                             "action": "run_command",
-                            "value": f"/function macaws_unified:give/{family}/page{index + 1}",
+                            "command": f"/function macaws_unified:give/{family}/page{index + 1}",
                         },
                     }
                 )
@@ -401,6 +401,10 @@ class Pack:
                 lines.append(f"tellraw @s {json.dumps(nav, ensure_ascii=False)}")
             write_text(base / f"page{index}.mcfunction", "\n".join(lines) + "\n")
         write_text(base / "all.mcfunction", f"function macaws_unified:give/{family}/page1\n")
+        if family == "doors":
+            write_text(base / "give_set.mcfunction",
+                       "# Direct access without chat-menu links; needs 14 free slots.\n" +
+                       "\n".join(f"function macaws_unified:give/doors/{block_id}" for block_id in ids) + "\n")
 
 
 def base_variant(model, x, y, base, scale=1.0, translation=(0, 0, 0), hy=0.0, hh=1.0, extra="view_range:1f", next_key=None):
@@ -1651,13 +1655,13 @@ def write_static(pack: Pack):
                     {
                         "text": label,
                         "color": "yellow",
-                        "clickEvent": {
+                        "click_event": {
                             "action": "run_command",
-                            "value": f"/function macaws_unified:give/{family}/all",
+                            "command": f"/function macaws_unified:give/{family}/all",
                         },
-                        "hoverEvent": {
+                        "hover_event": {
                             "action": "show_text",
-                            "contents": f"{count} {noun}",
+                            "value": f"{count} {noun}",
                         },
                     },
                     ensure_ascii=False,

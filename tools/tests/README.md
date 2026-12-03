@@ -33,3 +33,8 @@ an operator named `TestBot`; they teleport/clear its inventory and overwrite
 setup, look at yaw -90, pitch 45 and send a use-on-top-face packet to 301,1,300,
 then run the corresponding check. Expected: `PLAYER_<type>_PASS`. Change the
 player name in copies if using another test account.
+
+`door_set_check.mcfunction` clears the inventory of `TestBot`, gives all 14
+panel doors, then checks every custom ID/kind across `container.*` slots.
+Expected: `DOOR_SET_CHECK_DONE 14`, no `FAIL_DOOR_SET` lines. Requires the
+updated `give/doors/give_set` function. Do not run on a real player's inventory.
