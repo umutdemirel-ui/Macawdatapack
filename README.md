@@ -4,6 +4,15 @@
 
 > Bu proje Macaw's modlarının resmi bir parçası değildir. Yalnızca MIT lisanslı kaynaklardan türetilmiştir; üçüncü taraf bildirimleri için `THIRD_PARTY_NOTICES.md` dosyasına bakın.
 
+## Kapı / tuzak kapısı denetimi
+
+Ayrıntılı hata nedenleri, değişiklikler ve test sınırları:
+[`docs/door-trapdoor-audit.md`](docs/door-trapdoor-audit.md).
+**Vanilla Java 1.21.11 testleri, Paper 1.21.11 doğrulaması yerine geçmez;
+Paper ve grafik istemci testi henüz tamamlanmadı.** Mevcut dünyayı güncellemeden
+önce yedek alın. Sağlam eski kapılar yüklü chunk'larda 10 saniyelik bakım
+sırasında yeni model/durum verisine geçirilir.
+
 ## İçerik
 
 | Aile | Tür | Adet | Durum |

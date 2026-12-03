@@ -173,6 +173,8 @@ for base in function_dirs:
         parts = rel.parts
         if len(parts) >= 3 and parts[1] == "function":
             function_files[f"{parts[0]}:{'/'.join(parts[2:])}"] = path
+macro_functions = {name for name, path in function_files.items()
+                   if any(line.startswith("$") for line in path.read_text().splitlines())}
 for name, path in function_files.items():
     for line in path.read_text().splitlines():
         check('"clickEvent"' not in line and '"hoverEvent"' not in line,
@@ -180,6 +182,10 @@ for name, path in function_files.items():
         for ref in re.findall(r"(?<!\S)\$?function\s+([a-z0-9_.-]+:[a-z0-9_/.-]+)", line):
             if ref.startswith("macaws_unified:") and not ref.endswith("/"):
                 check(ref in function_files, f"{path}: calls missing function {ref}")
+        call = re.search(r"\bfunction ([a-z0-9_.-]+:[a-z0-9_/.-]+)(.*)$", line)
+        if call and call[1] in macro_functions:
+            check(" with " in call[2] or "{" in call[2],
+                  f"{path}: macro {call[1]} called without arguments")
         if "$(id)" in line or "$(next" in line:
             pass  # macro body
 

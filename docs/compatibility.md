@@ -9,6 +9,14 @@
 
 Bu değerler resmi `server-1.21.11.jar` içindeki `version.json` (`world_version` 4671, `protocol_version` 774) ve vanilla datapack `pack.mcmeta` metadata'sı ile doğrulanmıştır.
 
+## Paper doğrulama durumu
+
+Hedef Paper **1.21.11** olmakla birlikte bu ortamda Paper JAR bulunmadığından
+çalışma testi yapılmadı. Aşağıdaki teknikler ve son kapı/tuzak kapısı yaşam
+döngüsü testleri resmi vanilla 1.21.11 üzerinde çalıştırıldı. Bukkit/Paper
+plugin event'leri, koruma eklentileri, entity sınırlayıcıları ve survival izinleri
+henüz doğrulanmış değildir. Ayrıntılı rapor: `door-trapdoor-audit.md`.
+
 ## Uygulanan teknik
 
 Datapack'ler gerçek blok ID'si kaydedemez. Bu nedenle bloklar şu yapıyla taklit edilir:
@@ -79,3 +87,13 @@ Geometri, blockstate referansları, envanter modelleri, tarifler ve fonksiyonlar
   modelinin otomatik güncellenmesi yoktur.
 - Geometri/registry/tarif/yerleştirme üretimi projeye aittir; Bridges/Roofs mod
   kodu, modeli veya texture’ı alınmamıştır. Tam mod varyant portu değildir.
+
+## Kapı/trapdoor runtime v2
+
+Parametresiz wrapper ile makro gövdesi ayrıldı; taşıyıcı bakımında eksik alt/üst
+parça ve sahipsiz hitbox temizliği tekrar çalışır. Scratch UUID'ler her işlem
+başında silinir. 14 kapının dünya model referansları GUI modelinden ayrıdır;
+Y ötelemesi 0, dünya ölçeği 1, iki hücre yüksekliği 2'dir. Kapı yüzleri explicit
+0..16 UV kullanır. Sağlam eski entity'ler bakımda runtime_version=2 verisine
+geçer; eski yön model adları alias olarak kalır. Bu değişiklik redstone veya
+gerçek ince kapı collision'ı eklemez.

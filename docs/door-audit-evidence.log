@@ -1,0 +1,38 @@
+# Selected evidence; scope and failed fixture attempts are described in door-trapdoor-audit.md.
+# Pre-restart server:
+[13:32:22] [Server thread/INFO]: [Not Secure] [TestBot] FAMILY_FENCES_DONE 192
+[13:32:33] [Server thread/INFO]: [Not Secure] [TestBot] FAMILY_WALLS_DONE 240
+[13:44:44] [Server thread/INFO]: [Not Secure] [TestBot] FAMILY_FENCES_DONE 192
+[13:44:47] [Server thread/INFO]: [Not Secure] [TestBot] FAMILY_WALLS_DONE 240
+[13:45:55] [Server thread/INFO]: [Not Secure] [Server] REGRESSION_FINAL_DONE
+[17:31:04] [Server thread/INFO]: [Not Secure] [Server] BUILDING_ALL_DONE 681
+[17:31:53] [Server thread/INFO]: [Not Secure] [TestBot] FAMILY_FENCES_DONE 192
+[17:31:55] [Server thread/INFO]: [Not Secure] [TestBot] FAMILY_WALLS_DONE 240
+[17:32:50] [Server thread/INFO]: [Not Secure] [Server] REGRESSION_FINAL_DONE
+[17:32:53] [Server thread/INFO]: [Not Secure] [Server] BUILDING_ALL_DONE 681
+[20:31:57] [Server thread/INFO]: [Not Secure] [TestBot] AUDIT_REPRO_ORPHAN_DISPLAY
+[20:31:57] [Server thread/INFO]: [Not Secure] [TestBot] AUDIT_REPRO_ORPHAN_LOWER
+[20:37:34] [Server thread/INFO]: [Not Secure] [TestBot] AUDIT_REPRO_STALE_LINK_BROKE_OTHER_BLOCK
+[20:37:49] [Server thread/INFO]: [Not Secure] [Server] AUDIT_ALL_DONE 2816
+[20:37:50] [Server thread/INFO]: [Not Secure] [TestBot] AUDIT_MIGRATE_DONE
+[20:42:45] [Server thread/INFO]: [Not Secure] [TestBot] FAMILY_FENCES_DONE 192
+[20:42:46] [Server thread/INFO]: [Not Secure] [TestBot] FAMILY_WALLS_DONE 240
+[20:43:01] [Server thread/INFO]: [Not Secure] [Server] BUILDING_ALL_DONE 681
+[20:43:36] [Server thread/INFO]: [Not Secure] [Server] REGRESSION_FINAL_DONE
+[20:46:15] [Server thread/INFO]: [Not Secure] [Server] AUDIT_ALL_DONE 2816
+[20:46:26] [Server thread/INFO]: [Not Secure] [TestBot] AUDIT_MIGRATE_DONE
+[20:46:27] [Server thread/INFO]: [Not Secure] [TestBot] AUDIT_STALE_LINK_DONE
+# Corrected warmed-chunk reload check:
+[20:48:03] [Server thread/INFO]: [Not Secure] [TestBot] AUDIT_PERSIST_CHECK_DONE 183
+[20:48:05] [Server thread/INFO]: [Not Secure] [TestBot] AUDIT_PERSIST_SETUP_DONE 183
+[20:48:08] [Server thread/INFO]: [TestBot: Saved the game]
+# Restart boot and persisted interaction check:
+[20:48:31] [Server thread/INFO]: Loading 177 persistent chunks...
+[20:48:31] [Server thread/INFO]: Done (0.855s)! For help, type "help"
+[20:48:51] [Server thread/INFO]: [Not Secure] [TestBot] AUDIT_PERSIST_CHECK_DONE 183
+# Final actual-player sweep (all IDs are listed in door-audit-results.json):
+PLAYER_TYPE_DONE oak_panel_door
+PLAYER_TYPE_DONE warped_tropical_trapdoor
+PLAYER_AUDIT_DONE 183 assertion_failures 0
+# Focused edge cases:
+[20:56:30] [Server thread/INFO]: [Not Secure] [TestBot] AUDIT_EDGE_DONE

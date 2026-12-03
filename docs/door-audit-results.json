@@ -1,0 +1,2972 @@
+{
+  "target": "Paper 1.21.11",
+  "executed_server": "Official vanilla Java 1.21.11, protocol 774",
+  "paper_execution": "NOT TESTED: no official Paper JAR available in the environment",
+  "graphical_client": "NOT TESTED; model bounds, UVs and server entity transformations checked",
+  "player_mode": "creative; packet fixtures do not validate survival or plugin permissions",
+  "runtime_cases": 2816,
+  "types": 183,
+  "upstream_trapdoor_states_compared": 2704,
+  "recipe_outputs_audited": 181,
+  "reload_fixtures": 183,
+  "full_restart_fixtures": 183,
+  "other_family_regressions": {
+    "paths": 2580,
+    "trapdoors_legacy": 2704,
+    "fences": 192,
+    "walls": 240,
+    "bridges_roofs": 681
+  },
+  "final_scoped_assertion_failures": 0,
+  "external_auth_key_fetch_errors_during_sweep": 1,
+  "prior_harness_failures": [
+    "Initial client did not acknowledge chunk batches; runner now acknowledges them.",
+    "Another test player initially picked up drops; moved outside test area.",
+    "First persistence batch was constructed before forced chunks were ready; warmup scheduler added.",
+    "A post-restart player pass used global item counts and reported five count-only failures; final run counts items within 3 blocks of test placement and passed."
+  ],
+  "artifacts": [
+    {
+      "file": "dist/Macaws_Unified.zip",
+      "sha256": "9b0f4e7682019560d8ad127d83bcef334382fbf6075c485f941f665b9d854a5c",
+      "entries": 2753,
+      "crc_and_source_match": "PASS"
+    },
+    {
+      "file": "dist/Macaws_Unified_ResourcePack.zip",
+      "sha256": "d79d5a4f3e923a672ce68458cbe2a127fc21a87d3d9000293529c64a78b8f2de",
+      "entries": 4132,
+      "crc_and_source_match": "PASS"
+    }
+  ],
+  "results": [
+    {
+      "id": "oak_panel_door",
+      "kind": "door",
+      "runtime_states_tested": 8,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "spruce_panel_door",
+      "kind": "door",
+      "runtime_states_tested": 8,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "birch_panel_door",
+      "kind": "door",
+      "runtime_states_tested": 8,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "jungle_panel_door",
+      "kind": "door",
+      "runtime_states_tested": 8,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "acacia_panel_door",
+      "kind": "door",
+      "runtime_states_tested": 8,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "dark_oak_panel_door",
+      "kind": "door",
+      "runtime_states_tested": 8,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "mangrove_panel_door",
+      "kind": "door",
+      "runtime_states_tested": 8,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "cherry_panel_door",
+      "kind": "door",
+      "runtime_states_tested": 8,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "bamboo_panel_door",
+      "kind": "door",
+      "runtime_states_tested": 8,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "crimson_panel_door",
+      "kind": "door",
+      "runtime_states_tested": 8,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "warped_panel_door",
+      "kind": "door",
+      "runtime_states_tested": 8,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "pale_oak_panel_door",
+      "kind": "door",
+      "runtime_states_tested": 8,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "iron_panel_door",
+      "kind": "door",
+      "runtime_states_tested": 8,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "glass_panel_door",
+      "kind": "door",
+      "runtime_states_tested": 8,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "acacia_bamboo_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "acacia_bark_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "acacia_barn_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "acacia_barred_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "acacia_barrel_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "acacia_beach_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "acacia_blossom_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "acacia_classic_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "acacia_cottage_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "acacia_four_panel_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "acacia_glass_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "acacia_mystic_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "acacia_paper_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "acacia_ranch_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "acacia_swamp_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "bamboo_barn_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "bamboo_barred_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "bamboo_barrel_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "bamboo_beach_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "bamboo_blossom_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "bamboo_classic_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "bamboo_cottage_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "bamboo_four_panel_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "bamboo_glass_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "bamboo_mystic_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "bamboo_paper_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "bamboo_swamp_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "bamboo_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "bamboo_tropical_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "birch_bamboo_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "birch_bark_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "birch_barn_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "birch_barred_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "birch_barrel_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "birch_beach_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "birch_blossom_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "birch_classic_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "birch_cottage_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "birch_four_panel_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "birch_glass_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "birch_mystic_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "birch_ranch_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "birch_swamp_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "birch_tropical_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "cherry_bamboo_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "cherry_bark_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "cherry_barn_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "cherry_barred_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "cherry_barrel_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "cherry_beach_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "cherry_classic_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "cherry_cottage_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "cherry_four_panel_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "cherry_glass_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "cherry_mystic_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "cherry_paper_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "cherry_ranch_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "cherry_swamp_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "cherry_tropical_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "crimson_bamboo_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "crimson_bark_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "crimson_barn_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "crimson_barred_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "crimson_barrel_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "crimson_beach_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "crimson_blossom_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "crimson_classic_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "crimson_cottage_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "crimson_four_panel_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "crimson_glass_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "crimson_mystic_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "crimson_paper_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "crimson_ranch_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "crimson_swamp_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "crimson_tropical_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "dark_oak_bamboo_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "dark_oak_bark_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "dark_oak_barn_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "dark_oak_barred_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "dark_oak_barrel_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "dark_oak_beach_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "dark_oak_blossom_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "dark_oak_classic_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "dark_oak_cottage_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "dark_oak_glass_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "dark_oak_mystic_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "dark_oak_paper_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "dark_oak_ranch_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "dark_oak_swamp_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "dark_oak_tropical_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "jungle_bamboo_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "jungle_bark_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "jungle_barn_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "jungle_barred_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "jungle_barrel_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "jungle_blossom_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "jungle_classic_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "jungle_cottage_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "jungle_four_panel_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "jungle_glass_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "jungle_mystic_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "jungle_paper_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "jungle_ranch_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "jungle_swamp_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "jungle_tropical_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "mangrove_bamboo_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "mangrove_bark_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "mangrove_barn_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "mangrove_barred_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "mangrove_barrel_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "mangrove_beach_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "mangrove_blossom_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "mangrove_classic_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "mangrove_cottage_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "mangrove_four_panel_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "mangrove_glass_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "mangrove_mystic_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "mangrove_paper_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "mangrove_ranch_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "mangrove_tropical_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "metal_full_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "metal_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "metal_warning_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "oak_bamboo_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "oak_bark_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "oak_barn_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "oak_barred_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "oak_barrel_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "oak_beach_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "oak_blossom_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "oak_cottage_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "oak_four_panel_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "oak_glass_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "oak_mystic_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "oak_paper_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "oak_ranch_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "oak_swamp_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "oak_tropical_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "spruce_bamboo_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "spruce_bark_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "spruce_barn_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "spruce_barred_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "spruce_barrel_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "spruce_beach_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "spruce_blossom_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "spruce_classic_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "spruce_four_panel_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "spruce_glass_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "spruce_mystic_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "spruce_paper_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "spruce_ranch_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "spruce_swamp_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "spruce_tropical_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "warped_bamboo_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "warped_bark_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "warped_barn_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "warped_barred_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "warped_barrel_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "warped_beach_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "warped_blossom_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "warped_classic_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "warped_cottage_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "warped_four_panel_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "warped_glass_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "warped_mystic_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "warped_paper_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "warped_ranch_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "warped_swamp_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    },
+    {
+      "id": "warped_tropical_trapdoor",
+      "kind": "trapdoor",
+      "runtime_states_tested": 16,
+      "runtime_spawn_toggle_twice_break_drop_reconstruct_carrier_cleanup": "PASS",
+      "player_packets_one_orientation": {
+        "place": "PASS",
+        "open": "PASS",
+        "close": "PASS",
+        "attack": "PASS",
+        "local_exact_drop": "PASS",
+        "replace": "PASS"
+      },
+      "reload_one_open_fixture_then_hitbox_toggle": "PASS",
+      "full_server_restart_one_open_fixture_then_hitbox_toggle": "PASS"
+    }
+  ]
+}

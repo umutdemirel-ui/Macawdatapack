@@ -187,3 +187,33 @@ menü erişim hatasıdır ve tüm kategori/sayfa/yükleme bağlantılarında dü
 - Statik doğrulama eski event anahtarlarını artık reddeder. Grafik istemcide
   fareyle tıklama testi yapılmadı; doğrulama sunucu + istemci paket içeriğidir.
 - Bu güncelleme içerik eklemez: 568 blok, 566 tarif, 46 tablo; 1.556 fonksiyon.
+
+## Kapsamlı kapı / tuzak kapısı hata ayıklama denetimi
+
+Rapor: [`door-trapdoor-audit.md`](door-trapdoor-audit.md).
+Tür başına 183 ayrı kayıt: [`door-audit-results.json`](door-audit-results.json).
+
+- Parametresiz çağrılan bakım makrosu ve eksik owner alanında scratch UUID'nin
+  başka bloğa taşınması **düzeltmeden önce sunucuda yeniden üretildi**.
+- Kapının ek yarım blok Y ötelemesi kaldırıldı. Dünya/GUI model referansları
+  ayrıldı; iki blokluk modelin yüzleri 0..16 explicit UV ile karolandı.
+- Eski sağlam entity'ler runtime v2'ye UUID korunarak geçirilir. İki taşıyıcı
+  temizliği ve canonical custom item eşlemesi denetlendi.
+- Son build: **568 blok, 566 tarif, 46 tablo, 1.558 fonksiyon**.
+- 2.816 kapı/trapdoor runtime durum yaşam döngüsü testi geçti.
+- Son oyuncu-paketi koşusu **183/183 tür, 0 assertion hatası**; her türde
+  yerleştirme, açma, kapama, saldırıyla kırma, yerel tek doğru drop ve yeniden
+  yerleştirme test edildi (creative, tür başına bir yön).
+- 183 tür için `/reload` ve ayrı bir gerçek Java save/stop/restart sonrasında
+  kayıtlı hitbox bağlantısıyla etkileşim kontrolü geçti.
+- Paths 2.580, Trapdoors eski süpürmesi 2.704, Fences 192, Walls 240,
+  Bridges/Roofs 681 durum regresyonları geçti.
+- Hedefli migration, eksik link ve üst hücreye başka blok koyma testleri geçti.
+- İki ZIP yeniden üretildi; CRC/kaynak eşleşmesi ve SHA-256 değerleri
+  `door-audit-results.json` içinde kayıtlı.
+
+**Paper 1.21.11 testi yapılmadı.** Resmi vanilla Java 1.21.11 çalıştırıldı;
+Paper JAR, plugin/survival ortamı ve grafik istemci bulunmadığından bu alanlar
+onaylanmadı. Önceki hatalı fixture denemeleri ve dış auth-servisi ağ hatası ana
+raporda saklanmadan açıklanmıştır. Redstone, menteşe seçimi ve gerçek ince
+collision henüz modlarla birebir eşdeğer değildir.

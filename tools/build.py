@@ -743,6 +743,8 @@ def build_trapdoors(pack: Pack):
             variants[key] = base_variant(
                 f"macaws_unified:{model_id}", x, y, base, 1.001, (0, 0, 0), hy, hh, extra
             )
+            variants[key]["open_state"] = opened
+            variants[key]["runtime_version"] = 2
             model_ids[model_id] = model_path
 
         # Toggle targets: same facing/half, opposite open state.
@@ -1070,7 +1072,7 @@ def write_element_model(path: Path, elements, textures, gui=False, door=False, r
     write_json(path, data)
 
 
-def door_elements(open_state: bool, glass: bool):
+def raw_door_elements(open_state: bool, glass: bool):
     """Two-block-high original door model; north is the closed front."""
     if glass:
         if not open_state:
@@ -1111,6 +1113,37 @@ def door_elements(open_state: bool, glass: bool):
         cuboid(3, 15, 2, 4, 17, 14),
         cuboid(4, 14, 12, 5, 18, 14, "#handle"),
     ]
+
+
+def door_elements(open_state: bool, glass: bool):
+    """Tile two-block geometry without default UVs leaving the sprite bounds.
+
+    Default model UV generation uses 16 - y; y=32 would yield -16. Split
+    vertical elements at the block boundary and specify local per-face UVs.
+    Geometry bounds and world scale stay unchanged.
+    """
+    result = []
+    for element in raw_door_elements(open_state, glass):
+        x1, y1, z1 = element["from"]
+        x2, y2, z2 = element["to"]
+        cuts = sorted({y1, y2} | ({16} if y1 < 16 < y2 else set()))
+        for bottom, top in zip(cuts, cuts[1:]):
+            texture = element["faces"]["north"]["texture"]
+            part = cuboid(x1, bottom, z1, x2, top, z2, texture)
+            offset = 16 if bottom >= 16 else 0
+            local_bottom, local_top = bottom-offset, top-offset
+            uvs = {
+                "north": [16-x2, 16-local_top, 16-x1, 16-local_bottom],
+                "south": [x1, 16-local_top, x2, 16-local_bottom],
+                "west": [z1, 16-local_top, z2, 16-local_bottom],
+                "east": [16-z2, 16-local_top, 16-z1, 16-local_bottom],
+                "up": [x1, z1, x2, z2],
+                "down": [x1, 16-z2, x2, 16-z1],
+            }
+            for face, uv in uvs.items():
+                part["faces"][face]["uv"] = uv
+            result.append(part)
+    return result
 
 
 def fence_elements(north: bool, south: bool, east: bool, west: bool):
@@ -1266,9 +1299,7 @@ def build_doors(pack: Pack):
             for opened in (False, True):
                 key = f"facing={facing},open={str(opened).lower()}"
                 model_path = open_path if opened else closed_path
-                model_id = block_id if (facing == "north" and not opened) else (
-                    f"{block_id}_{'open_' if opened else ''}{facing}"
-                )
+                model_id = f"{block_id}_{'open' if opened else 'closed'}_{facing}"
                 write_item_model(model_id, model_path)
                 blockstate_variants[key] = {
                     "model": f"macaws_unified:{model_path}",
@@ -1281,14 +1312,21 @@ def build_doors(pack: Pack):
                     rotation,
                     base,
                     1.0,
-                    (0, 0.5, 0),
+                    (0, 0, 0),
                     0.0,
                     2.0,
                     FULLBRIGHT,
                 )
                 variant["top_base"] = base
+                variant["open_state"] = opened
+                variant["runtime_version"] = 2
                 variant["next"] = f"facing={facing},open={str(not opened).lower()}"
                 variants[key] = variant
+        # Resource aliases keep existing, not-yet-loaded world entities visible
+        # until the ownership-preserving maintenance migration refreshes them.
+        for facing in DOOR_FACINGS:
+            if facing != "north":
+                write_item_model(f"{block_id}_{facing}", closed_path)
         # The item uses a centred two-block-high render, not a state model.
         write_item_model(block_id, f"item/{block_id}")
         write_blockstate(block_id, blockstate_variants)
