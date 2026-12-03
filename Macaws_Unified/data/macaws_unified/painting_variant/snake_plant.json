@@ -1,0 +1,11 @@
+{
+ "asset_id": "macaws_unified:snake_plant",
+ "width": 1,
+ "height": 2,
+ "title": {
+  "translate": "painting.macaws_unified.snake_plant.title"
+ },
+ "author": {
+  "text": "SketchMacaw"
+ }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "macaws_unified:block/almost_full_cube",
+  "textures": {
+	  "particle": "macaws_unified:block/cobbled_deepslate_running_bond",
+    "all": "macaws_unified:block/cobbled_deepslate_running_bond"
+  }
+}

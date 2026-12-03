@@ -1,0 +1,11 @@
+{
+ "asset_id": "macaws_unified:lighthouse",
+ "width": 2,
+ "height": 1,
+ "title": {
+  "translate": "painting.macaws_unified.lighthouse.title"
+ },
+ "author": {
+  "text": "SketchMacaw"
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "values": [
+  "#minecraft:replaceable",
+  "minecraft:air",
+  "minecraft:cave_air",
+  "minecraft:void_air",
+  "minecraft:water",
+  "minecraft:lava",
+  "minecraft:bubble_column",
+  "minecraft:kelp",
+  "minecraft:kelp_plant",
+  "minecraft:seagrass",
+  "minecraft:tall_seagrass"
+ ]
+}

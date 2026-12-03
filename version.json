@@ -1,0 +1,6 @@
+{
+  "minecraft": "26.3",
+  "data_pack_format": 121.0,
+  "resource_pack_format": 97.1,
+  "notes": "Verified against the Minecraft Java 26.3 (Wilderness Bound) release, 15 September 2026. Use tools/detect_version.py to retarget another installed version."
+}

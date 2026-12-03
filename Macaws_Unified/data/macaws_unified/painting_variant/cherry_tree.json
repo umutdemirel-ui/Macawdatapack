@@ -1,0 +1,11 @@
+{
+ "asset_id": "macaws_unified:cherry_tree",
+ "width": 3,
+ "height": 3,
+ "title": {
+  "translate": "painting.macaws_unified.cherry_tree.title"
+ },
+ "author": {
+  "text": "SketchMacaw"
+ }
+}

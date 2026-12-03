@@ -1,0 +1,33 @@
+{
+ "type": "minecraft:stonecutting",
+ "group": "paths",
+ "ingredient": "minecraft:mossy_stone_bricks",
+ "result": {
+  "id": "minecraft:mushroom_stem",
+  "count": 4,
+  "components": {
+   "minecraft:item_model": "macaws_unified:mossy_stone_crystal_floor_path",
+   "minecraft:custom_data": {
+    "macaws_unified": {
+     "id": "mossy_stone_crystal_floor_path",
+     "kind": "path"
+    }
+   },
+   "minecraft:item_name": {
+    "translate": "item.macaws_unified.mossy_stone_crystal_floor_path"
+   },
+   "minecraft:lore": [
+    {
+     "text": "Macaw's Unified",
+     "color": "gray",
+     "italic": false
+    },
+    {
+     "text": "Path",
+     "color": "dark_gray",
+     "italic": false
+    }
+   ]
+  }
+ }
+}

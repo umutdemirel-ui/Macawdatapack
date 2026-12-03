@@ -1,0 +1,1 @@
+give @s minecraft:mushroom_stem[minecraft:item_model="macaws_unified:crimson_planks_path",minecraft:custom_data={"macaws_unified":{"id":"crimson_planks_path","kind":"path"}},minecraft:item_name={"translate":"item.macaws_unified.crimson_planks_path"},minecraft:lore=[{"text":"Macaw's Unified","color":"gray","italic":0b},{"text":"Path","color":"dark_gray","italic":0b}]]

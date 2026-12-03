@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "macaws_unified:block/blackstone_running_bond"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent" : "minecraft:block/stairs",
+  "textures" : {
+    "bottom" : "macaws_unified:block/stone_flagstone",
+    "side" : "macaws_unified:block/stone_flagstone",
+    "top" : "macaws_unified:block/stone_flagstone"
+  }
+}

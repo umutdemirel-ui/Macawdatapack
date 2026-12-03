@@ -1,0 +1,11 @@
+{
+ "asset_id": "macaws_unified:lights",
+ "width": 1,
+ "height": 1,
+ "title": {
+  "translate": "painting.macaws_unified.lights.title"
+ },
+ "author": {
+  "text": "SketchMacaw"
+ }
+}

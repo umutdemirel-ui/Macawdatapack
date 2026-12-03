@@ -1,0 +1,11 @@
+{
+ "asset_id": "macaws_unified:sunset_forest",
+ "width": 3,
+ "height": 2,
+ "title": {
+  "translate": "painting.macaws_unified.sunset_forest.title"
+ },
+ "author": {
+  "text": "SketchMacaw"
+ }
+}

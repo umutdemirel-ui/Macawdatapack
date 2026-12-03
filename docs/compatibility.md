@@ -1,0 +1,57 @@
+# Uyumluluk ve kapsam
+
+## Hedef sürüm
+
+- Minecraft Java **26.3** (15 Eylül 2026)
+- Data pack formatı: **121.0** (`min_format`/`max_format`: `[121, 0]`)
+- Resource pack formatı: **97.1** (`min_format`/`max_format`: `[97, 1]`)
+- Dizin adları: `advancement`, `recipe`, `painting_variant`, `tags/function`, `tags/block`, `items` (tekil/yeni düzen)
+
+Bu değerler `misode/mcmeta` üzerindeki 26.3 `version.json` ve vanilla `pack.mcmeta` metadata'sı ile doğrulanmıştır.
+
+## Uygulanan teknik
+
+Datapack'ler gerçek blok ID'si kaydedemez. Bu nedenle bloklar şu yapıyla taklit edilir:
+
+1. Özel eşya, vanilla bir blok eşyasının (`mushroom_stem`, `petrified_oak_slab`, `oak_stairs`, `oak_trapdoor`) üzerine `minecraft:item_model` ve `minecraft:custom_data` bileşenleri eklenerek üretilir.
+2. Yerleştirme, `placed_block` advancement tetikleyicisi ve `match_tool` + `custom_data` predicate'i ile algılanır.
+3. Oyuncunun bakış ışını, yerleştirilen vanilla bloğu bulur; blok durumuna göre model varyantı seçilir.
+4. Vanilla blok, taşıyıcı bir bloğa çevrilir; `item_display` modeli ve `interaction` hitbox'ı oluşturulur.
+5. Sol tıklama `player_hurt_entity`, sağ tıklama `player_interacted_with_entity` advancement'ları ile izlenir.
+6. Kırma, özel eşyayı düşürür ve entity'leri temizler. 10 saniyelik düşük frekanslı bakım görevi, taşıyıcı bloğu kaybolan display'leri temizler.
+7. İnce path/trapdoor taşıyıcıları `structure_void` kullanır. Vanilla 26.3 `minecraft:replaceable` etiketinde `structure_void` bulunduğundan, bu etiket 26.3 listesinin `structure_void` hariç birebir kopyasıyla geçersiz kılınır. Böylece oyuncular taşıyıcıyı başka bir blokla değiştiremez ve yerleştirme ışını mevcut taşıyıcıların içinden geçmez.
+
+Tick döngüsü kullanılmaz. Tüm event'ler advancement tabanlıdır.
+
+## Aile bazında durum
+
+| Macaw's ailesi | Kaynak durumu | Bu pakette |
+|---|---|---|
+| Paths and Pavings | MIT, 1.21+ kaynak ağacı | 316 blok, 316 tarif, modeller/texture'lar |
+| Trapdoors | MIT, 1.20.2 kaynak ağacı | 169 blok, 167 tarif, modeller/texture'lar |
+| Paintings | MIT, 1.19.3 kaynak ağacı | 46 tablo, 46 painting variant |
+| Doors | MIT, Java-only (1.16.5–1.20.4) | Dahil değil |
+| Fences and Walls | MIT, Java-only (1.16.5–1.20.4) | Dahil değil |
+| Bridges | All Rights Reserved | Kod/asset kopyalanmadı |
+| Stairs and Balconies | Lisans yok / ARR | Kod/asset kopyalanmadı |
+| Windows | Lisans yok / ARR | Kod/asset kopyalanmadı |
+| Roofs | GitHub'da bulunamadı | İncelenmedi / dahil değil |
+| Furniture | GitHub'da bulunamadı | İncelenmedi / dahil değil |
+| Lights and Lamps | GitHub'da bulunamadı | İncelenmedi / dahil değil |
+
+## Bilinen davranış farkları
+
+- Path blokları `structure_void` üzerinde görüntülenir; ince collision veya vanilla path'in basınca çim/toprak dönüşümü yoktur.
+- Paving/engraved/flattened bloklar `mushroom_stem` üzerinde görüntülenir; vanilla küp collision'ı kullanılır.
+- Slab'ler `petrified_oak_slab`, stairs'ler `oak_stairs` state'leri ile eşleştirilir. Görsel model ile taşıyıcı state aynı yönde döndürülür.
+- Trapdoor'larda kapalı durum `petrified_oak_slab` (alt/üst yarım), açık durum `structure_void` kullanır. Hitbox ve taşıyıcı, açma/kapama sırasında güncellenir; redstone/menteşe davranışı yoktur.
+- Komşu blok değişiminde stairs/trapdoor modeli yeniden hesaplanmaz.
+- Display entity'ler sunucu tarafında entity olduğu için çok sayıda blok, entity sayısını artırır. Aşırı kullanımda performans etkisi olabilir.
+
+## Kaynak paketleme notları
+
+- Trapdoors 1.20.2 kaynağında `crimson_barred_trapdoor` ve `warped_mystic_trapdoor` için blockstate ve texture bulunmasına rağmen model dosyaları eksiktir. Build scripti, aynı stildeki kardeş modellerden bu 6 model dosyasını doğru texture ile yeniden üretir.
+- Trapdoors kaynağında `snow_path` yerine Paths kaynağındaki eksik `snow_path` texture'ı için vanilla `minecraft:block/snow` kullanılır.
+- Trapdoors `bamboo_bamboo_trapdoor` modelindeki hatalı texture yolu, paketteki `block/bamboo/bamboo_trapdoor` texture'ına düzeltilir.
+- Vanilla painting eşyası tek bir genel ikon kullandığı için her tabloya 16×16 envanter ikonu, `item/generated` modeli ve `minecraft:item_model` bileşeni üretilir. İkonlar kaynak PNG'lerden en-boy oranı korunarak nearest-neighbor ile oluşturulur.
+- Mod içi `print_*` ara eşyaları pakete eklenmemiştir. Bu eşyaları kullanan tarifler, ilgili vanilla malzemelerle değiştirilmiştir. Cam ve metal trapdoor'lar ise kendi özel eşyalarıyla tarif girdisi olarak korunmuştur.

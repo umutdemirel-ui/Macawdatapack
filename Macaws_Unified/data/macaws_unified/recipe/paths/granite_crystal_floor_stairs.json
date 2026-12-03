@@ -1,0 +1,33 @@
+{
+ "type": "minecraft:stonecutting",
+ "group": "stairs",
+ "ingredient": "minecraft:granite",
+ "result": {
+  "id": "minecraft:oak_stairs",
+  "count": 1,
+  "components": {
+   "minecraft:item_model": "macaws_unified:granite_crystal_floor_stairs",
+   "minecraft:custom_data": {
+    "macaws_unified": {
+     "id": "granite_crystal_floor_stairs",
+     "kind": "stairs"
+    }
+   },
+   "minecraft:item_name": {
+    "translate": "item.macaws_unified.granite_crystal_floor_stairs"
+   },
+   "minecraft:lore": [
+    {
+     "text": "Macaw's Unified",
+     "color": "gray",
+     "italic": false
+    },
+    {
+     "text": "Stairs",
+     "color": "dark_gray",
+     "italic": false
+    }
+   ]
+  }
+ }
+}

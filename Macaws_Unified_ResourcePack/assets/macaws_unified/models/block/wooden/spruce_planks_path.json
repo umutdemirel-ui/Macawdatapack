@@ -1,0 +1,7 @@
+{
+  "parent": "macaws_unified:block/wooden",
+  "textures": {
+	"particle": "macaws_unified:block/spruce_planks_path",
+    "pavement": "macaws_unified:block/spruce_planks_path"
+  }
+}

@@ -1,0 +1,11 @@
+{
+ "asset_id": "macaws_unified:bridge",
+ "width": 3,
+ "height": 1,
+ "title": {
+  "translate": "painting.macaws_unified.bridge.title"
+ },
+ "author": {
+  "text": "SketchMacaw"
+ }
+}

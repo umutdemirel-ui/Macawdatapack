@@ -1,0 +1,33 @@
+{
+ "type": "minecraft:stonecutting",
+ "group": "blocks",
+ "ingredient": "minecraft:cobbled_deepslate",
+ "result": {
+  "id": "minecraft:mushroom_stem",
+  "count": 1,
+  "components": {
+   "minecraft:item_model": "macaws_unified:cobbled_deepslate_flagstone",
+   "minecraft:custom_data": {
+    "macaws_unified": {
+     "id": "cobbled_deepslate_flagstone",
+     "kind": "engraved"
+    }
+   },
+   "minecraft:item_name": {
+    "translate": "item.macaws_unified.cobbled_deepslate_flagstone"
+   },
+   "minecraft:lore": [
+    {
+     "text": "Macaw's Unified",
+     "color": "gray",
+     "italic": false
+    },
+    {
+     "text": "Engraved",
+     "color": "dark_gray",
+     "italic": false
+    }
+   ]
+  }
+ }
+}

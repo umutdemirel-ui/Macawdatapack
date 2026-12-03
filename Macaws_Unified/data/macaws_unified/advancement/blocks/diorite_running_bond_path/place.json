@@ -1,0 +1,25 @@
+{
+ "criteria": {
+  "requirement": {
+   "trigger": "minecraft:placed_block",
+   "conditions": {
+    "location": {
+     "type": "minecraft:match_tool",
+     "predicate": {
+      "items": "minecraft:mushroom_stem",
+      "predicates": {
+       "minecraft:custom_data": {
+        "macaws_unified": {
+         "id": "diorite_running_bond_path"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "rewards": {
+  "function": "macaws_unified:blocks/diorite_running_bond_path/place"
+ }
+}

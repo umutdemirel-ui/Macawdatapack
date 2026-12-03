@@ -1,0 +1,7 @@
+{
+  "parent": "macaws_unified:block/strewn1",
+  "textures": {
+	"particle": "minecraft:block/packed_mud",
+    "0": "minecraft:block/packed_mud"
+  }
+}

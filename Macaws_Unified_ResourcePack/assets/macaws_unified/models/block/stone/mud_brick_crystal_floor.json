@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "macaws_unified:block/mud_brick_crystal_floor"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/carpet",
+  "textures": {
+	"particle": "macaws_unified:block/mud_brick_crystal_floor",
+    "wool": "macaws_unified:block/mud_brick_crystal_floor"
+  }
+}

@@ -1,0 +1,11 @@
+{
+ "asset_id": "macaws_unified:igloo",
+ "width": 2,
+ "height": 1,
+ "title": {
+  "translate": "painting.macaws_unified.igloo.title"
+ },
+ "author": {
+  "text": "SketchMacaw"
+ }
+}

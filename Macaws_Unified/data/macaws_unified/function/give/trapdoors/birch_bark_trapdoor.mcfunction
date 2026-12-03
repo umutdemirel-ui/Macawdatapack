@@ -1,0 +1,1 @@
+give @s minecraft:oak_trapdoor[minecraft:item_model="macaws_unified:birch_bark_trapdoor",minecraft:custom_data={"macaws_unified":{"id":"birch_bark_trapdoor","kind":"trapdoor"}},minecraft:item_name={"translate":"item.macaws_unified.birch_bark_trapdoor"},minecraft:lore=[{"text":"Macaw's Unified","color":"gray","italic":0b},{"text":"Trapdoor","color":"dark_gray","italic":0b}]]

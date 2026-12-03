@@ -1,0 +1,11 @@
+{
+ "asset_id": "macaws_unified:magnolia",
+ "width": 3,
+ "height": 3,
+ "title": {
+  "translate": "painting.macaws_unified.magnolia.title"
+ },
+ "author": {
+  "text": "SketchMacaw"
+ }
+}

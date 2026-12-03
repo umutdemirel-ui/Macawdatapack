@@ -1,0 +1,7 @@
+{
+  "parent": "macaws_unified:block/basket_weave",
+  "textures": {
+	"particle": "macaws_unified:block/cobbled_deepslate_basket_weave_paving",
+    "0": "macaws_unified:block/cobbled_deepslate_basket_weave_paving"
+  }
+}

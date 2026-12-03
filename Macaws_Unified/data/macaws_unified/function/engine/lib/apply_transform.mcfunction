@@ -1,0 +1,2 @@
+$data modify entity @s item set value {id:"minecraft:paper",count:1,components:{"minecraft:item_model":"$(model)"}}
+$data modify entity @s transformation set value {left_rotation:$(q),right_rotation:[0f,0f,0f,1f],scale:[$(scale)f,$(scale)f,$(scale)f],translation:[$(tx)f,$(ty)f,$(tz)f]}

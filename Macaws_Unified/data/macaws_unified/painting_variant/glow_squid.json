@@ -1,0 +1,11 @@
+{
+ "asset_id": "macaws_unified:glow_squid",
+ "width": 3,
+ "height": 3,
+ "title": {
+  "translate": "painting.macaws_unified.glow_squid.title"
+ },
+ "author": {
+  "text": "SketchMacaw"
+ }
+}

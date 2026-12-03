@@ -1,0 +1,33 @@
+{
+ "type": "minecraft:stonecutting",
+ "group": "slabs",
+ "ingredient": "minecraft:sandstone",
+ "result": {
+  "id": "minecraft:petrified_oak_slab",
+  "count": 2,
+  "components": {
+   "minecraft:item_model": "macaws_unified:sandstone_flagstone_slab",
+   "minecraft:custom_data": {
+    "macaws_unified": {
+     "id": "sandstone_flagstone_slab",
+     "kind": "slab"
+    }
+   },
+   "minecraft:item_name": {
+    "translate": "item.macaws_unified.sandstone_flagstone_slab"
+   },
+   "minecraft:lore": [
+    {
+     "text": "Macaw's Unified",
+     "color": "gray",
+     "italic": false
+    },
+    {
+     "text": "Slab",
+     "color": "dark_gray",
+     "italic": false
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "macaws_unified:block/honeycomb",
+  "textures": {
+	"particle": "macaws_unified:block/deepslate_honeycomb_paving",
+    "0": "macaws_unified:block/deepslate_honeycomb_paving"
+  }
+}

@@ -1,0 +1,4 @@
+tellraw @s [{"text":"\n=== Macaw's Unified - Item Browser ===","color":"gold","bold":true}]
+tellraw @s [{"text":"[Paths & Pavings]","color":"yellow","clickEvent":{"action":"run_command","value":"/function macaws_unified:give/paths/all"},"hoverEvent":{"action":"show_text","contents":"316 blocks"}},{"text":"  [Trapdoors]","color":"yellow","clickEvent":{"action":"run_command","value":"/function macaws_unified:give/trapdoors/all"},"hoverEvent":{"action":"show_text","contents":"169 blocks"}},{"text":"  [Paintings]","color":"yellow","clickEvent":{"action":"run_command","value":"/function macaws_unified:give/paintings/all"},"hoverEvent":{"action":"show_text","contents":"46 paintings"}}]
+tellraw @s [{"text":"Category C (requires mod): Doors, Fences, Walls, Bridges, Stairs, Windows, Roofs, Furniture, Lights.","color":"gray"}]
+tellraw @s [{"text":"=================================","color":"gold"}]

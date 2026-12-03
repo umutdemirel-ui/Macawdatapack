@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "macaws_unified:block/blackstone_running_bond",
+    "top": "macaws_unified:block/blackstone_running_bond",
+    "side": "macaws_unified:block/blackstone_running_bond"
+  }
+}

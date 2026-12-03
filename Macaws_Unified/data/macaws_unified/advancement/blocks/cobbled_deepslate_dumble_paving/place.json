@@ -1,0 +1,25 @@
+{
+ "criteria": {
+  "requirement": {
+   "trigger": "minecraft:placed_block",
+   "conditions": {
+    "location": {
+     "type": "minecraft:match_tool",
+     "predicate": {
+      "items": "minecraft:mushroom_stem",
+      "predicates": {
+       "minecraft:custom_data": {
+        "macaws_unified": {
+         "id": "cobbled_deepslate_dumble_paving"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "rewards": {
+  "function": "macaws_unified:blocks/cobbled_deepslate_dumble_paving/place"
+ }
+}

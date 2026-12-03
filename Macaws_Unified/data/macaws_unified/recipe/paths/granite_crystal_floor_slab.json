@@ -1,0 +1,33 @@
+{
+ "type": "minecraft:stonecutting",
+ "group": "slabs",
+ "ingredient": "minecraft:granite",
+ "result": {
+  "id": "minecraft:petrified_oak_slab",
+  "count": 2,
+  "components": {
+   "minecraft:item_model": "macaws_unified:granite_crystal_floor_slab",
+   "minecraft:custom_data": {
+    "macaws_unified": {
+     "id": "granite_crystal_floor_slab",
+     "kind": "slab"
+    }
+   },
+   "minecraft:item_name": {
+    "translate": "item.macaws_unified.granite_crystal_floor_slab"
+   },
+   "minecraft:lore": [
+    {
+     "text": "Macaw's Unified",
+     "color": "gray",
+     "italic": false
+    },
+    {
+     "text": "Slab",
+     "color": "dark_gray",
+     "italic": false
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "asset_id": "macaws_unified:scenery_tree2",
+ "width": 1,
+ "height": 1,
+ "title": {
+  "translate": "painting.macaws_unified.scenery_tree2.title"
+ },
+ "author": {
+  "text": "SketchMacaw"
+ }
+}

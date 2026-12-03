@@ -1,0 +1,25 @@
+{
+ "criteria": {
+  "requirement": {
+   "trigger": "minecraft:placed_block",
+   "conditions": {
+    "location": {
+     "type": "minecraft:match_tool",
+     "predicate": {
+      "items": "minecraft:mushroom_stem",
+      "predicates": {
+       "minecraft:custom_data": {
+        "macaws_unified": {
+         "id": "blackstone_windmill_weave"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "rewards": {
+  "function": "macaws_unified:blocks/blackstone_windmill_weave/place"
+ }
+}

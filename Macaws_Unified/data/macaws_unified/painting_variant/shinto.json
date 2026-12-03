@@ -1,0 +1,11 @@
+{
+ "asset_id": "macaws_unified:shinto",
+ "width": 3,
+ "height": 3,
+ "title": {
+  "translate": "painting.macaws_unified.shinto.title"
+ },
+ "author": {
+  "text": "SketchMacaw"
+ }
+}

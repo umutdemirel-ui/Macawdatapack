@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/carpet",
+  "textures": {
+	"particle": "macaws_unified:block/deepslate_flagstone",
+    "wool": "macaws_unified:block/deepslate_flagstone"
+  }
+}

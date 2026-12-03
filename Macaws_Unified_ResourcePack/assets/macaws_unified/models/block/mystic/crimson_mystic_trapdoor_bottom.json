@@ -1,0 +1,6 @@
+{
+    "parent": "macaws_unified:block/parent/template_orientable_trapdoor_bottom",
+    "textures": {
+        "texture": "macaws_unified:block/mystic/crimson_mystic_trapdoor"
+    }
+}

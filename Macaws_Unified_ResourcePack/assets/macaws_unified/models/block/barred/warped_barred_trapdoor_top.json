@@ -1,0 +1,6 @@
+{
+    "parent": "macaws_unified:block/parent/template_orientable_trapdoor_top",
+    "textures": {
+        "texture": "macaws_unified:block/barred/warped_barred_trapdoor"
+    }
+}

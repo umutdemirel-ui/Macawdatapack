@@ -1,0 +1,25 @@
+{
+ "criteria": {
+  "requirement": {
+   "trigger": "minecraft:placed_block",
+   "conditions": {
+    "location": {
+     "type": "minecraft:match_tool",
+     "predicate": {
+      "items": "minecraft:petrified_oak_slab",
+      "predicates": {
+       "minecraft:custom_data": {
+        "macaws_unified": {
+         "id": "stone_windmill_weave_slab"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "rewards": {
+  "function": "macaws_unified:blocks/stone_windmill_weave_slab/place"
+ }
+}

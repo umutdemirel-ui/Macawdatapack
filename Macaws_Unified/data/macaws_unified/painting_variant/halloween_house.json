@@ -1,0 +1,11 @@
+{
+ "asset_id": "macaws_unified:halloween_house",
+ "width": 4,
+ "height": 4,
+ "title": {
+  "translate": "painting.macaws_unified.halloween_house.title"
+ },
+ "author": {
+  "text": "SketchMacaw"
+ }
+}

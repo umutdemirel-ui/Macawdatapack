@@ -1,0 +1,41 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "group": "swamp_trapdoors",
+ "pattern": [
+  "A",
+  "B",
+  "A"
+ ],
+ "key": {
+  "A": "minecraft:crimson_planks",
+  "B": "minecraft:mangrove_trapdoor"
+ },
+ "result": {
+  "id": "minecraft:oak_trapdoor",
+  "count": 1,
+  "components": {
+   "minecraft:item_model": "macaws_unified:crimson_swamp_trapdoor",
+   "minecraft:custom_data": {
+    "macaws_unified": {
+     "id": "crimson_swamp_trapdoor",
+     "kind": "trapdoor"
+    }
+   },
+   "minecraft:item_name": {
+    "translate": "item.macaws_unified.crimson_swamp_trapdoor"
+   },
+   "minecraft:lore": [
+    {
+     "text": "Macaw's Unified",
+     "color": "gray",
+     "italic": false
+    },
+    {
+     "text": "Trapdoor",
+     "color": "dark_gray",
+     "italic": false
+    }
+   ]
+  }
+ }
+}

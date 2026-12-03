@@ -1,0 +1,33 @@
+{
+ "type": "minecraft:stonecutting",
+ "group": "paths",
+ "ingredient": "minecraft:dark_prismarine",
+ "result": {
+  "id": "minecraft:mushroom_stem",
+  "count": 4,
+  "components": {
+   "minecraft:item_model": "macaws_unified:dark_prismarine_basket_weave_paving",
+   "minecraft:custom_data": {
+    "macaws_unified": {
+     "id": "dark_prismarine_basket_weave_paving",
+     "kind": "path"
+    }
+   },
+   "minecraft:item_name": {
+    "translate": "item.macaws_unified.dark_prismarine_basket_weave_paving"
+   },
+   "minecraft:lore": [
+    {
+     "text": "Macaw's Unified",
+     "color": "gray",
+     "italic": false
+    },
+    {
+     "text": "Path",
+     "color": "dark_gray",
+     "italic": false
+    }
+   ]
+  }
+ }
+}

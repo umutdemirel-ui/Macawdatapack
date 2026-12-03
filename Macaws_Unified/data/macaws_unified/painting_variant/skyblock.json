@@ -1,0 +1,11 @@
+{
+ "asset_id": "macaws_unified:skyblock",
+ "width": 3,
+ "height": 1,
+ "title": {
+  "translate": "painting.macaws_unified.skyblock.title"
+ },
+ "author": {
+  "text": "SketchMacaw"
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "asset_id": "macaws_unified:cacti",
+ "width": 1,
+ "height": 2,
+ "title": {
+  "translate": "painting.macaws_unified.cacti.title"
+ },
+ "author": {
+  "text": "SketchMacaw"
+ }
+}
