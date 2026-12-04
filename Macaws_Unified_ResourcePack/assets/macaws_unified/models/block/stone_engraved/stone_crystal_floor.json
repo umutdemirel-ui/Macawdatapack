@@ -1,0 +1,7 @@
+{
+  "parent": "macaws_unified:block/almost_full_cube",
+  "textures": {
+	  "particle": "macaws_unified:block/stone_crystal_floor",
+    "all": "macaws_unified:block/stone_crystal_floor"
+  }
+}

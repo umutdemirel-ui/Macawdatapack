@@ -1,0 +1,1 @@
+give @s minecraft:spruce_fence[minecraft:item_model="macaws_unified:spruce_picket_fence",minecraft:custom_data={"macaws_unified":{"id":"spruce_picket_fence","kind":"fence"}},minecraft:item_name={"translate":"item.macaws_unified.spruce_picket_fence"},minecraft:lore=[{"text":"Macaw's Unified","color":"gray","italic":0b},{"text":"Fence","color":"dark_gray","italic":0b}]]

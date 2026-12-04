@@ -1,0 +1,11 @@
+{
+ "asset_id": "macaws_unified:swamp_land",
+ "width": 2,
+ "height": 1,
+ "title": {
+  "translate": "painting.macaws_unified.swamp_land.title"
+ },
+ "author": {
+  "text": "SketchMacaw"
+ }
+}

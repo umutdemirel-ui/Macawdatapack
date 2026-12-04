@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "macaws_unified:block/spruce_bridge_deck"
+  },
+  "type=top": {
+   "model": "macaws_unified:block/spruce_bridge_deck_top"
+  },
+  "type=double": {
+   "model": "macaws_unified:block/spruce_bridge_deck_double"
+  }
+ }
+}

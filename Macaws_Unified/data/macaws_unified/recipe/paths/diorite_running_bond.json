@@ -1,0 +1,33 @@
+{
+ "type": "minecraft:stonecutting",
+ "group": "blocks",
+ "ingredient": "minecraft:diorite",
+ "result": {
+  "id": "minecraft:mushroom_stem",
+  "count": 1,
+  "components": {
+   "minecraft:item_model": "macaws_unified:diorite_running_bond",
+   "minecraft:custom_data": {
+    "macaws_unified": {
+     "id": "diorite_running_bond",
+     "kind": "engraved"
+    }
+   },
+   "minecraft:item_name": {
+    "translate": "item.macaws_unified.diorite_running_bond"
+   },
+   "minecraft:lore": [
+    {
+     "text": "Macaw's Unified",
+     "color": "gray",
+     "italic": false
+    },
+    {
+     "text": "Engraved",
+     "color": "dark_gray",
+     "italic": false
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "group": "wooden_paths",
+ "ingredients": [
+  "minecraft:pale_oak_slab"
+ ],
+ "result": {
+  "id": "minecraft:mushroom_stem",
+  "count": 3,
+  "components": {
+   "minecraft:item_model": "macaws_unified:pale_oak_planks_path",
+   "minecraft:custom_data": {
+    "macaws_unified": {
+     "id": "pale_oak_planks_path",
+     "kind": "path"
+    }
+   },
+   "minecraft:item_name": {
+    "translate": "item.macaws_unified.pale_oak_planks_path"
+   },
+   "minecraft:lore": [
+    {
+     "text": "Macaw's Unified",
+     "color": "gray",
+     "italic": false
+    },
+    {
+     "text": "Path",
+     "color": "dark_gray",
+     "italic": false
+    }
+   ]
+  }
+ }
+}

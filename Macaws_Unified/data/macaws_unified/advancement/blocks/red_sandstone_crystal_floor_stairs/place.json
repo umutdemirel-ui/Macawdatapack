@@ -1,0 +1,27 @@
+{
+ "criteria": {
+  "requirement": {
+   "trigger": "minecraft:placed_block",
+   "conditions": {
+    "location": [
+     {
+      "condition": "minecraft:match_tool",
+      "predicate": {
+       "items": "minecraft:oak_stairs",
+       "predicates": {
+        "minecraft:custom_data": {
+         "macaws_unified": {
+          "id": "red_sandstone_crystal_floor_stairs"
+         }
+        }
+       }
+      }
+     }
+    ]
+   }
+  }
+ },
+ "rewards": {
+  "function": "macaws_unified:blocks/red_sandstone_crystal_floor_stairs/place"
+ }
+}

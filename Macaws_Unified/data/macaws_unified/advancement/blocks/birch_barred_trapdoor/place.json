@@ -1,0 +1,27 @@
+{
+ "criteria": {
+  "requirement": {
+   "trigger": "minecraft:placed_block",
+   "conditions": {
+    "location": [
+     {
+      "condition": "minecraft:match_tool",
+      "predicate": {
+       "items": "minecraft:oak_trapdoor",
+       "predicates": {
+        "minecraft:custom_data": {
+         "macaws_unified": {
+          "id": "birch_barred_trapdoor"
+         }
+        }
+       }
+      }
+     }
+    ]
+   }
+  }
+ },
+ "rewards": {
+  "function": "macaws_unified:blocks/birch_barred_trapdoor/place"
+ }
+}

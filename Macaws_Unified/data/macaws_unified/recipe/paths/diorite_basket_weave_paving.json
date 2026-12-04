@@ -1,0 +1,33 @@
+{
+ "type": "minecraft:stonecutting",
+ "group": "paths",
+ "ingredient": "minecraft:diorite",
+ "result": {
+  "id": "minecraft:mushroom_stem",
+  "count": 4,
+  "components": {
+   "minecraft:item_model": "macaws_unified:diorite_basket_weave_paving",
+   "minecraft:custom_data": {
+    "macaws_unified": {
+     "id": "diorite_basket_weave_paving",
+     "kind": "path"
+    }
+   },
+   "minecraft:item_name": {
+    "translate": "item.macaws_unified.diorite_basket_weave_paving"
+   },
+   "minecraft:lore": [
+    {
+     "text": "Macaw's Unified",
+     "color": "gray",
+     "italic": false
+    },
+    {
+     "text": "Path",
+     "color": "dark_gray",
+     "italic": false
+    }
+   ]
+  }
+ }
+}

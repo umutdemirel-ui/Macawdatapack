@@ -1,0 +1,7 @@
+{
+  "parent": "macaws_unified:block/almost_full_cube",
+  "textures": {
+	  "particle": "macaws_unified:block/red_sandstone_flagstone",
+    "all": "macaws_unified:block/red_sandstone_flagstone"
+  }
+}

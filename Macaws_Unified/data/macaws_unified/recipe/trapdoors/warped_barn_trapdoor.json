@@ -1,0 +1,40 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "group": "barn_trapdoors",
+ "pattern": [
+  "A",
+  "B"
+ ],
+ "key": {
+  "A": "minecraft:warped_planks",
+  "B": "minecraft:warped_trapdoor"
+ },
+ "result": {
+  "id": "minecraft:oak_trapdoor",
+  "count": 1,
+  "components": {
+   "minecraft:item_model": "macaws_unified:warped_barn_trapdoor",
+   "minecraft:custom_data": {
+    "macaws_unified": {
+     "id": "warped_barn_trapdoor",
+     "kind": "trapdoor"
+    }
+   },
+   "minecraft:item_name": {
+    "translate": "item.macaws_unified.warped_barn_trapdoor"
+   },
+   "minecraft:lore": [
+    {
+     "text": "Macaw's Unified",
+     "color": "gray",
+     "italic": false
+    },
+    {
+     "text": "Trapdoor",
+     "color": "dark_gray",
+     "italic": false
+    }
+   ]
+  }
+ }
+}

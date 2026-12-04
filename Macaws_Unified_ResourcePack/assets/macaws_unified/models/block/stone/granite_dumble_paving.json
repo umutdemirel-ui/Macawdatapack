@@ -1,0 +1,7 @@
+{
+  "parent": "macaws_unified:block/dumble",
+  "textures": {
+	"particle": "macaws_unified:block/granite_dumble_paving",
+    "0": "macaws_unified:block/granite_dumble_paving"
+  }
+}

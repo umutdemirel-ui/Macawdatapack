@@ -1,0 +1,41 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "group": "ranch_trapdoors",
+ "pattern": [
+  "ABA",
+  "BBB",
+  "ABA"
+ ],
+ "key": {
+  "A": "minecraft:oak_log",
+  "B": "minecraft:stick"
+ },
+ "result": {
+  "id": "minecraft:oak_trapdoor",
+  "count": 2,
+  "components": {
+   "minecraft:item_model": "macaws_unified:oak_ranch_trapdoor",
+   "minecraft:custom_data": {
+    "macaws_unified": {
+     "id": "oak_ranch_trapdoor",
+     "kind": "trapdoor"
+    }
+   },
+   "minecraft:item_name": {
+    "translate": "item.macaws_unified.oak_ranch_trapdoor"
+   },
+   "minecraft:lore": [
+    {
+     "text": "Macaw's Unified",
+     "color": "gray",
+     "italic": false
+    },
+    {
+     "text": "Trapdoor",
+     "color": "dark_gray",
+     "italic": false
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "asset_id": "macaws_unified:fox",
+ "width": 2,
+ "height": 1,
+ "title": {
+  "translate": "painting.macaws_unified.fox.title"
+ },
+ "author": {
+  "text": "SketchMacaw"
+ }
+}

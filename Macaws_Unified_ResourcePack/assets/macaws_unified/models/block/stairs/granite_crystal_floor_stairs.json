@@ -1,0 +1,8 @@
+{
+  "parent" : "minecraft:block/stairs",
+  "textures" : {
+    "bottom" : "macaws_unified:block/granite_crystal_floor",
+    "side" : "macaws_unified:block/granite_crystal_floor",
+    "top" : "macaws_unified:block/granite_crystal_floor"
+  }
+}

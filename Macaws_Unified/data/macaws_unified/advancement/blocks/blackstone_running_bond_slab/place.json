@@ -1,0 +1,27 @@
+{
+ "criteria": {
+  "requirement": {
+   "trigger": "minecraft:placed_block",
+   "conditions": {
+    "location": [
+     {
+      "condition": "minecraft:match_tool",
+      "predicate": {
+       "items": "minecraft:petrified_oak_slab",
+       "predicates": {
+        "minecraft:custom_data": {
+         "macaws_unified": {
+          "id": "blackstone_running_bond_slab"
+         }
+        }
+       }
+      }
+     }
+    ]
+   }
+  }
+ },
+ "rewards": {
+  "function": "macaws_unified:blocks/blackstone_running_bond_slab/place"
+ }
+}

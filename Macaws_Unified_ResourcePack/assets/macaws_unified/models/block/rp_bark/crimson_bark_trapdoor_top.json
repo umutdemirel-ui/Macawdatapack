@@ -1,0 +1,9 @@
+{
+	"credit": "Made with Blockbench",
+	"parent": "macaws_unified:block/parent/trapdoor_top",
+	"textures": {
+		"1": "minecraft:block/crimson_stem",
+		"2": "minecraft:block/glass",
+		"particle": "minecraft:block/crimson_stem"
+	}
+}

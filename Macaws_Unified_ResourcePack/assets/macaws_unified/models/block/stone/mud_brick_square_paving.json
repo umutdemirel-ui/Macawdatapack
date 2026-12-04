@@ -1,0 +1,7 @@
+{
+  "parent": "macaws_unified:block/square",
+  "textures": {
+	"particle": "macaws_unified:block/mud_brick_square_paving",
+    "0": "macaws_unified:block/mud_brick_square_paving"
+  }
+}

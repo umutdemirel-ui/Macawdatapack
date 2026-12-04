@@ -1,0 +1,3702 @@
+{
+ "paths": [
+  {
+   "id": "acacia_planks_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 4
+  },
+  {
+   "id": "andesite_basket_weave_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "andesite_clover_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "andesite_crystal_floor",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "andesite_crystal_floor_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "andesite_crystal_floor_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "andesite_crystal_floor_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "andesite_diamond_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "andesite_dumble_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 4
+  },
+  {
+   "id": "andesite_flagstone",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "andesite_flagstone_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "andesite_flagstone_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "andesite_flagstone_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "andesite_honeycomb_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "andesite_running_bond",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "andesite_running_bond_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "andesite_running_bond_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "andesite_running_bond_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "andesite_square_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "andesite_strewn_rocky_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "andesite_windmill_weave",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "andesite_windmill_weave_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "andesite_windmill_weave_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "andesite_windmill_weave_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "bamboo_planks_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 4
+  },
+  {
+   "id": "birch_planks_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 4
+  },
+  {
+   "id": "blackstone_basket_weave_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "blackstone_clover_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "blackstone_crystal_floor",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "blackstone_crystal_floor_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "blackstone_crystal_floor_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "blackstone_crystal_floor_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "blackstone_diamond_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "blackstone_dumble_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 4
+  },
+  {
+   "id": "blackstone_flagstone",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "blackstone_flagstone_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "blackstone_flagstone_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "blackstone_flagstone_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "blackstone_honeycomb_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "blackstone_running_bond",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "blackstone_running_bond_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "blackstone_running_bond_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "blackstone_running_bond_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "blackstone_square_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "blackstone_strewn_rocky_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "blackstone_windmill_weave",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "blackstone_windmill_weave_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "blackstone_windmill_weave_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "blackstone_windmill_weave_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "brick_basket_weave_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "brick_clover_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "brick_crystal_floor",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "brick_crystal_floor_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "brick_crystal_floor_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "brick_crystal_floor_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "brick_diamond_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "brick_dumble_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 4
+  },
+  {
+   "id": "brick_flagstone",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "brick_flagstone_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "brick_flagstone_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "brick_flagstone_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "brick_honeycomb_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "brick_running_bond",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "brick_running_bond_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "brick_running_bond_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "brick_running_bond_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "brick_square_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "brick_strewn_rocky_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "brick_windmill_weave",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "brick_windmill_weave_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "brick_windmill_weave_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "brick_windmill_weave_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "cherry_planks_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 4
+  },
+  {
+   "id": "cobbled_deepslate_basket_weave_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "cobbled_deepslate_clover_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "cobbled_deepslate_crystal_floor",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "cobbled_deepslate_crystal_floor_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "cobbled_deepslate_crystal_floor_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "cobbled_deepslate_crystal_floor_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "cobbled_deepslate_diamond_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "cobbled_deepslate_dumble_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 4
+  },
+  {
+   "id": "cobbled_deepslate_flagstone",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "cobbled_deepslate_flagstone_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "cobbled_deepslate_flagstone_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "cobbled_deepslate_flagstone_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "cobbled_deepslate_honeycomb_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "cobbled_deepslate_running_bond",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "cobbled_deepslate_running_bond_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "cobbled_deepslate_running_bond_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "cobbled_deepslate_running_bond_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "cobbled_deepslate_square_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "cobbled_deepslate_strewn_rocky_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "cobbled_deepslate_windmill_weave",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "cobbled_deepslate_windmill_weave_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "cobbled_deepslate_windmill_weave_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "cobbled_deepslate_windmill_weave_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "cobblestone_basket_weave_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "cobblestone_clover_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "cobblestone_diamond_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "cobblestone_dumble_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 4
+  },
+  {
+   "id": "cobblestone_honeycomb_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "cobblestone_square_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "crimson_planks_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 4
+  },
+  {
+   "id": "dark_oak_planks_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 4
+  },
+  {
+   "id": "dark_prismarine_basket_weave_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "dark_prismarine_clover_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "dark_prismarine_crystal_floor",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "dark_prismarine_crystal_floor_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "dark_prismarine_crystal_floor_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "dark_prismarine_crystal_floor_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "dark_prismarine_diamond_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "dark_prismarine_dumble_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 4
+  },
+  {
+   "id": "dark_prismarine_flagstone",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "dark_prismarine_flagstone_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "dark_prismarine_flagstone_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "dark_prismarine_flagstone_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "dark_prismarine_honeycomb_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "dark_prismarine_running_bond",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "dark_prismarine_running_bond_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "dark_prismarine_running_bond_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "dark_prismarine_running_bond_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "dark_prismarine_square_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "dark_prismarine_strewn_rocky_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "dark_prismarine_windmill_weave",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "dark_prismarine_windmill_weave_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "dark_prismarine_windmill_weave_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "dark_prismarine_windmill_weave_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "deepslate_basket_weave_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "deepslate_clover_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "deepslate_crystal_floor",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "deepslate_crystal_floor_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "deepslate_crystal_floor_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "deepslate_crystal_floor_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "deepslate_diamond_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "deepslate_dumble_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 4
+  },
+  {
+   "id": "deepslate_flagstone",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "deepslate_flagstone_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "deepslate_flagstone_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "deepslate_flagstone_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "deepslate_honeycomb_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "deepslate_running_bond",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "deepslate_running_bond_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "deepslate_running_bond_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "deepslate_running_bond_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "deepslate_square_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "deepslate_strewn_rocky_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "deepslate_windmill_weave",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "deepslate_windmill_weave_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "deepslate_windmill_weave_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "deepslate_windmill_weave_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "diorite_basket_weave_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "diorite_clover_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "diorite_crystal_floor",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "diorite_crystal_floor_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "diorite_crystal_floor_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "diorite_crystal_floor_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "diorite_diamond_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "diorite_dumble_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 4
+  },
+  {
+   "id": "diorite_flagstone",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "diorite_flagstone_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "diorite_flagstone_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "diorite_flagstone_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "diorite_honeycomb_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "diorite_running_bond",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "diorite_running_bond_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "diorite_running_bond_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "diorite_running_bond_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "diorite_square_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "diorite_strewn_rocky_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "diorite_windmill_weave",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "diorite_windmill_weave_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "diorite_windmill_weave_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "diorite_windmill_weave_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "dirt_path_block",
+   "kind": "flattened",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "granite_basket_weave_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "granite_clover_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "granite_crystal_floor",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "granite_crystal_floor_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "granite_crystal_floor_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "granite_crystal_floor_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "granite_diamond_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "granite_dumble_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 4
+  },
+  {
+   "id": "granite_flagstone",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "granite_flagstone_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "granite_flagstone_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "granite_flagstone_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "granite_honeycomb_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "granite_running_bond",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "granite_running_bond_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "granite_running_bond_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "granite_running_bond_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "granite_square_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "granite_strewn_rocky_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "granite_windmill_weave",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "granite_windmill_weave_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "granite_windmill_weave_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "granite_windmill_weave_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "gravel_path_block",
+   "kind": "flattened",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "jungle_planks_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 4
+  },
+  {
+   "id": "mangrove_planks_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 4
+  },
+  {
+   "id": "mossy_cobblestone_basket_weave_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "mossy_cobblestone_clover_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "mossy_cobblestone_diamond_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "mossy_cobblestone_dumble_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 4
+  },
+  {
+   "id": "mossy_cobblestone_honeycomb_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "mossy_cobblestone_square_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "mossy_stone_crystal_floor",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "mossy_stone_crystal_floor_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "mossy_stone_crystal_floor_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "mossy_stone_crystal_floor_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "mossy_stone_flagstone",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "mossy_stone_flagstone_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "mossy_stone_flagstone_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "mossy_stone_flagstone_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "mossy_stone_running_bond",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "mossy_stone_running_bond_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "mossy_stone_running_bond_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "mossy_stone_running_bond_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "mossy_stone_strewn_rocky_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "mossy_stone_windmill_weave",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "mossy_stone_windmill_weave_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "mossy_stone_windmill_weave_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "mossy_stone_windmill_weave_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "mud_brick_basket_weave_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "mud_brick_clover_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "mud_brick_crystal_floor",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "mud_brick_crystal_floor_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "mud_brick_crystal_floor_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "mud_brick_crystal_floor_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "mud_brick_diamond_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "mud_brick_dumble_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 4
+  },
+  {
+   "id": "mud_brick_flagstone",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "mud_brick_flagstone_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "mud_brick_flagstone_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "mud_brick_flagstone_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "mud_brick_honeycomb_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "mud_brick_running_bond",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "mud_brick_running_bond_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "mud_brick_running_bond_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "mud_brick_running_bond_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "mud_brick_square_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "mud_brick_strewn_rocky_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "mud_brick_windmill_weave",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "mud_brick_windmill_weave_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "mud_brick_windmill_weave_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "mud_brick_windmill_weave_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "oak_planks_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 4
+  },
+  {
+   "id": "pale_oak_planks_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 4
+  },
+  {
+   "id": "podzol_path_block",
+   "kind": "flattened",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "red_sand_path_block",
+   "kind": "flattened",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "red_sandstone_basket_weave_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "red_sandstone_clover_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "red_sandstone_crystal_floor",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "red_sandstone_crystal_floor_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "red_sandstone_crystal_floor_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "red_sandstone_crystal_floor_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "red_sandstone_diamond_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "red_sandstone_dumble_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 4
+  },
+  {
+   "id": "red_sandstone_flagstone",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "red_sandstone_flagstone_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "red_sandstone_flagstone_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "red_sandstone_flagstone_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "red_sandstone_honeycomb_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "red_sandstone_running_bond",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "red_sandstone_running_bond_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "red_sandstone_running_bond_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "red_sandstone_running_bond_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "red_sandstone_square_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "red_sandstone_strewn_rocky_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "red_sandstone_windmill_weave",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "red_sandstone_windmill_weave_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "red_sandstone_windmill_weave_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "red_sandstone_windmill_weave_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "sand_path_block",
+   "kind": "flattened",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "sandstone_basket_weave_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "sandstone_clover_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "sandstone_crystal_floor",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "sandstone_crystal_floor_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "sandstone_crystal_floor_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "sandstone_crystal_floor_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "sandstone_diamond_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "sandstone_dumble_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 4
+  },
+  {
+   "id": "sandstone_flagstone",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "sandstone_flagstone_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "sandstone_flagstone_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "sandstone_flagstone_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "sandstone_honeycomb_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "sandstone_running_bond",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "sandstone_running_bond_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "sandstone_running_bond_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "sandstone_running_bond_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "sandstone_square_paving",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "sandstone_strewn_rocky_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "sandstone_windmill_weave",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "sandstone_windmill_weave_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "sandstone_windmill_weave_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "sandstone_windmill_weave_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "spruce_planks_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 4
+  },
+  {
+   "id": "stone_crystal_floor",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "stone_crystal_floor_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "stone_crystal_floor_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "stone_crystal_floor_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "stone_flagstone",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "stone_flagstone_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "stone_flagstone_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "stone_flagstone_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "stone_running_bond",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "stone_running_bond_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "stone_running_bond_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "stone_running_bond_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "stone_strewn_rocky_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "stone_windmill_weave",
+   "kind": "engraved",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 2
+  },
+  {
+   "id": "stone_windmill_weave_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 1
+  },
+  {
+   "id": "stone_windmill_weave_slab",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "stone_windmill_weave_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "warped_planks_path",
+   "kind": "path",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 4
+  }
+ ],
+ "trapdoors": [
+  {
+   "id": "acacia_bamboo_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "acacia_bark_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "acacia_barn_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "acacia_barred_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "acacia_barrel_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "acacia_beach_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "acacia_blossom_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "acacia_classic_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "acacia_cottage_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "acacia_four_panel_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "acacia_glass_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "acacia_mystic_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "acacia_paper_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "acacia_ranch_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "acacia_swamp_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "bamboo_barn_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "bamboo_barred_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "bamboo_barrel_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "bamboo_beach_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "bamboo_blossom_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "bamboo_classic_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "bamboo_cottage_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "bamboo_four_panel_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "bamboo_glass_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "bamboo_mystic_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "bamboo_paper_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "bamboo_swamp_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "bamboo_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "bamboo_tropical_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "birch_bamboo_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "birch_bark_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "birch_barn_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "birch_barred_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "birch_barrel_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "birch_beach_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "birch_blossom_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "birch_classic_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "birch_cottage_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "birch_four_panel_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "birch_glass_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "birch_mystic_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "birch_ranch_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "birch_swamp_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "birch_tropical_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "cherry_bamboo_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "cherry_bark_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "cherry_barn_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "cherry_barred_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "cherry_barrel_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "cherry_beach_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "cherry_classic_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "cherry_cottage_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "cherry_four_panel_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "cherry_glass_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "cherry_mystic_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "cherry_paper_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "cherry_ranch_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "cherry_swamp_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "cherry_tropical_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "crimson_bamboo_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "crimson_bark_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "crimson_barn_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "crimson_barred_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "crimson_barrel_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "crimson_beach_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "crimson_blossom_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "crimson_classic_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "crimson_cottage_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "crimson_four_panel_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "crimson_glass_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "crimson_mystic_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "crimson_paper_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "crimson_ranch_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "crimson_swamp_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "crimson_tropical_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "dark_oak_bamboo_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "dark_oak_bark_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "dark_oak_barn_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "dark_oak_barred_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "dark_oak_barrel_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "dark_oak_beach_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "dark_oak_blossom_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "dark_oak_classic_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "dark_oak_cottage_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "dark_oak_glass_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "dark_oak_mystic_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "dark_oak_paper_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "dark_oak_ranch_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "dark_oak_swamp_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "dark_oak_tropical_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "jungle_bamboo_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "jungle_bark_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "jungle_barn_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "jungle_barred_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "jungle_barrel_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "jungle_blossom_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "jungle_classic_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "jungle_cottage_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "jungle_four_panel_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "jungle_glass_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "jungle_mystic_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "jungle_paper_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "jungle_ranch_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "jungle_swamp_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "jungle_tropical_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "mangrove_bamboo_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "mangrove_bark_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "mangrove_barn_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "mangrove_barred_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "mangrove_barrel_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "mangrove_beach_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "mangrove_blossom_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "mangrove_classic_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "mangrove_cottage_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "mangrove_four_panel_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "mangrove_glass_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "mangrove_mystic_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "mangrove_paper_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "mangrove_ranch_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "mangrove_tropical_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "metal_full_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "metal_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "metal_warning_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "oak_bamboo_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "oak_bark_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "oak_barn_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "oak_barred_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "oak_barrel_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "oak_beach_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "oak_blossom_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "oak_cottage_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "oak_four_panel_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "oak_glass_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "oak_mystic_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "oak_paper_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "oak_ranch_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "oak_swamp_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "oak_tropical_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "spruce_bamboo_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "spruce_bark_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "spruce_barn_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "spruce_barred_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "spruce_barrel_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "spruce_beach_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "spruce_blossom_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "spruce_classic_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "spruce_four_panel_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "spruce_glass_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "spruce_mystic_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "spruce_paper_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "spruce_ranch_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "spruce_swamp_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "spruce_tropical_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "warped_bamboo_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "warped_bark_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "warped_barn_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "warped_barred_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "warped_barrel_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "warped_beach_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "warped_blossom_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "warped_classic_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "warped_cottage_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "warped_four_panel_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "warped_glass_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "warped_mystic_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "warped_paper_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "warped_ranch_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "warped_swamp_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  },
+  {
+   "id": "warped_tropical_trapdoor",
+   "kind": "trapdoor",
+   "placed_block": "minecraft:oak_trapdoor",
+   "variants": 16
+  }
+ ],
+ "doors": [
+  {
+   "id": "oak_panel_door",
+   "kind": "door",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 8
+  },
+  {
+   "id": "spruce_panel_door",
+   "kind": "door",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 8
+  },
+  {
+   "id": "birch_panel_door",
+   "kind": "door",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 8
+  },
+  {
+   "id": "jungle_panel_door",
+   "kind": "door",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 8
+  },
+  {
+   "id": "acacia_panel_door",
+   "kind": "door",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 8
+  },
+  {
+   "id": "dark_oak_panel_door",
+   "kind": "door",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 8
+  },
+  {
+   "id": "mangrove_panel_door",
+   "kind": "door",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 8
+  },
+  {
+   "id": "cherry_panel_door",
+   "kind": "door",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 8
+  },
+  {
+   "id": "bamboo_panel_door",
+   "kind": "door",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 8
+  },
+  {
+   "id": "crimson_panel_door",
+   "kind": "door",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 8
+  },
+  {
+   "id": "warped_panel_door",
+   "kind": "door",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 8
+  },
+  {
+   "id": "pale_oak_panel_door",
+   "kind": "door",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 8
+  },
+  {
+   "id": "iron_panel_door",
+   "kind": "door",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 8
+  },
+  {
+   "id": "glass_panel_door",
+   "kind": "door",
+   "placed_block": "minecraft:mushroom_stem",
+   "variants": 8
+  }
+ ],
+ "fences": [
+  {
+   "id": "oak_picket_fence",
+   "kind": "fence",
+   "placed_block": "minecraft:oak_fence",
+   "variants": 16
+  },
+  {
+   "id": "spruce_picket_fence",
+   "kind": "fence",
+   "placed_block": "minecraft:spruce_fence",
+   "variants": 16
+  },
+  {
+   "id": "birch_picket_fence",
+   "kind": "fence",
+   "placed_block": "minecraft:birch_fence",
+   "variants": 16
+  },
+  {
+   "id": "jungle_picket_fence",
+   "kind": "fence",
+   "placed_block": "minecraft:jungle_fence",
+   "variants": 16
+  },
+  {
+   "id": "acacia_picket_fence",
+   "kind": "fence",
+   "placed_block": "minecraft:acacia_fence",
+   "variants": 16
+  },
+  {
+   "id": "dark_oak_picket_fence",
+   "kind": "fence",
+   "placed_block": "minecraft:dark_oak_fence",
+   "variants": 16
+  },
+  {
+   "id": "mangrove_picket_fence",
+   "kind": "fence",
+   "placed_block": "minecraft:mangrove_fence",
+   "variants": 16
+  },
+  {
+   "id": "cherry_picket_fence",
+   "kind": "fence",
+   "placed_block": "minecraft:cherry_fence",
+   "variants": 16
+  },
+  {
+   "id": "bamboo_picket_fence",
+   "kind": "fence",
+   "placed_block": "minecraft:bamboo_fence",
+   "variants": 16
+  },
+  {
+   "id": "crimson_picket_fence",
+   "kind": "fence",
+   "placed_block": "minecraft:crimson_fence",
+   "variants": 16
+  },
+  {
+   "id": "warped_picket_fence",
+   "kind": "fence",
+   "placed_block": "minecraft:warped_fence",
+   "variants": 16
+  },
+  {
+   "id": "pale_oak_picket_fence",
+   "kind": "fence",
+   "placed_block": "minecraft:pale_oak_fence",
+   "variants": 16
+  }
+ ],
+ "walls": [
+  {
+   "id": "cobblestone_garden_wall",
+   "kind": "wall",
+   "placed_block": "minecraft:cobblestone_wall",
+   "variants": 16
+  },
+  {
+   "id": "mossy_cobblestone_garden_wall",
+   "kind": "wall",
+   "placed_block": "minecraft:mossy_cobblestone_wall",
+   "variants": 16
+  },
+  {
+   "id": "stone_brick_garden_wall",
+   "kind": "wall",
+   "placed_block": "minecraft:stone_brick_wall",
+   "variants": 16
+  },
+  {
+   "id": "mossy_stone_brick_garden_wall",
+   "kind": "wall",
+   "placed_block": "minecraft:mossy_stone_brick_wall",
+   "variants": 16
+  },
+  {
+   "id": "brick_garden_wall",
+   "kind": "wall",
+   "placed_block": "minecraft:brick_wall",
+   "variants": 16
+  },
+  {
+   "id": "mud_brick_garden_wall",
+   "kind": "wall",
+   "placed_block": "minecraft:mud_brick_wall",
+   "variants": 16
+  },
+  {
+   "id": "sandstone_garden_wall",
+   "kind": "wall",
+   "placed_block": "minecraft:sandstone_wall",
+   "variants": 16
+  },
+  {
+   "id": "red_sandstone_garden_wall",
+   "kind": "wall",
+   "placed_block": "minecraft:red_sandstone_wall",
+   "variants": 16
+  },
+  {
+   "id": "granite_garden_wall",
+   "kind": "wall",
+   "placed_block": "minecraft:granite_wall",
+   "variants": 16
+  },
+  {
+   "id": "diorite_garden_wall",
+   "kind": "wall",
+   "placed_block": "minecraft:diorite_wall",
+   "variants": 16
+  },
+  {
+   "id": "andesite_garden_wall",
+   "kind": "wall",
+   "placed_block": "minecraft:andesite_wall",
+   "variants": 16
+  },
+  {
+   "id": "prismarine_garden_wall",
+   "kind": "wall",
+   "placed_block": "minecraft:prismarine_wall",
+   "variants": 16
+  },
+  {
+   "id": "blackstone_garden_wall",
+   "kind": "wall",
+   "placed_block": "minecraft:blackstone_wall",
+   "variants": 16
+  },
+  {
+   "id": "end_stone_brick_garden_wall",
+   "kind": "wall",
+   "placed_block": "minecraft:end_stone_brick_wall",
+   "variants": 16
+  },
+  {
+   "id": "purpur_garden_wall",
+   "kind": "wall",
+   "placed_block": "minecraft:cobblestone_wall",
+   "variants": 16
+  }
+ ],
+ "bridges": [
+  {
+   "id": "oak_bridge_deck",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "spruce_bridge_deck",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "birch_bridge_deck",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "jungle_bridge_deck",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "acacia_bridge_deck",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "dark_oak_bridge_deck",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "mangrove_bridge_deck",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "cherry_bridge_deck",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "bamboo_bridge_deck",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "crimson_bridge_deck",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "warped_bridge_deck",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "pale_oak_bridge_deck",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  }
+ ],
+ "roofs": [
+  {
+   "id": "oak_roof_eave",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "oak_roof_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "spruce_roof_eave",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "spruce_roof_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "birch_roof_eave",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "birch_roof_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "jungle_roof_eave",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "jungle_roof_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "acacia_roof_eave",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "acacia_roof_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "dark_oak_roof_eave",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "dark_oak_roof_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "mangrove_roof_eave",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "mangrove_roof_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "cherry_roof_eave",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "cherry_roof_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "bamboo_roof_eave",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "bamboo_roof_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "crimson_roof_eave",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "crimson_roof_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "warped_roof_eave",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "warped_roof_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "pale_oak_roof_eave",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "pale_oak_roof_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "brick_roof_eave",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "brick_roof_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "deepslate_tile_roof_eave",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "deepslate_tile_roof_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  },
+  {
+   "id": "prismarine_roof_eave",
+   "kind": "slab",
+   "placed_block": "minecraft:petrified_oak_slab",
+   "variants": 3
+  },
+  {
+   "id": "prismarine_roof_stairs",
+   "kind": "stairs",
+   "placed_block": "minecraft:oak_stairs",
+   "variants": 40
+  }
+ ],
+ "paintings": [
+  {
+   "id": "arctic_sky",
+   "asset_id": "macaws_unified:arctic_sky",
+   "width": 2,
+   "height": 2
+  },
+  {
+   "id": "axolotls",
+   "asset_id": "macaws_unified:axolotls",
+   "width": 4,
+   "height": 2
+  },
+  {
+   "id": "badlands",
+   "asset_id": "macaws_unified:badlands",
+   "width": 2,
+   "height": 1
+  },
+  {
+   "id": "bats",
+   "asset_id": "macaws_unified:bats",
+   "width": 2,
+   "height": 1
+  },
+  {
+   "id": "beach",
+   "asset_id": "macaws_unified:beach",
+   "width": 2,
+   "height": 1
+  },
+  {
+   "id": "bonsai",
+   "asset_id": "macaws_unified:bonsai",
+   "width": 1,
+   "height": 1
+  },
+  {
+   "id": "bridge",
+   "asset_id": "macaws_unified:bridge",
+   "width": 3,
+   "height": 1
+  },
+  {
+   "id": "cacti",
+   "asset_id": "macaws_unified:cacti",
+   "width": 1,
+   "height": 2
+  },
+  {
+   "id": "cacti_desert",
+   "asset_id": "macaws_unified:cacti_desert",
+   "width": 2,
+   "height": 1
+  },
+  {
+   "id": "cherry_tree",
+   "asset_id": "macaws_unified:cherry_tree",
+   "width": 3,
+   "height": 3
+  },
+  {
+   "id": "cliffs",
+   "asset_id": "macaws_unified:cliffs",
+   "width": 1,
+   "height": 1
+  },
+  {
+   "id": "fall",
+   "asset_id": "macaws_unified:fall",
+   "width": 2,
+   "height": 1
+  },
+  {
+   "id": "fox",
+   "asset_id": "macaws_unified:fox",
+   "width": 2,
+   "height": 1
+  },
+  {
+   "id": "glow_squid",
+   "asset_id": "macaws_unified:glow_squid",
+   "width": 3,
+   "height": 3
+  },
+  {
+   "id": "green_plant",
+   "asset_id": "macaws_unified:green_plant",
+   "width": 1,
+   "height": 1
+  },
+  {
+   "id": "halloween_house",
+   "asset_id": "macaws_unified:halloween_house",
+   "width": 4,
+   "height": 4
+  },
+  {
+   "id": "halloween_pumpkin",
+   "asset_id": "macaws_unified:halloween_pumpkin",
+   "width": 2,
+   "height": 1
+  },
+  {
+   "id": "hill",
+   "asset_id": "macaws_unified:hill",
+   "width": 2,
+   "height": 3
+  },
+  {
+   "id": "igloo",
+   "asset_id": "macaws_unified:igloo",
+   "width": 2,
+   "height": 1
+  },
+  {
+   "id": "island",
+   "asset_id": "macaws_unified:island",
+   "width": 2,
+   "height": 1
+  },
+  {
+   "id": "lighthouse",
+   "asset_id": "macaws_unified:lighthouse",
+   "width": 2,
+   "height": 1
+  },
+  {
+   "id": "lights",
+   "asset_id": "macaws_unified:lights",
+   "width": 1,
+   "height": 1
+  },
+  {
+   "id": "macaw",
+   "asset_id": "macaws_unified:macaw",
+   "width": 1,
+   "height": 2
+  },
+  {
+   "id": "magnolia",
+   "asset_id": "macaws_unified:magnolia",
+   "width": 3,
+   "height": 3
+  },
+  {
+   "id": "mountain",
+   "asset_id": "macaws_unified:mountain",
+   "width": 2,
+   "height": 2
+  },
+  {
+   "id": "mountains",
+   "asset_id": "macaws_unified:mountains",
+   "width": 2,
+   "height": 1
+  },
+  {
+   "id": "nether_portal",
+   "asset_id": "macaws_unified:nether_portal",
+   "width": 3,
+   "height": 1
+  },
+  {
+   "id": "panda",
+   "asset_id": "macaws_unified:panda",
+   "width": 2,
+   "height": 2
+  },
+  {
+   "id": "potted_plant",
+   "asset_id": "macaws_unified:potted_plant",
+   "width": 1,
+   "height": 1
+  },
+  {
+   "id": "puffer_life",
+   "asset_id": "macaws_unified:puffer_life",
+   "width": 1,
+   "height": 2
+  },
+  {
+   "id": "sakura",
+   "asset_id": "macaws_unified:sakura",
+   "width": 2,
+   "height": 1
+  },
+  {
+   "id": "savana",
+   "asset_id": "macaws_unified:savana",
+   "width": 3,
+   "height": 1
+  },
+  {
+   "id": "scenery_lava",
+   "asset_id": "macaws_unified:scenery_lava",
+   "width": 1,
+   "height": 1
+  },
+  {
+   "id": "scenery_lava2",
+   "asset_id": "macaws_unified:scenery_lava2",
+   "width": 1,
+   "height": 1
+  },
+  {
+   "id": "scenery_tree",
+   "asset_id": "macaws_unified:scenery_tree",
+   "width": 1,
+   "height": 1
+  },
+  {
+   "id": "scenery_tree2",
+   "asset_id": "macaws_unified:scenery_tree2",
+   "width": 1,
+   "height": 1
+  },
+  {
+   "id": "scenery_tree3",
+   "asset_id": "macaws_unified:scenery_tree3",
+   "width": 1,
+   "height": 1
+  },
+  {
+   "id": "scenery_tree4",
+   "asset_id": "macaws_unified:scenery_tree4",
+   "width": 1,
+   "height": 1
+  },
+  {
+   "id": "shinto",
+   "asset_id": "macaws_unified:shinto",
+   "width": 3,
+   "height": 3
+  },
+  {
+   "id": "skyblock",
+   "asset_id": "macaws_unified:skyblock",
+   "width": 3,
+   "height": 1
+  },
+  {
+   "id": "snake_plant",
+   "asset_id": "macaws_unified:snake_plant",
+   "width": 1,
+   "height": 2
+  },
+  {
+   "id": "sprite-0004",
+   "asset_id": "macaws_unified:sprite-0004",
+   "width": 3,
+   "height": 1
+  },
+  {
+   "id": "sunset_forest",
+   "asset_id": "macaws_unified:sunset_forest",
+   "width": 3,
+   "height": 2
+  },
+  {
+   "id": "swamp_land",
+   "asset_id": "macaws_unified:swamp_land",
+   "width": 2,
+   "height": 1
+  },
+  {
+   "id": "warped_forest",
+   "asset_id": "macaws_unified:warped_forest",
+   "width": 2,
+   "height": 1
+  },
+  {
+   "id": "wither_rose",
+   "asset_id": "macaws_unified:wither_rose",
+   "width": 3,
+   "height": 3
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "asset_id": "macaws_unified:axolotls",
+ "width": 4,
+ "height": 2,
+ "title": {
+  "translate": "painting.macaws_unified.axolotls.title"
+ },
+ "author": {
+  "text": "SketchMacaw"
+ }
+}

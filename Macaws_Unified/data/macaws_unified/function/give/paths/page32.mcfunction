@@ -1,0 +1,8 @@
+tellraw @s [{"text":"=== Paths & Pavings (32/32) ===","color":"gold","bold":true}]
+tellraw @s {"text": "Stone Strewn Rocky Path", "color": "yellow", "click_event": {"action": "run_command", "command": "/function macaws_unified:give/paths/stone_strewn_rocky_path"}, "hover_event": {"action": "show_text", "value": "Click to give"}}
+tellraw @s {"text": "Stone Windmill Weave", "color": "yellow", "click_event": {"action": "run_command", "command": "/function macaws_unified:give/paths/stone_windmill_weave"}, "hover_event": {"action": "show_text", "value": "Click to give"}}
+tellraw @s {"text": "Stone Windmill Weave Path", "color": "yellow", "click_event": {"action": "run_command", "command": "/function macaws_unified:give/paths/stone_windmill_weave_path"}, "hover_event": {"action": "show_text", "value": "Click to give"}}
+tellraw @s {"text": "Stone Windmill Weave Slab", "color": "yellow", "click_event": {"action": "run_command", "command": "/function macaws_unified:give/paths/stone_windmill_weave_slab"}, "hover_event": {"action": "show_text", "value": "Click to give"}}
+tellraw @s {"text": "Stone Windmill Weave Stairs", "color": "yellow", "click_event": {"action": "run_command", "command": "/function macaws_unified:give/paths/stone_windmill_weave_stairs"}, "hover_event": {"action": "show_text", "value": "Click to give"}}
+tellraw @s {"text": "Warped Planks Path", "color": "yellow", "click_event": {"action": "run_command", "command": "/function macaws_unified:give/paths/warped_planks_path"}, "hover_event": {"action": "show_text", "value": "Click to give"}}
+tellraw @s [{"text": "[Prev]", "color": "aqua", "click_event": {"action": "run_command", "command": "/function macaws_unified:give/paths/page31"}}]

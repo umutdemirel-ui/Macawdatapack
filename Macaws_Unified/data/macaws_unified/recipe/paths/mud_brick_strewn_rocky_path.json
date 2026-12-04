@@ -1,0 +1,33 @@
+{
+ "type": "minecraft:stonecutting",
+ "group": "paths",
+ "ingredient": "minecraft:mud_bricks",
+ "result": {
+  "id": "minecraft:mushroom_stem",
+  "count": 4,
+  "components": {
+   "minecraft:item_model": "macaws_unified:mud_brick_strewn_rocky_path",
+   "minecraft:custom_data": {
+    "macaws_unified": {
+     "id": "mud_brick_strewn_rocky_path",
+     "kind": "path"
+    }
+   },
+   "minecraft:item_name": {
+    "translate": "item.macaws_unified.mud_brick_strewn_rocky_path"
+   },
+   "minecraft:lore": [
+    {
+     "text": "Macaw's Unified",
+     "color": "gray",
+     "italic": false
+    },
+    {
+     "text": "Path",
+     "color": "dark_gray",
+     "italic": false
+    }
+   ]
+  }
+ }
+}

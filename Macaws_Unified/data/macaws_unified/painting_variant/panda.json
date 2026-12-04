@@ -1,0 +1,11 @@
+{
+ "asset_id": "macaws_unified:panda",
+ "width": 2,
+ "height": 2,
+ "title": {
+  "translate": "painting.macaws_unified.panda.title"
+ },
+ "author": {
+  "text": "SketchMacaw"
+ }
+}

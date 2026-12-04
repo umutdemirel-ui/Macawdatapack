@@ -1,0 +1,11 @@
+{
+ "asset_id": "macaws_unified:cliffs",
+ "width": 1,
+ "height": 1,
+ "title": {
+  "translate": "painting.macaws_unified.cliffs.title"
+ },
+ "author": {
+  "text": "SketchMacaw"
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "asset_id": "macaws_unified:mountains",
+ "width": 2,
+ "height": 1,
+ "title": {
+  "translate": "painting.macaws_unified.mountains.title"
+ },
+ "author": {
+  "text": "SketchMacaw"
+ }
+}

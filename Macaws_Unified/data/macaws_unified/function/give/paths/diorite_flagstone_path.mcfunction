@@ -1,0 +1,1 @@
+give @s minecraft:mushroom_stem[minecraft:item_model="macaws_unified:diorite_flagstone_path",minecraft:custom_data={"macaws_unified":{"id":"diorite_flagstone_path","kind":"path"}},minecraft:item_name={"translate":"item.macaws_unified.diorite_flagstone_path"},minecraft:lore=[{"text":"Macaw's Unified","color":"gray","italic":0b},{"text":"Path","color":"dark_gray","italic":0b}]]

@@ -1,0 +1,11 @@
+{
+ "asset_id": "macaws_unified:hill",
+ "width": 2,
+ "height": 3,
+ "title": {
+  "translate": "painting.macaws_unified.hill.title"
+ },
+ "author": {
+  "text": "SketchMacaw"
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "PP",
+  "PP",
+  "PP"
+ ],
+ "key": {
+  "P": "minecraft:pale_oak_planks"
+ },
+ "result": {
+  "id": "minecraft:mushroom_stem",
+  "count": 3,
+  "components": {
+   "minecraft:item_model": "macaws_unified:pale_oak_panel_door",
+   "minecraft:custom_data": {
+    "macaws_unified": {
+     "id": "pale_oak_panel_door",
+     "kind": "door"
+    }
+   },
+   "minecraft:item_name": {
+    "translate": "item.macaws_unified.pale_oak_panel_door"
+   },
+   "minecraft:lore": [
+    {
+     "text": "Macaw's Unified",
+     "color": "gray",
+     "italic": false
+    },
+    {
+     "text": "Door",
+     "color": "dark_gray",
+     "italic": false
+    }
+   ]
+  }
+ }
+}

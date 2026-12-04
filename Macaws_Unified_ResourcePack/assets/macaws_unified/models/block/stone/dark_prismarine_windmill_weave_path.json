@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/carpet",
+  "textures": {
+	"particle": "macaws_unified:block/dark_prismarine_windmill_weave",
+    "wool": "macaws_unified:block/dark_prismarine_windmill_weave"
+  }
+}

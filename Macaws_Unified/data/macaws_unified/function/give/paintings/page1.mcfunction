@@ -1,0 +1,12 @@
+tellraw @s [{"text":"=== Paintings (1/5) ===","color":"gold","bold":true}]
+tellraw @s {"text": "Arctic Sky", "color": "yellow", "click_event": {"action": "run_command", "command": "/function macaws_unified:give/paintings/arctic_sky"}, "hover_event": {"action": "show_text", "value": "Click to give"}}
+tellraw @s {"text": "Axolotls", "color": "yellow", "click_event": {"action": "run_command", "command": "/function macaws_unified:give/paintings/axolotls"}, "hover_event": {"action": "show_text", "value": "Click to give"}}
+tellraw @s {"text": "Badlands", "color": "yellow", "click_event": {"action": "run_command", "command": "/function macaws_unified:give/paintings/badlands"}, "hover_event": {"action": "show_text", "value": "Click to give"}}
+tellraw @s {"text": "Bats", "color": "yellow", "click_event": {"action": "run_command", "command": "/function macaws_unified:give/paintings/bats"}, "hover_event": {"action": "show_text", "value": "Click to give"}}
+tellraw @s {"text": "Beach", "color": "yellow", "click_event": {"action": "run_command", "command": "/function macaws_unified:give/paintings/beach"}, "hover_event": {"action": "show_text", "value": "Click to give"}}
+tellraw @s {"text": "Bonsai", "color": "yellow", "click_event": {"action": "run_command", "command": "/function macaws_unified:give/paintings/bonsai"}, "hover_event": {"action": "show_text", "value": "Click to give"}}
+tellraw @s {"text": "Bridge", "color": "yellow", "click_event": {"action": "run_command", "command": "/function macaws_unified:give/paintings/bridge"}, "hover_event": {"action": "show_text", "value": "Click to give"}}
+tellraw @s {"text": "Cacti", "color": "yellow", "click_event": {"action": "run_command", "command": "/function macaws_unified:give/paintings/cacti"}, "hover_event": {"action": "show_text", "value": "Click to give"}}
+tellraw @s {"text": "Cacti Desert", "color": "yellow", "click_event": {"action": "run_command", "command": "/function macaws_unified:give/paintings/cacti_desert"}, "hover_event": {"action": "show_text", "value": "Click to give"}}
+tellraw @s {"text": "Cherry Tree", "color": "yellow", "click_event": {"action": "run_command", "command": "/function macaws_unified:give/paintings/cherry_tree"}, "hover_event": {"action": "show_text", "value": "Click to give"}}
+tellraw @s [{"text": " [Next]", "color": "aqua", "click_event": {"action": "run_command", "command": "/function macaws_unified:give/paintings/page2"}}]

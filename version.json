@@ -1,0 +1,6 @@
+{
+  "minecraft": "1.21.11",
+  "data_pack_format": 94.1,
+  "resource_pack_format": 75.0,
+  "notes": "Verified against the official Minecraft Java 1.21.11 server metadata (world_version 4671, protocol 774), released 9 December 2025."
+}

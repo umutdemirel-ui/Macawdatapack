@@ -1,0 +1,27 @@
+{
+ "criteria": {
+  "requirement": {
+   "trigger": "minecraft:placed_block",
+   "conditions": {
+    "location": [
+     {
+      "condition": "minecraft:match_tool",
+      "predicate": {
+       "items": "minecraft:mushroom_stem",
+       "predicates": {
+        "minecraft:custom_data": {
+         "macaws_unified": {
+          "id": "pale_oak_panel_door"
+         }
+        }
+       }
+      }
+     }
+    ]
+   }
+  }
+ },
+ "rewards": {
+  "function": "macaws_unified:blocks/pale_oak_panel_door/place"
+ }
+}

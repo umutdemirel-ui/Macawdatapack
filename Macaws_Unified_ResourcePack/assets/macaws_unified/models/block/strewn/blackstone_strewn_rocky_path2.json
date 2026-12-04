@@ -1,0 +1,7 @@
+{
+  "parent": "macaws_unified:block/strewn2",
+  "textures": {
+	"particle": "minecraft:block/blackstone",
+    "0": "minecraft:block/blackstone"
+  }
+}

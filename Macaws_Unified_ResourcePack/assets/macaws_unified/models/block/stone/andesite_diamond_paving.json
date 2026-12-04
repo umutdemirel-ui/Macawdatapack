@@ -1,0 +1,7 @@
+{
+  "parent": "macaws_unified:block/diamond",
+  "textures": {
+	"particle": "macaws_unified:block/andesite_diamond_paving",
+    "0": "macaws_unified:block/andesite_diamond_paving"
+  }
+}

@@ -1,0 +1,11 @@
+{
+ "asset_id": "macaws_unified:halloween_pumpkin",
+ "width": 2,
+ "height": 1,
+ "title": {
+  "translate": "painting.macaws_unified.halloween_pumpkin.title"
+ },
+ "author": {
+  "text": "SketchMacaw"
+ }
+}

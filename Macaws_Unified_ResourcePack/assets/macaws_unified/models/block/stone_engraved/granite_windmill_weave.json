@@ -1,0 +1,7 @@
+{
+  "parent": "macaws_unified:block/almost_full_cube",
+  "textures": {
+	  "particle": "macaws_unified:block/granite_windmill_weave",
+    "all": "macaws_unified:block/granite_windmill_weave"
+  }
+}

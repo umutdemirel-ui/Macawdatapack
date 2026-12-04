@@ -1,0 +1,39 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "PSP"
+ ],
+ "key": {
+  "P": "minecraft:oak_planks",
+  "S": "minecraft:stick"
+ },
+ "result": {
+  "id": "minecraft:petrified_oak_slab",
+  "count": 6,
+  "components": {
+   "minecraft:item_model": "macaws_unified:oak_bridge_deck",
+   "minecraft:custom_data": {
+    "macaws_unified": {
+     "id": "oak_bridge_deck",
+     "kind": "slab"
+    }
+   },
+   "minecraft:item_name": {
+    "translate": "item.macaws_unified.oak_bridge_deck"
+   },
+   "minecraft:lore": [
+    {
+     "text": "Macaw's Unified",
+     "color": "gray",
+     "italic": false
+    },
+    {
+     "text": "Slab",
+     "color": "dark_gray",
+     "italic": false
+    }
+   ]
+  }
+ }
+}

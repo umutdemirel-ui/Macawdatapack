@@ -1,0 +1,11 @@
+{
+ "asset_id": "macaws_unified:sakura",
+ "width": 2,
+ "height": 1,
+ "title": {
+  "translate": "painting.macaws_unified.sakura.title"
+ },
+ "author": {
+  "text": "SketchMacaw"
+ }
+}

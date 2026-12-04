@@ -1,0 +1,8 @@
+{
+  "parent" : "minecraft:block/outer_stairs",
+  "textures" : {
+    "bottom" : "macaws_unified:block/diorite_windmill_weave",
+    "side" : "macaws_unified:block/diorite_windmill_weave",
+    "top" : "macaws_unified:block/diorite_windmill_weave"
+  }
+}

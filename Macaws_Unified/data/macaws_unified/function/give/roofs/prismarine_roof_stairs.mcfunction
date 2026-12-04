@@ -1,0 +1,1 @@
+give @s minecraft:oak_stairs[minecraft:item_model="macaws_unified:prismarine_roof_stairs",minecraft:custom_data={"macaws_unified":{"id":"prismarine_roof_stairs","kind":"stairs"}},minecraft:item_name={"translate":"item.macaws_unified.prismarine_roof_stairs"},minecraft:lore=[{"text":"Macaw's Unified","color":"gray","italic":0b},{"text":"Stairs","color":"dark_gray","italic":0b}]]

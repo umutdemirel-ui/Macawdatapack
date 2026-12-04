@@ -1,0 +1,11 @@
+{
+ "asset_id": "macaws_unified:arctic_sky",
+ "width": 2,
+ "height": 2,
+ "title": {
+  "translate": "painting.macaws_unified.arctic_sky.title"
+ },
+ "author": {
+  "text": "SketchMacaw"
+ }
+}

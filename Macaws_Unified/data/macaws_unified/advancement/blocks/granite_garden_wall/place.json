@@ -1,0 +1,27 @@
+{
+ "criteria": {
+  "requirement": {
+   "trigger": "minecraft:placed_block",
+   "conditions": {
+    "location": [
+     {
+      "condition": "minecraft:match_tool",
+      "predicate": {
+       "items": "minecraft:granite_wall",
+       "predicates": {
+        "minecraft:custom_data": {
+         "macaws_unified": {
+          "id": "granite_garden_wall"
+         }
+        }
+       }
+      }
+     }
+    ]
+   }
+  }
+ },
+ "rewards": {
+  "function": "macaws_unified:blocks/granite_garden_wall/place"
+ }
+}

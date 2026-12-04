@@ -1,0 +1,33 @@
+{
+ "type": "minecraft:stonecutting",
+ "group": "paths",
+ "ingredient": "minecraft:red_sandstone",
+ "result": {
+  "id": "minecraft:mushroom_stem",
+  "count": 4,
+  "components": {
+   "minecraft:item_model": "macaws_unified:red_sandstone_diamond_paving",
+   "minecraft:custom_data": {
+    "macaws_unified": {
+     "id": "red_sandstone_diamond_paving",
+     "kind": "path"
+    }
+   },
+   "minecraft:item_name": {
+    "translate": "item.macaws_unified.red_sandstone_diamond_paving"
+   },
+   "minecraft:lore": [
+    {
+     "text": "Macaw's Unified",
+     "color": "gray",
+     "italic": false
+    },
+    {
+     "text": "Path",
+     "color": "dark_gray",
+     "italic": false
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "group": "barred_trapdoors",
+ "pattern": [
+  "AAA",
+  "ABA",
+  "AAA"
+ ],
+ "key": {
+  "A": "minecraft:bamboo",
+  "B": "minecraft:crimson_trapdoor"
+ },
+ "result": {
+  "id": "minecraft:oak_trapdoor",
+  "count": 1,
+  "components": {
+   "minecraft:item_model": "macaws_unified:bamboo_barred_trapdoor",
+   "minecraft:custom_data": {
+    "macaws_unified": {
+     "id": "bamboo_barred_trapdoor",
+     "kind": "trapdoor"
+    }
+   },
+   "minecraft:item_name": {
+    "translate": "item.macaws_unified.bamboo_barred_trapdoor"
+   },
+   "minecraft:lore": [
+    {
+     "text": "Macaw's Unified",
+     "color": "gray",
+     "italic": false
+    },
+    {
+     "text": "Trapdoor",
+     "color": "dark_gray",
+     "italic": false
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "asset_id": "macaws_unified:wither_rose",
+ "width": 3,
+ "height": 3,
+ "title": {
+  "translate": "painting.macaws_unified.wither_rose.title"
+ },
+ "author": {
+  "text": "SketchMacaw"
+ }
+}

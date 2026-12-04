@@ -1,0 +1,1 @@
+give @s minecraft:mushroom_stem[minecraft:item_model="macaws_unified:deepslate_flagstone",minecraft:custom_data={"macaws_unified":{"id":"deepslate_flagstone","kind":"engraved"}},minecraft:item_name={"translate":"item.macaws_unified.deepslate_flagstone"},minecraft:lore=[{"text":"Macaw's Unified","color":"gray","italic":0b},{"text":"Engraved","color":"dark_gray","italic":0b}]]

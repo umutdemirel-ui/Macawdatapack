@@ -1,0 +1,11 @@
+{
+ "asset_id": "macaws_unified:scenery_lava",
+ "width": 1,
+ "height": 1,
+ "title": {
+  "translate": "painting.macaws_unified.scenery_lava.title"
+ },
+ "author": {
+  "text": "SketchMacaw"
+ }
+}

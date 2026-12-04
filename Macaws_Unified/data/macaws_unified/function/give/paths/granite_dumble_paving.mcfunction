@@ -1,0 +1,1 @@
+give @s minecraft:mushroom_stem[minecraft:item_model="macaws_unified:granite_dumble_paving",minecraft:custom_data={"macaws_unified":{"id":"granite_dumble_paving","kind":"path"}},minecraft:item_name={"translate":"item.macaws_unified.granite_dumble_paving"},minecraft:lore=[{"text":"Macaw's Unified","color":"gray","italic":0b},{"text":"Path","color":"dark_gray","italic":0b}]]

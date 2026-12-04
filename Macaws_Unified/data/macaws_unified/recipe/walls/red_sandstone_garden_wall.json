@@ -1,0 +1,39 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "PPP",
+  "PPP"
+ ],
+ "key": {
+  "P": "minecraft:red_sandstone"
+ },
+ "result": {
+  "id": "minecraft:red_sandstone_wall",
+  "count": 6,
+  "components": {
+   "minecraft:item_model": "macaws_unified:red_sandstone_garden_wall",
+   "minecraft:custom_data": {
+    "macaws_unified": {
+     "id": "red_sandstone_garden_wall",
+     "kind": "wall"
+    }
+   },
+   "minecraft:item_name": {
+    "translate": "item.macaws_unified.red_sandstone_garden_wall"
+   },
+   "minecraft:lore": [
+    {
+     "text": "Macaw's Unified",
+     "color": "gray",
+     "italic": false
+    },
+    {
+     "text": "Wall",
+     "color": "dark_gray",
+     "italic": false
+    }
+   ]
+  }
+ }
+}

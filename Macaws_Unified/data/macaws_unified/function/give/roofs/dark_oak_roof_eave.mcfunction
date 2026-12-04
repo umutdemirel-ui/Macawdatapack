@@ -1,0 +1,1 @@
+give @s minecraft:petrified_oak_slab[minecraft:item_model="macaws_unified:dark_oak_roof_eave",minecraft:custom_data={"macaws_unified":{"id":"dark_oak_roof_eave","kind":"slab"}},minecraft:item_name={"translate":"item.macaws_unified.dark_oak_roof_eave"},minecraft:lore=[{"text":"Macaw's Unified","color":"gray","italic":0b},{"text":"Slab","color":"dark_gray","italic":0b}]]
